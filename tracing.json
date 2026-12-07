@@ -412,6 +412,12 @@
       ],
       [
         "message",
+        "event",
+        "position",
+        "with_data"
+      ],
+      [
+        "message",
         "frame",
         "late_ms",
         "decode_ms"
@@ -720,6 +726,15 @@
       [
         "message",
         "what"
+      ]
+    ]
+  },
+  "discord_desktop_app_api::voice::settings": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/voice/settings.rs",
+    "events": [
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -2135,9 +2150,6 @@
       ]
     ]
   },
-  "discord_desktop_expressions::chat::emoji_studio_dialog": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-expressions/src/chat/emoji_studio_dialog.rs"
-  },
   "discord_desktop_expressions::chat::gif_picker": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-expressions/src/chat/gif_picker.rs",
     "events": [
@@ -3180,11 +3192,6 @@
       ],
       [
         "message",
-        "error",
-        "switched"
-      ],
-      [
-        "message",
         "held"
       ],
       [
@@ -3290,10 +3297,6 @@
     "events": [
       [
         "message",
-        "count"
-      ],
-      [
-        "message",
         "electron",
         "saved",
         "screens"
@@ -3305,6 +3308,11 @@
       [
         "message",
         "left_ms"
+      ],
+      [
+        "message",
+        "rows",
+        "parsed"
       ],
       [
         "message",
@@ -4391,6 +4399,10 @@
   "discord_desktop_platform::url_protocol::imp": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/url_protocol.rs",
     "events": [
+      [
+        "message",
+        "launcher"
+      ],
       [
         "message",
         "other"
@@ -5803,11 +5815,21 @@
       ],
       [
         "message",
+        "launcher_named",
+        "version"
+      ],
+      [
+        "message",
         "metadata_version"
       ],
       [
         "message",
         "pinned"
+      ],
+      [
+        "message",
+        "restart",
+        "version"
       ],
       [
         "message",
@@ -6117,6 +6139,15 @@
       ]
     ]
   },
+  "discord_desktop_user_settings::nav::settings::user::host::voice": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/host/voice.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_user_settings::nav::settings::user::notifications": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/notifications.rs",
     "events": [
@@ -6154,24 +6185,6 @@
   },
   "discord_desktop_user_settings::nav::settings::user::privacy": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/privacy.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_user_settings::voice::settings::advanced": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/voice/settings/advanced.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_user_settings::voice::settings::streaming": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/voice/settings/streaming.rs",
     "events": [
       [
         "message",
@@ -6720,15 +6733,6 @@
   },
   "discord_desktop_voice::voice::rtc_debug": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/rtc_debug.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_voice::voice::settings::meter": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/settings/meter.rs",
     "events": [
       [
         "message",
@@ -13878,6 +13882,11 @@
       [
         "message",
         "stream_key"
+      ],
+      [
+        "message",
+        "stream_key",
+        "same_server"
       ],
       [
         "message",
