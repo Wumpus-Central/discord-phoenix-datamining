@@ -634,6 +634,15 @@
   "discord_desktop_app_api::nav::invites": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav.rs"
   },
+  "discord_desktop_app_api::nav::profile_upsell": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/profile_upsell.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_app_api::nav::purchase_authentication::controller": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/purchase_authentication/controller.rs",
     "events": [
@@ -871,15 +880,6 @@
       ]
     ]
   },
-  "discord_desktop_auth::login::phone_verify": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-auth/src/login/phone_verify.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_auth::mfa": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-auth/src/mfa.rs",
     "events": [
@@ -925,6 +925,15 @@
   },
   "discord_desktop_auth_view::mfa": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-auth-view/src/mfa.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_auth_view::phone": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-auth-view/src/phone.rs",
     "events": [
       [
         "message",
@@ -1537,15 +1546,6 @@
         "message",
         "what",
         "panic"
-      ]
-    ]
-  },
-  "discord_desktop_commerce::ui::shop_marketing": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-commerce/src/ui/shop_marketing.rs",
-    "events": [
-      [
-        "message",
-        "error"
       ]
     ]
   },
@@ -2695,6 +2695,11 @@
       ],
       [
         "message",
+        "game_pid",
+        "panes"
+      ],
+      [
+        "message",
         "p"
       ],
       [
@@ -2972,6 +2977,15 @@
         "message",
         "relay",
         "streams"
+      ]
+    ]
+  },
+  "discord_desktop_platform::activities::launch_checks": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/activities/launch_checks.rs",
+    "events": [
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -5851,6 +5865,17 @@
         "message",
         "error",
         "binary"
+      ],
+      [
+        "message",
+        "error",
+        "exe"
+      ],
+      [
+        "message",
+        "launcher",
+        "version",
+        "needed"
       ]
     ]
   },
@@ -15453,7 +15478,7 @@
       ]
     ]
   },
-  "media_observe::queue_report": {
+  "media_engine::queue_report": {
     "file": "misc/incubator/libdiscord/media_engine/foundation/media-observe/src/queue_report.rs",
     "events": [
       [
