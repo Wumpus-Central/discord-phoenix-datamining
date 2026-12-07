@@ -565,6 +565,15 @@
       ]
     ]
   },
+  "discord_desktop_app_api::chat::profile_chat": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/chat/profile_chat.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_app_api::chat::reaction_write": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/chat/reaction_write.rs",
     "events": [
@@ -633,6 +642,15 @@
   },
   "discord_desktop_app_api::nav::activity_card": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/activity_card.rs"
+  },
+  "discord_desktop_app_api::nav::age_verification": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/age_verification.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
   },
   "discord_desktop_app_api::nav::cosmetics_slots": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/cosmetics_slots.rs"
@@ -965,15 +983,6 @@
       ]
     ]
   },
-  "discord_desktop_boosting::nav::boosting::apply": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/boosting/apply.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_boosting::nav::boosting::marketing::promotion_banner": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/boosting/marketing/promotion_banner.rs",
     "events": [
@@ -1028,6 +1037,15 @@
       ]
     ]
   },
+  "discord_desktop_boosting_view::add_boosts": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting-view/src/add_boosts.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_boosting_view::marketing": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting-view/src/marketing.rs",
     "events": [
@@ -1075,6 +1093,15 @@
   },
   "discord_desktop_channel_list_view::linked_lobby_edit": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/linked_lobby_edit.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_channel_list_view::raid_followups": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/raid_followups.rs",
     "events": [
       [
         "message",
@@ -1195,6 +1222,15 @@
   },
   "discord_desktop_chat::chat::links": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/links.rs"
+  },
+  "discord_desktop_chat::chat::message::automod_card": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/message/automod_card.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
   },
   "discord_desktop_chat::chat::pane_attach_menu": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/pane_attach_menu.rs"
@@ -3687,6 +3723,15 @@
       ]
     ]
   },
+  "discord_desktop_platform::os_notifications::submit": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/os_notifications/submit.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_platform::os_notifications::toast_activator": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/os_notifications/toast_activator.rs",
     "events": [
@@ -5154,8 +5199,8 @@
       ]
     ]
   },
-  "discord_desktop_quickswitcher::nav::quick_switcher": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-quickswitcher/src/nav/quick_switcher.rs",
+  "discord_desktop_quickswitcher_view::nav::interactive": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-quickswitcher-view/src/nav/interactive.rs",
     "events": [
       [
         "message",
@@ -5820,10 +5865,6 @@
       ],
       [
         "message",
-        "metadata_version"
-      ],
-      [
-        "message",
         "pinned"
       ],
       [
@@ -5851,10 +5892,36 @@
       ],
       [
         "message",
+        "running",
+        "told",
+        "last",
+        "metadata_version"
+      ],
+      [
+        "message",
+        "version"
+      ],
+      [
+        "message",
         "version",
         "delta",
         "required",
         "folder"
+      ],
+      [
+        "message",
+        "version",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_updater::engine_analytics": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-updater/src/engine_analytics.rs",
+    "events": [
+      [
+        "message",
+        "error",
+        "file"
       ]
     ]
   },
@@ -8242,15 +8309,20 @@
     ]
   },
   "libdiscord::ops::background": {
-    "file": "misc/incubator/libdiscord/crates/client/src/ops/background.rs",
+    "file": "misc/incubator/libdiscord/crates/client/src/ops/background/mod.rs",
+    "events": [
+      [
+        "message",
+        "paused"
+      ]
+    ]
+  },
+  "libdiscord::ops::background::sync": {
+    "file": "misc/incubator/libdiscord/crates/client/src/ops/background/sync.rs",
     "events": [
       [
         "message",
         "error"
-      ],
-      [
-        "message",
-        "paused"
       ],
       [
         "message",
@@ -9207,11 +9279,6 @@
       [
         "message",
         "error"
-      ],
-      [
-        "message",
-        "id",
-        "error"
       ]
     ]
   },
@@ -9417,6 +9484,11 @@
       ],
       [
         "message",
+        "event",
+        "error"
+      ],
+      [
+        "message",
         "offer_id",
         "error"
       ]
@@ -9428,15 +9500,6 @@
       [
         "message",
         "event",
-        "error"
-      ]
-    ]
-  },
-  "libdiscord::ops::notifications": {
-    "file": "misc/incubator/libdiscord/crates/client/src/ops/notifications.rs",
-    "events": [
-      [
-        "message",
         "error"
       ]
     ]
@@ -9806,6 +9869,10 @@
     "events": [
       [
         "message",
+        "error"
+      ],
+      [
+        "message",
         "step"
       ]
     ]
@@ -9888,12 +9955,6 @@
       },
       {
         "name": "shutdown_store"
-      },
-      {
-        "name": "store_write",
-        "fields": [
-          "ops"
-        ]
       }
     ],
     "events": [
@@ -9904,11 +9965,6 @@
       [
         "message",
         "error"
-      ],
-      [
-        "message",
-        "error",
-        "table"
       ],
       [
         "message",
@@ -10105,11 +10161,6 @@
       [
         "message",
         "error"
-      ],
-      [
-        "message",
-        "requested",
-        "effective"
       ],
       [
         "message",
@@ -10490,15 +10541,6 @@
   "libdiscord_cloudsync::pool": {
     "file": "misc/incubator/libdiscord/crates/cloudsync/src/pool.rs"
   },
-  "libdiscord_commands::tables::promotions": {
-    "file": "misc/incubator/libdiscord/crates/commands/src/tables/promotions.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "libdiscord_disk::hydrate": {
     "file": "misc/incubator/libdiscord/crates/disk/src/hydrate.rs",
     "spans": [
@@ -10525,6 +10567,16 @@
       ]
     ]
   },
+  "libdiscord_disk::kv": {
+    "file": "misc/incubator/libdiscord/crates/disk/src/kv.rs",
+    "events": [
+      [
+        "message",
+        "error",
+        "table"
+      ]
+    ]
+  },
   "libdiscord_disk::persist": {
     "file": "misc/incubator/libdiscord/crates/disk/src/persist.rs",
     "spans": [
@@ -10539,18 +10591,7 @@
       {
         "name": "put_domains",
         "fields": [
-          "threads",
-          "scheduled_events",
-          "soundboard",
-          "channel_member_counts",
-          "collectibles",
-          "emoji_packs",
-          "profiles",
-          "library",
-          "non_channel_read_states",
-          "user_affinities",
-          "connections",
-          "notification_center"
+          "domains"
         ]
       },
       {
@@ -11626,6 +11667,15 @@
   "libdiscord_ops_activity_frame::activity_frame::providers": {
     "file": "misc/incubator/libdiscord/crates/ops-activity-frame/src/activity_frame/providers.rs"
   },
+  "libdiscord_ops_analytics::updater_analytics": {
+    "file": "misc/incubator/libdiscord/crates/ops-analytics/src/updater_analytics.rs",
+    "events": [
+      [
+        "message",
+        "name"
+      ]
+    ]
+  },
   "libdiscord_ops_app_channels::app_channels": {
     "file": "misc/incubator/libdiscord/crates/ops-app-channels/src/app_channels.rs",
     "events": [
@@ -11674,6 +11724,16 @@
     "events": [
       [
         "message",
+        "error"
+      ]
+    ]
+  },
+  "libdiscord_ops_chat::channel_links": {
+    "file": "misc/incubator/libdiscord/crates/ops-chat/src/channel_links.rs",
+    "events": [
+      [
+        "message",
+        "channel",
         "error"
       ]
     ]
@@ -12556,15 +12616,6 @@
       ]
     ]
   },
-  "libdiscord_ops_forums::forum_composer": {
-    "file": "misc/incubator/libdiscord/crates/ops-forums/src/forum_composer.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "libdiscord_ops_forums::forum_posts": {
     "file": "misc/incubator/libdiscord/crates/ops-forums/src/forum_posts.rs",
     "events": [
@@ -13411,6 +13462,23 @@
         "decoded",
         "skipped"
       ],
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "libdiscord_ops_store::writer": {
+    "file": "misc/incubator/libdiscord/crates/ops-store/src/writer.rs",
+    "spans": [
+      {
+        "name": "store_write",
+        "fields": [
+          "ops"
+        ]
+      }
+    ],
+    "events": [
       [
         "message",
         "error"
