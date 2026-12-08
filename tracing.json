@@ -835,6 +835,24 @@
       ]
     ]
   },
+  "discord_desktop_apps::nav::apps::directory::profile": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/apps/directory/profile.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_apps::nav::apps::launcher": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/apps/launcher.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_apps::nav::game_installer": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/game_installer.rs",
     "events": [
@@ -1300,14 +1318,6 @@
       ]
     ]
   },
-  "discord_desktop_chat::chat::preview_row_view": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/preview_row_view.rs",
-    "spans": [
-      {
-        "name": "preview_row_render"
-      }
-    ]
-  },
   "discord_desktop_chat::chat::row_view": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/row_view.rs",
     "spans": [
@@ -1397,6 +1407,16 @@
         "command",
         "channel",
         "target"
+      ]
+    ]
+  },
+  "discord_desktop_chat::message_preview_hooks": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/message_preview_hooks.rs",
+    "events": [
+      [
+        "message",
+        "entry",
+        "what"
       ]
     ]
   },
@@ -2663,6 +2683,17 @@
         "message",
         "line"
       ]
+    ]
+  },
+  "discord_desktop_message_preview::preview": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-message-preview/src/preview.rs"
+  },
+  "discord_desktop_message_preview::preview_row_view": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-message-preview/src/preview_row_view.rs",
+    "spans": [
+      {
+        "name": "preview_row_render"
+      }
     ]
   },
   "discord_desktop_message_row::chat::message_row": {
@@ -4302,6 +4333,14 @@
       ],
       [
         "message",
+        "held"
+      ],
+      [
+        "message",
+        "ms"
+      ],
+      [
+        "message",
         "op"
       ]
     ]
@@ -4888,15 +4927,6 @@
   },
   "discord_desktop_premium::nav::nitro_home_referral_modal": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/nitro_home_referral_modal.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_premium::nav::payment_authentication": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/payment_authentication.rs",
     "events": [
       [
         "message",
@@ -6324,6 +6354,24 @@
       ]
     ]
   },
+  "discord_desktop_user_settings_view::connections_link::two_way": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/connections_link/two_way.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_user_settings_view::settings_menu::quick": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/settings_menu_quick.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_video::frame_layout": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/frame_layout.rs",
     "events": [
@@ -7301,6 +7349,9 @@
         "error"
       ]
     ]
+  },
+  "discord_desktop_workspace::nav::invites": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/invites.rs"
   },
   "discord_desktop_workspace::nav::keybind_nav": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/keybind_nav.rs"
@@ -9723,6 +9774,15 @@
       ]
     ]
   },
+  "libdiscord::ops::premium_apps_checkout": {
+    "file": "misc/incubator/libdiscord/crates/client/src/ops/premium_apps_checkout.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "libdiscord::ops::presence": {
     "file": "misc/incubator/libdiscord/crates/client/src/ops/presence.rs",
     "events": [
@@ -11839,6 +11899,15 @@
         "app",
         "error"
       ],
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "libdiscord_ops_apps::app_storefront_embed": {
+    "file": "misc/incubator/libdiscord/crates/ops-apps/src/app_storefront_embed.rs",
+    "events": [
       [
         "message",
         "error"
