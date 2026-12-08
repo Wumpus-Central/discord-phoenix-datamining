@@ -2690,6 +2690,15 @@
       }
     ]
   },
+  "discord_desktop_nitro_home_view::hero": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-nitro-home-view/src/hero.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_onboarding::dm_welcome": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-onboarding/src/dm_welcome.rs",
     "events": [
@@ -4411,12 +4420,16 @@
       [
         "message",
         "on",
+        "engine"
+      ],
+      [
+        "message",
+        "on",
         "phoenix"
       ],
       [
         "message",
         "on",
-        "phoenix",
         "source"
       ],
       [
@@ -10169,6 +10182,15 @@
       ]
     ]
   },
+  "libdiscord::ops::video_backgrounds": {
+    "file": "misc/incubator/libdiscord/crates/client/src/ops/video_backgrounds.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "libdiscord::ops::virtual_currency": {
     "file": "misc/incubator/libdiscord/crates/client/src/ops/virtual_currency.rs",
     "events": [
@@ -10565,6 +10587,87 @@
       ]
     ]
   },
+  "libdiscord_clips::montage": {
+    "file": "misc/incubator/libdiscord/crates/clips/src/montage.rs",
+    "events": [
+      [
+        "message",
+        "clip_candidates"
+      ]
+    ]
+  },
+  "libdiscord_clips::montage::round_summary": {
+    "file": "misc/incubator/libdiscord/crates/clips/src/montage/round_summary.rs",
+    "events": [
+      [
+        "message",
+        "merged_len",
+        "number",
+        "candidates"
+      ],
+      [
+        "message",
+        "non_finite"
+      ],
+      [
+        "message",
+        "number",
+        "score",
+        "min_best_round_score"
+      ],
+      [
+        "message",
+        "sorted_len"
+      ]
+    ]
+  },
+  "libdiscord_clips::montage::sections": {
+    "file": "misc/incubator/libdiscord/crates/clips/src/montage/sections.rs",
+    "events": [
+      [
+        "message",
+        "kind_str"
+      ],
+      [
+        "message",
+        "kind_str",
+        "duration_ms",
+        "min_duration_ms"
+      ],
+      [
+        "message",
+        "kind_str",
+        "requested_section_count",
+        "candidates",
+        "skipped_len"
+      ],
+      [
+        "message",
+        "kind_str",
+        "trimmed_section_count",
+        "max_duration_ms"
+      ],
+      [
+        "message",
+        "non_finite"
+      ],
+      [
+        "message",
+        "removed_len",
+        "max_duration_ms",
+        "duration"
+      ]
+    ]
+  },
+  "libdiscord_clips::ranking::features": {
+    "file": "misc/incubator/libdiscord/crates/clips/src/ranking/features.rs",
+    "events": [
+      [
+        "message",
+        "clip_id"
+      ]
+    ]
+  },
   "libdiscord_cloudsync::context": {
     "file": "misc/incubator/libdiscord/crates/cloudsync/src/context.rs",
     "events": [
@@ -10601,6 +10704,33 @@
   },
   "libdiscord_cloudsync::pool": {
     "file": "misc/incubator/libdiscord/crates/cloudsync/src/pool.rs"
+  },
+  "libdiscord_disk::account_files": {
+    "file": "misc/incubator/libdiscord/crates/disk/src/account_files.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ],
+      [
+        "message",
+        "error",
+        "table"
+      ],
+      [
+        "message",
+        "key"
+      ],
+      [
+        "message",
+        "table"
+      ],
+      [
+        "message",
+        "table",
+        "moved"
+      ]
+    ]
   },
   "libdiscord_disk::hydrate": {
     "file": "misc/incubator/libdiscord/crates/disk/src/hydrate.rs",
@@ -10803,11 +10933,18 @@
     "events": [
       [
         "message",
-        "name"
+        "name",
+        "error"
       ],
       [
         "message",
         "name",
+        "roams"
+      ],
+      [
+        "message",
+        "name",
+        "roams",
         "error"
       ]
     ]
@@ -11473,87 +11610,6 @@
         "message",
         "out_of_fuel",
         "len"
-      ]
-    ]
-  },
-  "libdiscord_media::clips::montage": {
-    "file": "misc/incubator/libdiscord/crates/media/src/clips/montage.rs",
-    "events": [
-      [
-        "message",
-        "clip_candidates"
-      ]
-    ]
-  },
-  "libdiscord_media::clips::montage::round_summary": {
-    "file": "misc/incubator/libdiscord/crates/media/src/clips/montage/round_summary.rs",
-    "events": [
-      [
-        "message",
-        "merged_len",
-        "number",
-        "candidates"
-      ],
-      [
-        "message",
-        "non_finite"
-      ],
-      [
-        "message",
-        "number",
-        "score",
-        "min_best_round_score"
-      ],
-      [
-        "message",
-        "sorted_len"
-      ]
-    ]
-  },
-  "libdiscord_media::clips::montage::sections": {
-    "file": "misc/incubator/libdiscord/crates/media/src/clips/montage/sections.rs",
-    "events": [
-      [
-        "message",
-        "kind_str"
-      ],
-      [
-        "message",
-        "kind_str",
-        "duration_ms",
-        "min_duration_ms"
-      ],
-      [
-        "message",
-        "kind_str",
-        "requested_section_count",
-        "candidates",
-        "skipped_len"
-      ],
-      [
-        "message",
-        "kind_str",
-        "trimmed_section_count",
-        "max_duration_ms"
-      ],
-      [
-        "message",
-        "non_finite"
-      ],
-      [
-        "message",
-        "removed_len",
-        "max_duration_ms",
-        "duration"
-      ]
-    ]
-  },
-  "libdiscord_media::clips::ranking::features": {
-    "file": "misc/incubator/libdiscord/crates/media/src/clips/ranking/features.rs",
-    "events": [
-      [
-        "message",
-        "clip_id"
       ]
     ]
   },
@@ -12670,6 +12726,15 @@
       ]
     ]
   },
+  "libdiscord_ops_family_center::reviewed_writes": {
+    "file": "misc/incubator/libdiscord/crates/ops-family-center/src/reviewed_writes.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "libdiscord_ops_feedback::ops": {
     "file": "misc/incubator/libdiscord/crates/ops-feedback/src/ops.rs",
     "events": [
@@ -13739,6 +13804,15 @@
       [
         "message",
         "error"
+      ],
+      [
+        "message",
+        "error",
+        "from"
+      ],
+      [
+        "message",
+        "from"
       ]
     ]
   },
@@ -13884,6 +13958,12 @@
       [
         "message",
         "channel_id"
+      ],
+      [
+        "message",
+        "channel_id",
+        "age_ms",
+        "known"
       ],
       [
         "message",
