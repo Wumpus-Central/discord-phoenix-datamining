@@ -3212,6 +3212,7 @@
         "message",
         "version",
         "attempts",
+        "retried",
         "previous_version",
         "previous_started_at",
         "escalation",
@@ -3221,6 +3222,13 @@
         "message",
         "version",
         "attempts",
+        "wrote",
+        "started",
+        "through_launcher"
+      ],
+      [
+        "message",
+        "version",
         "wrote",
         "started",
         "through_launcher"
@@ -4162,6 +4170,34 @@
         "error",
         "len",
         "head"
+      ]
+    ]
+  },
+  "discord_desktop_platform::squirrel_shortcuts": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/squirrel_shortcuts.rs",
+    "events": [
+      [
+        "message",
+        "error",
+        "path"
+      ]
+    ]
+  },
+  "discord_desktop_platform::squirrel_shortcuts::windows": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/squirrel_shortcuts/windows.rs",
+    "events": [
+      [
+        "message",
+        "count"
+      ],
+      [
+        "message",
+        "error"
+      ],
+      [
+        "message",
+        "error",
+        "id"
       ]
     ]
   },
@@ -6220,6 +6256,15 @@
       ]
     ]
   },
+  "discord_desktop_user_panel_view::device_menu": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-panel-view/src/device_menu.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_user_settings::nav::console_connection_coachmark": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/console_connection_coachmark.rs",
     "events": [
@@ -7840,6 +7885,25 @@
           "kind"
         ]
       }
+    ]
+  },
+  "libdiscord::activity_frame": {
+    "file": "misc/incubator/libdiscord/crates/ops-activity-frame/src/activity_frame.rs",
+    "events": [
+      [
+        "message",
+        "application_id",
+        "cmd",
+        "evt",
+        "code",
+        "message"
+      ],
+      [
+        "message",
+        "cmd",
+        "code",
+        "message"
+      ]
     ]
   },
   "libdiscord::applications": {
