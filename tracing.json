@@ -795,15 +795,6 @@
       ]
     ]
   },
-  "discord_desktop_apps::chat::dialogs::interaction_dialog": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/chat/dialogs/interaction_dialog.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_apps::nav::app_guild_picker": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/app_guild_picker.rs",
     "events": [
@@ -931,6 +922,15 @@
       [
         "message",
         "account"
+      ]
+    ]
+  },
+  "discord_desktop_apps_view::interaction_modal": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/interaction_modal.rs",
+    "events": [
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -1490,11 +1490,6 @@
       [
         "message",
         "file"
-      ],
-      [
-        "message",
-        "file",
-        "error"
       ],
       [
         "message",
@@ -2444,8 +2439,8 @@
   "discord_desktop_guild_rail::rail": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-rail/src/rail.rs"
   },
-  "discord_desktop_guild_rail::rail::discodo": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-rail/src/rail/discodo.rs",
+  "discord_desktop_guild_rail_view::discodo": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-rail-view/src/discodo.rs",
     "events": [
       [
         "message",
@@ -3144,6 +3139,16 @@
       [
         "message",
         "native_view"
+      ]
+    ]
+  },
+  "discord_desktop_platform::activities::voice_launcher": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/activities/voice_launcher.rs",
+    "events": [
+      [
+        "message",
+        "app",
+        "error"
       ]
     ]
   },
@@ -3896,38 +3901,6 @@
       ]
     ]
   },
-  "discord_desktop_platform::output_pool": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/output_pool.rs",
-    "events": [
-      [
-        "message",
-        "stall_after"
-      ]
-    ]
-  },
-  "discord_desktop_platform::output_sinks": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/output_sinks.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ],
-      [
-        "message",
-        "name",
-        "format"
-      ],
-      [
-        "message",
-        "wanted"
-      ],
-      [
-        "message",
-        "wanted",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_platform::passkey::imp": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/passkey.rs",
     "events": [
@@ -3957,15 +3930,6 @@
     "events": [
       [
         "message",
-        "env",
-        "value"
-      ],
-      [
-        "message",
-        "on"
-      ],
-      [
-        "message",
         "silenced"
       ],
       [
@@ -3978,6 +3942,16 @@
         "message",
         "what",
         "reason"
+      ]
+    ]
+  },
+  "discord_desktop_platform::pointer_input": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/pointer_input.rs",
+    "events": [
+      [
+        "message",
+        "cancel",
+        "window"
       ]
     ]
   },
@@ -4127,27 +4101,13 @@
     "events": [
       [
         "message",
-        "error"
-      ],
-      [
-        "message",
         "file"
-      ],
-      [
-        "message",
-        "file",
-        "lost"
       ],
       [
         "message",
         "file",
         "volume",
         "delay_ms"
-      ],
-      [
-        "message",
-        "format",
-        "opened_for"
       ],
       [
         "message",
@@ -4161,33 +4121,11 @@
       [
         "message",
         "sound",
-        "bytes",
-        "volume"
-      ],
-      [
-        "message",
-        "sound",
         "volume"
       ],
       [
         "message",
         "wait_ms"
-      ],
-      [
-        "message",
-        "what"
-      ],
-      [
-        "message",
-        "what",
-        "error"
-      ],
-      [
-        "message",
-        "what",
-        "error",
-        "len",
-        "head"
       ]
     ]
   },
@@ -5208,6 +5146,15 @@
       [
         "message",
         "account"
+      ]
+    ]
+  },
+  "discord_desktop_private_channels_view::new_message": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-private-channels-view/src/new_message.rs",
+    "events": [
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -6766,11 +6713,6 @@
       ],
       [
         "message",
-        "sound",
-        "finished"
-      ],
-      [
-        "message",
         "url"
       ]
     ]
@@ -6946,6 +6888,10 @@
       [
         "message",
         "key"
+      ],
+      [
+        "message",
+        "taken"
       ]
     ]
   },
