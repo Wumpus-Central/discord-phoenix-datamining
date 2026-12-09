@@ -934,7 +934,6 @@
     "drops",
     "events",
     "experiments",
-    "flags?",
     "install_id",
     "launch_id",
     "launches",
@@ -1069,7 +1068,11 @@
     "version?"
   ],
   "BuildOverrideMeta": [
-    "targetBuildOverride?"
+    "allowedVersions?",
+    "expiresAt?",
+    "releaseChannel?",
+    "targetBuildOverride?",
+    "validForUserIds?"
   ],
   "BuildOverrideTarget": [
     "id?",
@@ -3374,6 +3377,9 @@
   ],
   "FeaturedProduct": [
     "backgroundImage",
+    "badge?",
+    "ctaText?",
+    "href?",
     "skuId"
   ],
   "FeaturedSubblock": [
@@ -3485,10 +3491,6 @@
     "content?",
     "id?",
     "type?"
-  ],
-  "Flags": [
-    "cap_wake",
-    "file_work_items"
   ],
   "FlowContext": [
     "flow_id?",
@@ -9322,20 +9324,7 @@
     "saved_at?"
   ],
   "SavedMessageDelete": [
-    "channel_id",
     "message_id"
-  ],
-  "SavedMessageEntry": [
-    "message?",
-    "save_data"
-  ],
-  "SavedMessageRecord": [
-    "channel_id",
-    "due_at?",
-    "guild_id?",
-    "message_id",
-    "notes?",
-    "saved_at?"
   ],
   "SavedMessageServer": [
     "message?",
@@ -10754,8 +10743,15 @@
     "emoji"
   ],
   "SummaryServer": [
+    "count?",
     "end_id",
-    "start_id"
+    "id?",
+    "people?",
+    "source?",
+    "start_id",
+    "summ_short?",
+    "topic?",
+    "type?"
   ],
   "SupplementalGuild": [
     "activity_instances?",
@@ -11206,6 +11202,7 @@
     "content_type?",
     "flags?",
     "height?",
+    "id?",
     "loading_state?",
     "placeholder?",
     "placeholder_version?",
@@ -11998,7 +11995,6 @@
   ],
   "WishlistItem": [
     "added_at?",
-    "collectibles_item?",
     "gifter_user_id?",
     "is_owned?",
     "shop_unpublished_at?",
@@ -12013,8 +12009,11 @@
     "skus_to_user_and_reason?",
     "storefront_pricing?"
   ],
-  "WishlistResponse": [
-    "storefront_pricing?"
+  "WishlistResponseWire": [
+    "id",
+    "storefront_pricing?",
+    "user_id?",
+    "wishlist_items?"
   ],
   "WishlistSettings": [
     "updated_at?",
