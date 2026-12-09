@@ -1146,6 +1146,16 @@
       ]
     ]
   },
+  "discord_desktop_chat::card_chat_hooks": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/card_chat_hooks.rs",
+    "events": [
+      [
+        "message",
+        "entry",
+        "what"
+      ]
+    ]
+  },
   "discord_desktop_chat::chat": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat.rs",
     "events": [
@@ -1457,6 +1467,9 @@
   },
   "discord_desktop_chat_attachments::tiles": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-attachments/src/tiles.rs"
+  },
+  "discord_desktop_chat_cards::chat_hooks": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/chat_hooks.rs"
   },
   "discord_desktop_clips::clips::doggo::render": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/doggo/render.rs",
@@ -3125,6 +3138,15 @@
       ]
     ]
   },
+  "discord_desktop_platform::activities::page": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/activities/page.rs",
+    "events": [
+      [
+        "message",
+        "native_view"
+      ]
+    ]
+  },
   "discord_desktop_platform::app_updates": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/app_updates.rs",
     "events": [
@@ -4378,6 +4400,11 @@
       [
         "message",
         "held"
+      ],
+      [
+        "message",
+        "key",
+        "error"
       ],
       [
         "message",
@@ -10286,6 +10313,15 @@
       ]
     ]
   },
+  "libdiscord::ops::uploads::modal_uploads": {
+    "file": "misc/incubator/libdiscord/crates/client/src/ops/uploads/modal_uploads.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "libdiscord::ops::urgent_system_dm": {
     "file": "misc/incubator/libdiscord/crates/client/src/ops/urgent_system_dm.rs",
     "events": [
@@ -12469,6 +12505,10 @@
   "libdiscord_ops_conjure::conjure::bot_permissions": {
     "file": "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/bot_permissions.rs",
     "events": [
+      [
+        "message",
+        "error"
+      ],
       [
         "message",
         "project",
