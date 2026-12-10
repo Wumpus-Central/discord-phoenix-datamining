@@ -553,6 +553,9 @@
       ]
     ]
   },
+  "discord_desktop::workspace::host": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop/src/workspace/host.rs"
+  },
   "discord_desktop_app_api::app_actions": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/app_actions.rs",
     "events": [
@@ -761,6 +764,9 @@
         "tokens"
       ]
     ]
+  },
+  "discord_desktop_app_api::platform::test_control": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/platform.rs"
   },
   "discord_desktop_app_api::services": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/services.rs"
@@ -1220,9 +1226,6 @@
       ]
     ]
   },
-  "discord_desktop_chat::chat::app_calls": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/app_calls.rs"
-  },
   "discord_desktop_chat::chat::composer": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/composer.rs",
     "events": [
@@ -1306,15 +1309,6 @@
   },
   "discord_desktop_chat::chat::pane_polls": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/pane_polls.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_chat::chat::pane_reaction_tip": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/pane_reaction_tip.rs",
     "events": [
       [
         "message",
@@ -2263,6 +2257,15 @@
   },
   "discord_desktop_expressions::chat::gif_picker::refreshed": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-expressions/src/chat/gif_picker/refreshed.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_expressions::chat::pane_reaction_tip": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-expressions/src/chat/pane_reaction_tip.rs",
     "events": [
       [
         "message",
@@ -5154,15 +5157,6 @@
       ]
     ]
   },
-  "discord_desktop_premium::nav::settings::user::gift_inventory": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/gift_inventory.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_premium::nav::settings::user::gifted_subscriptions": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/gifted_subscriptions.rs",
     "events": [
@@ -6548,6 +6542,15 @@
       ]
     ]
   },
+  "discord_desktop_user_settings_view::gift_inventory": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/gift_inventory/mod.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_user_settings_view::settings_menu::quick": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/settings_menu_quick.rs",
     "events": [
@@ -6619,6 +6622,33 @@
         "url",
         "why",
         "at"
+      ]
+    ]
+  },
+  "discord_desktop_video::range_loader": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/range_loader.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ],
+      [
+        "message",
+        "expired"
+      ],
+      [
+        "message",
+        "id",
+        "after_ms"
+      ],
+      [
+        "message",
+        "requests",
+        "cancelled",
+        "retries",
+        "network_bytes",
+        "disk_blocks",
+        "protocol"
       ]
     ]
   },

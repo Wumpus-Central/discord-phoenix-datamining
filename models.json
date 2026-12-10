@@ -1121,7 +1121,9 @@
   "CallVoiceStates": [
     "voice_states?"
   ],
-  "CameraDevice": [],
+  "CameraDevice": [
+    "formats"
+  ],
   "CameraEndCause": [],
   "CameraFormat": [],
   "CampaignComponent": [
@@ -1163,8 +1165,18 @@
     "should_serve_invisible?",
     "user_flow?"
   ],
-  "CaptureConsumer": [],
-  "CaptureSource": [],
+  "CaptureConsumer": [
+    "skipped_for_cap"
+  ],
+  "CaptureSource": [
+    "consumers",
+    "conversions",
+    "frames_received",
+    "id",
+    "kind",
+    "name",
+    "running"
+  ],
   "CapturedApplication": [],
   "CapturedContent": [],
   "CapturedDisplay": [],
@@ -1512,19 +1524,68 @@
     "endMs",
     "startMs"
   ],
-  "ClipsAudioStream": [],
-  "ClipsCapture": [],
-  "ClipsForward": [],
-  "ClipsMlWire": [],
-  "ClipsOps": [],
-  "ClipsPerfResult": [],
-  "ClipsPipeline": [],
+  "ClipsAudioStream": [
+    "write_errors"
+  ],
+  "ClipsCapture": [
+    "delivered",
+    "dropped_rate_limited",
+    "dropped_superseded",
+    "dropped_unaccepted",
+    "fps",
+    "push_ms_avg",
+    "push_ms_max",
+    "pushed"
+  ],
+  "ClipsForward": [
+    "cpu_fallbacks",
+    "cpu_sent",
+    "empty",
+    "failed",
+    "fence_active",
+    "fence_epoch",
+    "fenced",
+    "ladder_steps",
+    "no_child",
+    "pre_handshake_drops",
+    "recoveries",
+    "recovering_drops",
+    "sent",
+    "slot_busy",
+    "slots_exhausted",
+    "superseded"
+  ],
+  "ClipsMlWire": [
+    "data_points"
+  ],
+  "ClipsOps": [
+    "failed"
+  ],
+  "ClipsPerfResult": [
+    "html"
+  ],
+  "ClipsPipeline": [
+    "audio",
+    "buffer_seconds",
+    "enabled",
+    "exports",
+    "forward",
+    "ready",
+    "recorder",
+    "recording",
+    "saves"
+  ],
   "ClipsQuality": [
     "bitratePercent?",
     "frameRate?",
     "resolution?"
   ],
-  "ClipsRecorder": [],
+  "ClipsRecorder": [
+    "generation",
+    "ipc_commands",
+    "ipc_errors",
+    "restarts"
+  ],
   "ClipsRemoteTrigger": [
     "remote_clip_id?"
   ],
@@ -1551,7 +1612,12 @@
     "type"
   ],
   "CodecCapabilities": [],
-  "CodecCapability": [],
+  "CodecCapability": [
+    "decode",
+    "decoders",
+    "encoders",
+    "limits"
+  ],
   "CodecImplementation": [],
   "CodecLimits": [],
   "CollectibleItem": [
@@ -2013,10 +2079,42 @@
     "line?",
     "source?"
   ],
-  "CtlLaneRow": [],
-  "CtlWaitRow": [],
-  "CtlWork": [],
-  "CtlWorkEntry": [],
+  "CtlLaneRow": [
+    "lane",
+    "panics",
+    "refused",
+    "run_max_us",
+    "run_total_us",
+    "wait_max_us",
+    "wait_total_us"
+  ],
+  "CtlWaitRow": [
+    "max_us"
+  ],
+  "CtlWork": [
+    "busy_us",
+    "cmd_wait",
+    "entries",
+    "lanes",
+    "max_turn_us",
+    "seq",
+    "slow_turns",
+    "timer_late",
+    "turns",
+    "unattributed_max_us",
+    "unattributed_us",
+    "window_us"
+  ],
+  "CtlWorkEntry": [
+    "count",
+    "label",
+    "max_us",
+    "max_wait_us",
+    "self_us",
+    "site",
+    "slow",
+    "total_us"
+  ],
   "CurrentUserOwn": [
     "age_verification_status?",
     "authenticator_types?",
@@ -2433,7 +2531,13 @@
     "seen_effect_ids?",
     "seen_font_ids?"
   ],
-  "DisplaySurvey": [],
+  "DisplaySurvey": [
+    "color_space",
+    "desktop_height",
+    "desktop_width",
+    "primary_height",
+    "refresh_rate"
+  ],
   "DmSettingsUpsellShow": [
     "guild_id"
   ],
@@ -2773,6 +2877,17 @@
   "EngineFailed": [],
   "EnginePipelines": [],
   "EngineState": [
+    "audio_layer_info",
+    "codec_capabilities",
+    "codecs",
+    "devices",
+    "diagnostic_files",
+    "max_dave_protocol_version",
+    "media_access",
+    "remote_speaking_hold_ms",
+    "running",
+    "spatial_hrtf_files",
+    "supported",
     "system_microphone_mode"
   ],
   "Entitlement": [
@@ -3217,7 +3332,24 @@
     "symbol_addr?",
     "vars?"
   ],
-  "FrameMeta": [],
+  "FrameMeta": [
+    "coefficients",
+    "color_space",
+    "display_size",
+    "format",
+    "keyframe",
+    "low_latency",
+    "matrix",
+    "mirror_preview",
+    "mirrored",
+    "offset",
+    "range",
+    "rotation",
+    "size",
+    "source",
+    "timestamp_ns",
+    "uv"
+  ],
   "FrameUpdate": [
     "application_id",
     "project_id?",
@@ -3784,7 +3916,16 @@
   ],
   "GpuAdapterMetrics": [],
   "GpuContext": [],
-  "GpuDevice": [],
+  "GpuDevice": [
+    "device_id",
+    "driver_version",
+    "is_hybrid_integrated",
+    "memory",
+    "name",
+    "revision",
+    "sub_sys_id",
+    "vendor_id"
+  ],
   "GpuEngineMetrics": [],
   "GradientBackground": [
     "angle?",
@@ -4292,7 +4433,12 @@
     "token",
     "user?"
   ],
-  "HardwareSurvey": [],
+  "HardwareSurvey": [
+    "cameras",
+    "cpu_features",
+    "cpu_vendor",
+    "display"
+  ],
   "Head": [
     "qos_token?",
     "user"
@@ -4403,7 +4549,10 @@
     "id",
     "reason"
   ],
-  "HostDevice": [],
+  "HostDevice": [
+    "id",
+    "name"
+  ],
   "HostDevices": [],
   "HostIdentifier": [
     "arch",
@@ -5256,7 +5405,9 @@
     "session_id?",
     "user_id"
   ],
-  "LiveCount": [],
+  "LiveCount": [
+    "bytes"
+  ],
   "LobbyMember": [
     "additional_name?"
   ],
@@ -5856,8 +6007,18 @@
     "methods?",
     "ticket"
   ],
-  "MicrophonePipeline": [],
-  "MixerPipeline": [],
+  "MicrophonePipeline": [
+    "captured_blocks",
+    "echo_feed_dropped",
+    "policy_resumes",
+    "policy_stops"
+  ],
+  "MixerPipeline": [
+    "media_clock_frames",
+    "monitor_active",
+    "monitor_underruns",
+    "stream_blocks"
+  ],
   "MobileStoreReviews": [
     "rating?",
     "rating_count?"
@@ -6027,7 +6188,9 @@
     "tier?",
     "todo_id?"
   ],
-  "NoiseSuppressionStatus": [],
+  "NoiseSuppressionStatus": [
+    "effective"
+  ],
   "NonChannelReadStateRecord": [
     "ack_fallback?",
     "ack_id?",
@@ -6221,7 +6384,9 @@
     "top_critic_rating?",
     "top_critic_rating_count?"
   ],
-  "OpenH264HelperEvent": [],
+  "OpenH264HelperEvent": [
+    "kind"
+  ],
   "OptionImage": [
     "attachment_id",
     "page_url?",
@@ -7827,8 +7992,34 @@
     "quest_enrollment_blocked_until?",
     "quests?"
   ],
-  "QueueReportKey": [],
-  "QueueReportView": [],
+  "QueueReportKey": [
+    "column",
+    "count",
+    "file",
+    "label",
+    "line",
+    "max_us",
+    "max_wait_us",
+    "self_us",
+    "slow",
+    "total_us"
+  ],
+  "QueueReportView": [
+    "busy_us",
+    "key_count",
+    "keys",
+    "keys_omitted",
+    "max_turn_us",
+    "payload_bytes",
+    "period_ms",
+    "queue_name",
+    "reason",
+    "seq",
+    "slow_turns",
+    "turns",
+    "unattributed_us",
+    "windows"
+  ],
   "QueuedEdit": [
     "components?",
     "content",
@@ -8698,7 +8889,10 @@
     "id",
     "username"
   ],
-  "SavedClip": [],
+  "SavedClip": [
+    "metadata",
+    "stats"
+  ],
   "SavedCustomThemes": [
     "custom_themes?"
   ],
@@ -9260,7 +9454,21 @@
   "SkuTenantMetadata": [
     "plan_features?"
   ],
-  "SlotAnnounce": [],
+  "SlotAnnounce": [
+    "adapter_luid",
+    "drm_fourcc",
+    "drm_modifier",
+    "format",
+    "handles",
+    "id",
+    "kind",
+    "planes",
+    "pool",
+    "size",
+    "slot",
+    "stream_id",
+    "subresource"
+  ],
   "SlotAppliedBoost": [
     "guild_id",
     "id"
@@ -9290,7 +9498,10 @@
     "intervalMs?",
     "width?"
   ],
-  "SnapshotVerdict": [],
+  "SnapshotVerdict": [
+    "encoders",
+    "source"
+  ],
   "SoundDelete": [
     "guild_id",
     "sound_id"
@@ -9357,8 +9568,19 @@
   ],
   "Spatial": [],
   "SpatialAudioReport": [],
-  "SpatialAudioStats": [],
-  "SpatialLatencySummary": [],
+  "SpatialAudioStats": [
+    "maxAudibleSources",
+    "maxPinnedSources",
+    "maxSources",
+    "mixFramesOverBudget",
+    "positioningModel",
+    "reflectionsSimRuns"
+  ],
+  "SpatialLatencySummary": [
+    "max",
+    "p95",
+    "p99"
+  ],
   "SpeakingEvent": [
     "speaking_flags?",
     "user_id"
@@ -9865,7 +10087,17 @@
     "token?",
     "viewer_ids?"
   ],
-  "StreamParams": [],
+  "StreamParams": [
+    "active",
+    "max_bitrate",
+    "max_framerate",
+    "max_pixel_count",
+    "quality",
+    "rid",
+    "rtx_ssrc",
+    "soundshare",
+    "ssrc"
+  ],
   "StreamServerUpdate": [
     "endpoint?",
     "stream_key",
@@ -10744,7 +10976,10 @@
   "Versioned": [
     "version?"
   ],
-  "VideoCodecError": [],
+  "VideoCodecError": [
+    "message",
+    "stream"
+  ],
   "VideoFilterAsset": [
     "asset",
     "id",
@@ -10765,7 +11000,12 @@
   ],
   "VideoSendStarted": [],
   "VideoSourceEnd": [],
-  "VideohookInitialized": [],
+  "VideohookInitialized": [
+    "framebuffer_format",
+    "reinitialization",
+    "sample_count",
+    "success"
+  ],
   "ViewerOptions": [
     "author_is_friend?",
     "author_is_me?",
@@ -10926,7 +11166,16 @@
     "destroy_swapchain?",
     "module_size"
   ],
-  "VulkanPicture": [],
+  "VulkanPicture": [
+    "array_layer",
+    "coded",
+    "format",
+    "image",
+    "layout",
+    "owner",
+    "semaphore",
+    "value"
+  ],
   "WalletBalanceUpdate": [
     "balance",
     "currency",
@@ -11130,7 +11379,10 @@
     "sha256?",
     "size"
   ],
-  "WireCaptureSource": [],
+  "WireCaptureSource": [
+    "kind",
+    "name"
+  ],
   "WireChannel": [
     "_provisional?",
     "application_id?",
@@ -11190,7 +11442,10 @@
     "custom_emoji_id?",
     "unicode_emoji?"
   ],
-  "WireEncodedFrame": [],
+  "WireEncodedFrame": [
+    "codec",
+    "rtp_timestamp"
+  ],
   "WireFile": [
     "download_url",
     "filename",
@@ -11198,13 +11453,23 @@
     "sha256?",
     "size"
   ],
-  "WireFrame": [],
+  "WireFrame": [
+    "meta",
+    "picture",
+    "rgb"
+  ],
   "WireHdr": [],
-  "WireImage": [],
+  "WireImage": [
+    "rgba"
+  ],
   "WireList": [
     "releases?"
   ],
-  "WireNoiseCancellationStats": [],
+  "WireNoiseCancellationStats": [
+    "high_noise_ms",
+    "low_noise_ms",
+    "medium_noise_ms"
+  ],
   "WireRawSamples": [],
   "WireRelease": [
     "commit_sha?",
