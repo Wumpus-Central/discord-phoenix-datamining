@@ -400,10 +400,17 @@
       ],
       [
         "message",
+        "error",
+        "hls_error"
+      ],
+      [
+        "message",
         "event",
         "code",
         "hresult",
-        "position"
+        "position",
+        "metadata",
+        "hls"
       ],
       [
         "message",
@@ -1479,6 +1486,9 @@
   },
   "discord_desktop_chat_cards::chat_hooks": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/chat_hooks.rs"
+  },
+  "discord_desktop_chat_cards::poll_chat_hooks": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/poll_chat_hooks.rs"
   },
   "discord_desktop_clips::clips::doggo::render": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/doggo/render.rs",
@@ -2834,6 +2844,12 @@
       [
         "message",
         "game_pid",
+        "opens_on",
+        "displays"
+      ],
+      [
+        "message",
+        "game_pid",
         "panes"
       ],
       [
@@ -2844,6 +2860,10 @@
         "message",
         "panes",
         "want"
+      ],
+      [
+        "message",
+        "pid"
       ],
       [
         "message",
@@ -3055,7 +3075,16 @@
       ],
       [
         "message",
+        "hosted"
+      ],
+      [
+        "message",
         "slot"
+      ],
+      [
+        "message",
+        "slot",
+        "iframe"
       ],
       [
         "message",
@@ -3505,6 +3534,15 @@
       [
         "message",
         "error"
+      ]
+    ]
+  },
+  "discord_desktop_platform::electron_sync::synced": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/electron_sync/synced.rs",
+    "events": [
+      [
+        "message",
+        "reason"
       ]
     ]
   },
@@ -4796,7 +4834,8 @@
         "message",
         "hwnd",
         "composited",
-        "page"
+        "page",
+        "ms"
       ],
       [
         "message",
@@ -4812,6 +4851,15 @@
       [
         "message",
         "method"
+      ],
+      [
+        "message",
+        "ms"
+      ],
+      [
+        "message",
+        "ok",
+        "status"
       ],
       [
         "message",
@@ -5455,15 +5503,6 @@
       ]
     ]
   },
-  "discord_desktop_safety::nav::required_actions::verification": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/required_actions/verification.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_safety::nav::restricted_access": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/restricted_access.rs",
     "events": [
@@ -5538,6 +5577,15 @@
   },
   "discord_desktop_safety::nav::urgent_system_dm": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/urgent_system_dm.rs"
+  },
+  "discord_desktop_safety_view::email_verification": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/email_verification.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
   },
   "discord_desktop_search::nav::search::results": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-search/src/nav/search/results.rs",
@@ -6057,6 +6105,12 @@
         "message",
         "version",
         "error"
+      ],
+      [
+        "message",
+        "why",
+        "bundle",
+        "version"
       ]
     ]
   },
@@ -6433,6 +6487,9 @@
         "error"
       ]
     ]
+  },
+  "discord_desktop_user_settings::platform::custom_theme": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/platform/custom_theme.rs"
   },
   "discord_desktop_user_settings_view::account": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/account/mod.rs",
@@ -6881,11 +6938,6 @@
         "message",
         "error",
         "reason"
-      ],
-      [
-        "message",
-        "media_mode",
-        "outcome"
       ]
     ]
   },
@@ -8174,6 +8226,20 @@
       [
         "message",
         "key"
+      ]
+    ]
+  },
+  "libdiscord::device::stored_overrides": {
+    "file": "misc/incubator/libdiscord/crates/client/src/device/stored_overrides.rs",
+    "events": [
+      [
+        "message",
+        "key"
+      ],
+      [
+        "message",
+        "key",
+        "reason"
       ]
     ]
   },
@@ -14045,14 +14111,7 @@
     "events": [
       [
         "message",
-        "experiment",
-        "now"
-      ],
-      [
-        "message",
-        "experiment",
-        "used",
-        "now"
+        "error"
       ]
     ]
   },
@@ -14547,6 +14606,10 @@
         "items",
         "activities",
         "first"
+      ],
+      [
+        "message",
+        "left_out"
       ],
       [
         "message",
@@ -15394,10 +15457,6 @@
       ],
       [
         "message",
-        "adapters"
-      ],
-      [
-        "message",
         "answered",
         "decodes",
         "waited_ms"
@@ -15508,11 +15567,6 @@
       [
         "message",
         "codec",
-        "deadline"
-      ],
-      [
-        "message",
-        "codec",
         "earlier",
         "waited_ms"
       ],
@@ -15531,19 +15585,8 @@
         "codec",
         "frame",
         "aperture",
-        "sps"
-      ],
-      [
-        "message",
-        "codec",
-        "luid",
-        "render_adapter"
-      ],
-      [
-        "message",
-        "codec",
-        "luid",
-        "why"
+        "sps",
+        "av1"
       ],
       [
         "message",
@@ -15653,11 +15696,6 @@
       [
         "message",
         "codec",
-        "why"
-      ],
-      [
-        "message",
-        "codec",
         "width",
         "height"
       ],
@@ -15667,10 +15705,6 @@
         "width",
         "height",
         "error"
-      ],
-      [
-        "message",
-        "deadline"
       ],
       [
         "message",
@@ -15729,16 +15763,6 @@
       [
         "message",
         "knob"
-      ],
-      [
-        "message",
-        "luid",
-        "verdicts"
-      ],
-      [
-        "message",
-        "luid",
-        "why"
       ],
       [
         "message",
@@ -15889,20 +15913,12 @@
       ],
       [
         "message",
-        "unopened"
-      ],
-      [
-        "message",
         "value"
       ],
       [
         "message",
         "verdict",
         "generation"
-      ],
-      [
-        "message",
-        "wait_ms"
       ],
       [
         "message",
