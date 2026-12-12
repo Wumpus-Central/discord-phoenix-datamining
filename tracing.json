@@ -2458,15 +2458,6 @@
       ]
     ]
   },
-  "discord_desktop_friends::nav::group_dm": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/group_dm.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_friends::nav::group_dm_edit": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/group_dm_edit.rs",
     "events": [
@@ -2628,6 +2619,15 @@
   },
   "discord_desktop_guild_settings::nav::settings::integrations_page": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/integrations_page.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_guild_settings_view::automod": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/automod.rs",
     "events": [
       [
         "message",
@@ -5657,15 +5657,6 @@
       ]
     ]
   },
-  "discord_desktop_safety::nav::settings::guild::automod": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/settings/guild/automod.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_safety::nav::settings::guild::safety::moderation": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/settings/guild/safety/moderation.rs",
     "events": [
@@ -7055,6 +7046,9 @@
       ]
     ]
   },
+  "discord_desktop_voice::voice::feedback": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/feedback.rs"
+  },
   "discord_desktop_voice::voice::focused_view": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/focused_view.rs",
     "events": [
@@ -7255,6 +7249,10 @@
       [
         "message",
         "active"
+      ],
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -9807,6 +9805,11 @@
         "message",
         "guild_id",
         "error"
+      ],
+      [
+        "message",
+        "kind",
+        "status"
       ]
     ]
   },
@@ -15601,6 +15604,16 @@
       ]
     ]
   },
+  "mana_gpui::fonts::installed": {
+    "file": "misc/incubator/libdiscord/desktop/mana-gpui/src/fonts.rs",
+    "events": [
+      [
+        "message",
+        "path",
+        "error"
+      ]
+    ]
+  },
   "mana_gpui::frame_watch": {
     "file": "misc/incubator/libdiscord/desktop/mana-gpui/src/frame_watch.rs",
     "events": [
@@ -15828,11 +15841,6 @@
       ],
       [
         "message",
-        "array_size",
-        "array_sharing"
-      ],
-      [
-        "message",
         "capability",
         "notes"
       ],
@@ -15860,39 +15868,12 @@
       ],
       [
         "message",
-        "frame_adapter"
-      ],
-      [
-        "message",
-        "frames",
-        "copies_per_frame",
-        "staged",
-        "direct",
-        "pooled",
-        "skipped",
-        "gpu",
-        "latency",
-        "every"
-      ],
-      [
-        "message",
         "key"
       ],
       [
         "message",
         "kind",
         "adapter_luid"
-      ],
-      [
-        "message",
-        "reason",
-        "array_size",
-        "array_sharing"
-      ],
-      [
-        "message",
-        "reason",
-        "frame_adapter"
       ],
       [
         "message",
@@ -15960,16 +15941,6 @@
         "message",
         "verdict",
         "generation"
-      ],
-      [
-        "message",
-        "wait_ms",
-        "budget_ms",
-        "polled"
-      ],
-      [
-        "message",
-        "why"
       ]
     ]
   },
@@ -16432,71 +16403,10 @@
       ],
       [
         "message",
-        "error",
-        "frames"
-      ],
-      [
-        "message",
-        "idle"
-      ],
-      [
-        "message",
         "input",
         "output",
         "format",
         "previous"
-      ],
-      [
-        "message",
-        "size",
-        "texture",
-        "format",
-        "render_target"
-      ]
-    ]
-  },
-  "video_render::d3d11_cross_adapter": {
-    "file": "misc/incubator/libdiscord/media_engine/components/video/video-render/src/d3d11_cross_adapter.rs",
-    "events": [
-      [
-        "message",
-        "busy",
-        "crossed",
-        "cross_completed",
-        "copied",
-        "render_completed"
-      ],
-      [
-        "message",
-        "decoder",
-        "renderer",
-        "decoder_high_priority",
-        "renderer_high_priority",
-        "timestamps"
-      ],
-      [
-        "message",
-        "device_total",
-        "layout"
-      ],
-      [
-        "message",
-        "error"
-      ],
-      [
-        "message",
-        "home",
-        "failed"
-      ],
-      [
-        "message",
-        "quarantined",
-        "live"
-      ],
-      [
-        "message",
-        "released",
-        "quarantined"
       ]
     ]
   },
@@ -16533,31 +16443,8 @@
       ]
     ]
   },
-  "video_render::d3d11_upload_ring": {
-    "file": "misc/incubator/libdiscord/media_engine/components/video/video-render/src/d3d11_upload_ring.rs",
-    "events": [
-      [
-        "message",
-        "adapter_luid",
-        "adapter"
-      ],
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "video_render::fence_wait": {
     "file": "misc/incubator/libdiscord/media_engine/foundation/gpu-share/src/fence_wait.rs"
-  },
-  "video_render::keyed": {
-    "file": "misc/incubator/libdiscord/media_engine/components/video/video-render/src/keyed.rs",
-    "events": [
-      [
-        "message",
-        "kind"
-      ]
-    ]
   },
   "video_render::prep": {
     "file": "misc/incubator/libdiscord/media_engine/components/video/video-render/src/prep.rs",
