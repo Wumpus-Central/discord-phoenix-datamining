@@ -1126,6 +1126,11 @@
   "CallVoiceStates": [
     "voice_states?"
   ],
+  "CameraCapture": [
+    "frame_rate",
+    "height",
+    "pixel_format"
+  ],
   "CameraDevice": [
     "formats"
   ],
@@ -1595,6 +1600,9 @@
     "remote_clip_id?"
   ],
   "ClipsSettings": [
+    "autoDeleteAfterDays?",
+    "autoDeleteEnabled?",
+    "autoDeleteScope?",
     "clipSignals?",
     "clipsEnabled?",
     "clipsLength?",
@@ -2231,7 +2239,8 @@
   ],
   "DeciderSignals": [
     "audioModelDataPerUser",
-    "gameEventData"
+    "gameEventData",
+    "participationByClipId?"
   ],
   "DeclarativeSaveResponse": [
     "declarative_settings_out_of_date?",
@@ -2305,6 +2314,7 @@
     "blocklist_at?",
     "blocklist_etag?",
     "body_at_ms?",
+    "body_key?",
     "etag?",
     "fetched_at_ms?",
     "non_games_at?",
@@ -2437,6 +2447,9 @@
   "Disconnect": [
     "room_id",
     "user_id"
+  ],
+  "DiscordAccessRequest": [
+    "note?"
   ],
   "Discount": [
     "amount?",
@@ -3163,6 +3176,7 @@
     "monthly_purchases?",
     "restricted_schedule?",
     "spending_limit?",
+    "subscription_purchases_allowed?",
     "teen_audit_log?",
     "users?"
   ],
@@ -3280,6 +3294,7 @@
   ],
   "Fingerprint": [
     "accounts?",
+    "codecs?",
     "installation_units?",
     "leveldb",
     "settings?"
@@ -3504,6 +3519,11 @@
   "GameOrganizationCharacterEligibilityResponse": [
     "characters"
   ],
+  "GameOrganizationGame": [
+    "icon?",
+    "id",
+    "name?"
+  ],
   "GameOrganizationInviteAcceptResponse": [
     "game_organization_join_failure_reason?",
     "game_organization_join_status",
@@ -3514,6 +3534,7 @@
     "application",
     "application_config?",
     "code",
+    "game?",
     "game_organization",
     "guild",
     "inviter_id"
@@ -3826,7 +3847,8 @@
     "status?"
   ],
   "GiftSubscriptionAgreementSummary": [
-    "id"
+    "id",
+    "renews?"
   ],
   "GiftingPrompt": [
     "gift_intent_secondary_action?",
@@ -4064,7 +4086,9 @@
     "name?"
   ],
   "GuildGameOrganizationResponse": [
+    "application?",
     "application_config?",
+    "game?",
     "game_organization"
   ],
   "GuildHomeSettings": [
@@ -4898,9 +4922,15 @@
     "children?",
     "scrollBehavior?"
   ],
+  "Interval": [
+    "endMs",
+    "startMs",
+    "userId"
+  ],
   "InvitableGameOrganization": [
     "application",
     "application_config?",
+    "game?",
     "game_organization"
   ],
   "Invite": [
@@ -5032,6 +5062,7 @@
   "InvoicePreview": [
     "currency?",
     "line_items?",
+    "order_summary?",
     "payment_legs?",
     "subtotal?",
     "tax?",
@@ -5141,6 +5172,14 @@
   ],
   "LabFeatures": [
     "toggleStates?"
+  ],
+  "LandingCatalog": [
+    "choices",
+    "tiers"
+  ],
+  "LargeLibraryPromptState": [
+    "dontShowAgain?",
+    "lastShownAt?"
   ],
   "LastMessages": [
     "guild_id",
@@ -5576,6 +5615,7 @@
   "Marker": [
     "attempts",
     "schema",
+    "stable?",
     "started_at",
     "version"
   ],
@@ -6568,6 +6608,16 @@
   "OrderSubscriptionPreview": [
     "subscription_trial_id?"
   ],
+  "OrderSummary": [
+    "lines",
+    "total_adjustments?",
+    "total_due"
+  ],
+  "OrderSummaryLine": [
+    "amount",
+    "label",
+    "type"
+  ],
   "OrderUpdate": [
     "order_id?",
     "revision?"
@@ -6577,9 +6627,6 @@
   ],
   "OsContext": [],
   "OtelContext": [],
-  "OutFrame": [
-    "op"
-  ],
   "Outbound": [
     "framesCaptured?",
     "framesEncoded?"
@@ -6764,6 +6811,9 @@
     "emojis?",
     "roles?",
     "stickers?"
+  ],
+  "Participation": [
+    "reach"
   ],
   "PartnerPerkRedirect": [
     "expires_at?",
@@ -7682,8 +7732,12 @@
     "surface?"
   ],
   "PublishDestination": [
+    "app_name_hint?",
+    "app_name_label?",
+    "app_name_placeholder?",
     "id?",
-    "label?"
+    "label?",
+    "needs_app_name?"
   ],
   "PublishHistoryEntry": [
     "id",
@@ -8449,7 +8503,8 @@
     "exclusive?",
     "id?",
     "text?",
-    "text_max_length?"
+    "text_max_length?",
+    "text_required?"
   ],
   "RenderedChoiceQuestion": [
     "choices?",
@@ -8606,6 +8661,9 @@
     "requests?",
     "since?",
     "wall_ms_total?"
+  ],
+  "RequiredListingsBody": [
+    "listings"
   ],
   "ResolvedGameOrganization": [
     "application_id",
@@ -9217,6 +9275,7 @@
     "incode_parameters?"
   ],
   "SessionClientInfo": [
+    "client?",
     "os?"
   ],
   "SessionDescription": [
@@ -9645,6 +9704,7 @@
     "fps?",
     "frozenAudioEvents?",
     "gameId?",
+    "liveRanking?",
     "localUserId"
   ],
   "State": [
@@ -10440,6 +10500,7 @@
     "monthly_purchases?",
     "restricted_schedule?",
     "spending_limit?",
+    "subscription_purchases_allowed?",
     "teen_audit_log?"
   ],
   "TeenAuditLog": [
@@ -10779,7 +10840,6 @@
     "url?",
     "width?"
   ],
-  "UnitSupervision": [],
   "UnlockedAchievement": [
     "achievementId",
     "dateUnlocked"
@@ -10910,12 +10970,15 @@
     "user_trial_offer?"
   ],
   "UserOfferFetch": [
+    "available_nudge?",
+    "offer_created?",
     "should_trigger_offer?",
     "user_discount_offer?",
     "user_trial_offer?"
   ],
   "UserOfferTriggerResponse": [
     "offer?",
+    "offer_created?",
     "retry_after?",
     "trigger_success?"
   ],
@@ -11335,6 +11398,9 @@
     "game_id?",
     "id?",
     "local_clip_id?",
+    "preview_poster_url?",
+    "preview_size?",
+    "preview_video_url?",
     "spritesheet_image_url?",
     "spritesheet_vtt_url?",
     "thumbnail_url?",
@@ -11381,14 +11447,29 @@
     "stale?"
   ],
   "Wire": [
+    "batch?",
     "burst_colors?",
     "burst_count?",
     "count?",
     "count_details?",
     "emoji?",
+    "error?",
+    "failed?",
+    "info?",
+    "instance_since?",
+    "lite?",
+    "live?",
+    "logs?",
     "me?",
     "me_burst?",
-    "me_vote?"
+    "me_vote?",
+    "outcome?",
+    "reason?",
+    "scope?",
+    "states?",
+    "status?",
+    "truncated?",
+    "type"
   ],
   "WireAccountLinkingCampaign": [
     "application_id",

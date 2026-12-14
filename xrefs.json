@@ -93,6 +93,13 @@
     "routes": [
       "/channels/{}/{}/threads/{}/{}"
     ],
+    "experiments": [
+      "2025-11-global-frame-pool-lock",
+      "2026-02-go-live-hdr",
+      "2026-02-wgc-dirty-regions-all",
+      "2026-06_guild_rooms",
+      "2026-11-windows-subwindow-capture"
+    ],
     "tracing": [
       "libdiscord::cache_lock"
     ]
@@ -116,6 +123,11 @@
   "misc/incubator/libdiscord/crates/client/src/client/event.rs": {
     "tracing": [
       "libdiscord::client::event"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/client/src/client/gateway_capture.rs": {
+    "tracing": [
+      "libdiscord_gateway::events"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/client/state_access.rs": {
@@ -240,10 +252,8 @@
   },
   "misc/incubator/libdiscord/crates/client/src/ops/apex_exposure.rs": {
     "experiments": [
-      "2026-03-ios-audio-interrupt-handling",
-      "2026-03-krisp-stats-collection",
-      "2026-05-screenshare-picker-wgc",
-      "2026-08-ad-topic-opt-out-client"
+      "2026-08-android-jank-per-screen",
+      "2026-10-ios-jank-per-screen"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/app_channels.rs": {
@@ -260,6 +270,9 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/application_widgets.rs": {
+    "routes": [
+      "/applications/{}/widget-configs"
+    ],
     "tracing": [
       "libdiscord::ops::application_widgets"
     ]
@@ -272,11 +285,6 @@
   "misc/incubator/libdiscord/crates/client/src/ops/av_error_active.rs": {
     "tracing": [
       "libdiscord::av_error"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/client/src/ops/av_overrides.rs": {
-    "experiments": [
-      "2026-12-windows-vsr"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/background/mod.rs": {
@@ -312,8 +320,7 @@
       "/settings/{}"
     ],
     "tracing": [
-      "libdiscord::ops::billing",
-      "libdiscord::ops::nitro_subscriber_home"
+      "libdiscord::ops::billing"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/blocked_domains.rs": {
@@ -475,17 +482,6 @@
       "libdiscord::ops::emoji_picker"
     ]
   },
-  "misc/incubator/libdiscord/crates/client/src/ops/experiments.rs": {
-    "experiments": [
-      "2023-09_iar_dsa_webform"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/client/src/ops/experiments/legacy_exposures.rs": {
-    "experiments": [
-      "2022-07_voice_in_threads",
-      "2025-06_native_intents"
-    ]
-  },
   "misc/incubator/libdiscord/crates/client/src/ops/experiments/staff_list.rs": {
     "tracing": [
       "libdiscord::ops::experiments"
@@ -506,10 +502,12 @@
       "libdiscord::ops::friend_online"
     ]
   },
-  "misc/incubator/libdiscord/crates/client/src/ops/game_claim.rs": {
+  "misc/incubator/libdiscord/crates/client/src/ops/game_art.rs": {
     "experiments": [
-      "2026-02_game_claim_coachmark"
-    ],
+      "2026-07-attachment-image-ladder"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/client/src/ops/game_claim.rs": {
     "tracing": [
       "libdiscord::ops::game_claim"
     ]
@@ -525,11 +523,6 @@
     ],
     "tracing": [
       "libdiscord::ops::game_console"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/client/src/ops/game_exit_promo.rs": {
-    "tracing": [
-      "libdiscord::ops::game_exit_promo"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/game_server_shop.rs": {
@@ -585,7 +578,8 @@
       "/streams/{}/notify"
     ],
     "tracing": [
-      "libdiscord::ops::go_live"
+      "libdiscord::ops::go_live",
+      "libdiscord::ops::go_live::auto_quality"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/group_dms.rs": {
@@ -617,6 +611,9 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/guild_powerups_notify.rs": {
+    "experiments": [
+      "2025-08_portkey_enabled"
+    ],
     "tracing": [
       "libdiscord::ops::guild_powerups_notify"
     ]
@@ -629,6 +626,11 @@
   "misc/incubator/libdiscord/crates/client/src/ops/guild_templates.rs": {
     "tracing": [
       "libdiscord::ops::guild_templates"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/client/src/ops/guild_view_exposures.rs": {
+    "experiments": [
+      "2026-03_guild_official_messages"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/history.rs": {
@@ -700,6 +702,9 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/media.rs": {
+    "experiments": [
+      "2026-07-attachment-image-ladder"
+    ],
     "tracing": [
       "libdiscord::ops::media"
     ]
@@ -724,7 +729,8 @@
       "/channels/{}/messages/{}"
     ],
     "tracing": [
-      "libdiscord::ops::messages"
+      "libdiscord::ops::messages",
+      "libdiscord::ops::reactions"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/mobile_game_communities.rs": {
@@ -909,14 +915,14 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/required_actions.rs": {
-    "experiments": [
-      "2026-08-tiny-bronco"
-    ],
     "tracing": [
       "libdiscord::ops::required_actions"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/rich_presence.rs": {
+    "routes": [
+      "/oauth2/applications/{}/assets"
+    ],
     "tracing": [
       "libdiscord::ops::rich_presence"
     ]
@@ -961,8 +967,8 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/settings/dismissible.rs": {
-    "strings": [
-      "CANCEL"
+    "tracing": [
+      "libdiscord::ops::settings::dismissible"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/settings/edits.rs": {
@@ -977,17 +983,9 @@
       "/users/@me/relationships/{}"
     ]
   },
-  "misc/incubator/libdiscord/crates/client/src/ops/settings_sidebar.rs": {
-    "tracing": [
-      "libdiscord::ops::settings_sidebar"
-    ]
-  },
   "misc/incubator/libdiscord/crates/client/src/ops/soundboard.rs": {
     "routes": [
       "/soundboard-sounds/{}/guild/{}"
-    ],
-    "strings": [
-      "SOUNDBOARD"
     ],
     "tracing": [
       "libdiscord::ops::soundboard"
@@ -998,9 +996,10 @@
       "libdiscord::ops::status_page"
     ]
   },
-  "misc/incubator/libdiscord/crates/client/src/ops/sticker_popout.rs": {
+  "misc/incubator/libdiscord/crates/client/src/ops/stickers.rs": {
     "routes": [
       "/sticker-packs/{}",
+      "/stickers/{}",
       "/stickers/{}/guild"
     ]
   },
@@ -1100,26 +1099,7 @@
   },
   "misc/incubator/libdiscord/crates/client/src/ops/voice.rs": {
     "experiments": [
-      "2025-12-proportional-vad-indicator",
-      "2025-12-wmf-gpu-encode",
-      "2026-01-wmf-gpu-encode-intel",
-      "2026-02-process-boost-on-voice",
-      "2026-03-audio-effects-probe",
-      "2026-04-voice-gateway-protocol-version",
-      "2026-05-av1-bitrate-tuning",
-      "2026-05-ios-video-stabilization",
-      "2026-06-server-ladder",
-      "2026-06-wmf-cpu-encode-intel",
-      "2026-08-audio-fidelity",
-      "2026-08-mute-aware-noise-cancellation",
-      "2026-10-avx512-entropy-histogram",
-      "2026-10-desktop-general-perf",
-      "2026-10-voice-quality-scoring",
-      "2026-10-windows-playout-buffer-duration",
-      "2026-11-screen-share-dtx",
-      "2026-11-voice-dtx-forward-all",
-      "2026-12-krisp-bf16-sgemv",
-      "2026-12-vmaf-on-the-gpu"
+      "2026-06_guild_rooms"
     ],
     "tracing": [
       "libdiscord::ops::voice"
@@ -1152,6 +1132,9 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/voice_input.rs": {
+    "experiments": [
+      "2026-08-audio-fidelity"
+    ],
     "tracing": [
       "libdiscord::ops::voice_input"
     ]
@@ -1180,9 +1163,6 @@
     "routes": [
       "/wishlists/{}"
     ],
-    "strings": [
-      "REMOVE"
-    ],
     "tracing": [
       "libdiscord::ops::wishlist"
     ]
@@ -1201,11 +1181,6 @@
   "misc/incubator/libdiscord/crates/client/src/resource.rs": {
     "tracing": [
       "libdiscord::resource"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/client/src/rpc/content_parsed.rs": {
-    "experiments": [
-      "2026-03-soundmoji-rendering"
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/rpc/handlers.rs": {
@@ -1271,6 +1246,42 @@
       "libdiscord_clips::ranking::features"
     ]
   },
+  "misc/incubator/libdiscord/crates/clips/src/ranking/live.rs": {
+    "tracing": [
+      "libdiscord_clips::ranking::live"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/clips/src/ranking/live/report.rs": {
+    "tracing": [
+      "libdiscord_clips::ranking::live::report"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/clips/src/signals/lol.rs": {
+    "strings": [
+      "CLIPS_LOL_BARON_KILL_SUBTITLE",
+      "CLIPS_LOL_BARON_STEAL_SUBTITLE",
+      "CLIPS_LOL_CHAMPION_KILL_IS_ASSISTER",
+      "CLIPS_LOL_CHAMPION_KILL_IS_KILLER",
+      "CLIPS_LOL_CHAMPION_KILL_IS_VICTIM",
+      "CLIPS_LOL_DEFEAT_SUBTITLE",
+      "CLIPS_LOL_DRAGON_KILL_SUBTITLE",
+      "CLIPS_LOL_DRAGON_STEAL_SUBTITLE",
+      "CLIPS_LOL_INHIBITOR_KILL_SUBTITLE",
+      "CLIPS_LOL_ITEM_PURCHASE_SUBTITLE",
+      "CLIPS_LOL_LEVEL_UP_SUBTITLE",
+      "CLIPS_LOL_MULTIKILL_PENTAKILL_SUBTITLE",
+      "CLIPS_LOL_TURRET_KILL_SUBTITLE",
+      "CLIPS_LOL_VICTORY_SUBTITLE"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/clips/src/signals/team_fight.rs": {
+    "strings": [
+      "CLIPS_DOTA2_TEAM_FIGHT_SUBTITLE",
+      "CLIPS_DOTA2_TEAM_FIGHT_WIN_SUBTITLE",
+      "CLIPS_LOL_TEAM_FIGHT_SUBTITLE",
+      "CLIPS_LOL_TEAM_FIGHT_WIN_SUBTITLE"
+    ]
+  },
   "misc/incubator/libdiscord/crates/cloudsync/src/context.rs": {
     "tracing": [
       "libdiscord_cloudsync::context"
@@ -1294,6 +1305,10 @@
   },
   "misc/incubator/libdiscord/crates/conjure-model/src/design_feedback.rs": {
     "strings": [
+      "CONJURE_APP_DESCRIPTION",
+      "CONJURE_PUBLISHED_POPOUT_NAME",
+      "CONJURE_PUBLISH_CHANGES_APP_ICON",
+      "CONJURE_PUBLISH_CHANGES_COVER",
       "CONJURE_TIP_BOT_PERMISSIONS_ALLOW",
       "CONJURE_TIP_BOT_PERMISSIONS_ALLOW_OR_REMOVE",
       "CONJURE_TIP_BOT_PERMISSIONS_REMOVE",
@@ -1322,6 +1337,11 @@
       "libdiscord_disk::kv"
     ]
   },
+  "misc/incubator/libdiscord/crates/disk/src/landed_rows.rs": {
+    "tracing": [
+      "libdiscord_disk::landed_rows"
+    ]
+  },
   "misc/incubator/libdiscord/crates/disk/src/persist.rs": {
     "tracing": [
       "libdiscord_disk::persist"
@@ -1344,11 +1364,7 @@
   },
   "misc/incubator/libdiscord/crates/disk/src/sqlite.rs": {
     "tracing": [
-      "libdiscord_disk::sqlite"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/disk/src/sqlite/integrity.rs": {
-    "tracing": [
+      "libdiscord_disk::sqlite",
       "libdiscord_disk::sqlite::integrity"
     ]
   },
@@ -1483,9 +1499,20 @@
   },
   "misc/incubator/libdiscord/crates/experiments/src/def/mod.rs": {
     "experiments": [
-      "2026-03-soundmoji-rendering",
-      "2026-05-av1-bitrate-tuning",
-      "2026-06-server-ladder"
+      "2022-07_voice_in_threads",
+      "2025-06_native_intents",
+      "2025-10-collectibles-custom-cursors",
+      "2025-12-hdr-accessibility-setting",
+      "2026-02-callkit-metric-collection",
+      "2026-02-mobile-volume-output-slider-removal",
+      "2026-03_guild_official_messages",
+      "2026-05-frontier-tuning",
+      "2026-09-declarative-notification-settings-redesign",
+      "2026-10-summary-reminder-notif-re-revival",
+      "2026-11-notify-friends-on-custom-status-update",
+      "2026-12-contextual-mention-badge-colors",
+      "2026-12-custom-typing-indicator-desktop",
+      "2026-12-virtual-backgrounds-android"
     ],
     "strings": [
       "COMMUNITY"
@@ -1495,6 +1522,11 @@
     "experiments": [
       "2025-04-native-markdown",
       "2025-09-sensitive-content-self-harm"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/gateway/src/frame.rs": {
+    "tracing": [
+      "libdiscord_gateway::frame"
     ]
   },
   "misc/incubator/libdiscord/crates/gateway/src/session.rs": {
@@ -1518,6 +1550,12 @@
     ]
   },
   "misc/incubator/libdiscord/crates/http/src/client.rs": {
+    "routes": [
+      "/__development/link",
+      "/generated-pools/{}",
+      "/guilds/{}/discovery-categories/{}",
+      "/users/@me/survey/{}/seen"
+    ],
     "tracing": [
       "libdiscord::http",
       "libdiscord_http::client"
@@ -1608,9 +1646,16 @@
       "/users/@me/billing/subscriptions/{}/preview"
     ]
   },
+  "misc/incubator/libdiscord/crates/http/src/routes/billing_orders.rs": {
+    "routes": [
+      "/billing/orders/{}",
+      "/billing/orders/{}/discard"
+    ]
+  },
   "misc/incubator/libdiscord/crates/http/src/routes/calls.rs": {
     "routes": [
       "/channels/{}/call",
+      "/channels/{}/call/ring",
       "/channels/{}/call/stop-ringing"
     ]
   },
@@ -1630,6 +1675,7 @@
       "/channels/{}",
       "/conjure/projects/{}",
       "/conjure/projects/{}/collaborator-install",
+      "/conjure/projects/{}/discord-mcp-access",
       "/conjure/projects/{}/preview-dm",
       "/conjure/projects/{}/server",
       "/conjure/projects/{}/unpublish"
@@ -1661,7 +1707,6 @@
   "misc/incubator/libdiscord/crates/http/src/routes/discovery.rs": {
     "routes": [
       "/guilds/{}/discoverable-content",
-      "/guilds/{}/discovery-categories/{}",
       "/guilds/{}/discovery-metadata",
       "/guilds/{}/members/@me",
       "/index/servers/{}"
@@ -1740,12 +1785,6 @@
   "misc/incubator/libdiscord/crates/http/src/routes/games.rs": {
     "routes": [
       "/content-inventory/users/@me/similar-games/{}"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/http/src/routes/google_play.rs": {
-    "routes": [
-      "/billing/orders/{}",
-      "/billing/orders/{}/discard"
     ]
   },
   "misc/incubator/libdiscord/crates/http/src/routes/greet.rs": {
@@ -2000,6 +2039,11 @@
   "misc/incubator/libdiscord/crates/http/src/routes/scheduled_messages.rs": {
     "routes": [
       "/users/@me/scheduled-messages/{}"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/http/src/routes/settings.rs": {
+    "routes": [
+      "/users/@me/settings-proto/{}"
     ]
   },
   "misc/incubator/libdiscord/crates/http/src/routes/soundboard.rs": {
@@ -2276,6 +2320,7 @@
       "SYSTEM_MESSAGE_THREAD_MEMBER_ADD",
       "SYSTEM_MESSAGE_THREAD_MEMBER_REMOVE",
       "SYSTEM_MESSAGE_THREAD_MEMBER_REMOVE_SELF_MOBILE",
+      "SYSTEM_MESSAGE_THREAD_NAME_CHANGE2",
       "THREAD_STARTER_MESSAGE_NOT_LOADED",
       "UNLINKED_GAME_PLAYER_MESSAGES_ONE_MOBILE",
       "VOICE_SESSION_ENDED_SYSTEM_MESSAGE",
@@ -2387,6 +2432,11 @@
       "libdiscord_ops_analytics::updater_analytics::module_stats"
     ]
   },
+  "misc/incubator/libdiscord/crates/ops-analytics/src/video_qoe_analytics.rs": {
+    "tracing": [
+      "libdiscord_ops_analytics::video_qoe_analytics"
+    ]
+  },
   "misc/incubator/libdiscord/crates/ops-app-channels/src/app_channels.rs": {
     "tracing": [
       "libdiscord_ops_app_channels::app_channels"
@@ -2407,6 +2457,11 @@
       "/discovery/applications/{}/store"
     ]
   },
+  "misc/incubator/libdiscord/crates/ops-apps/src/opportunistic_apps.rs": {
+    "tracing": [
+      "libdiscord_ops_apps::opportunistic_apps"
+    ]
+  },
   "misc/incubator/libdiscord/crates/ops-chat/src/channel_notices.rs": {
     "tracing": [
       "libdiscord_ops_chat::channel_notices"
@@ -2419,7 +2474,8 @@
   },
   "misc/incubator/libdiscord/crates/ops-clips/src/autoclips.rs": {
     "tracing": [
-      "libdiscord_ops_clips::autoclips"
+      "libdiscord_ops_clips::autoclips",
+      "libdiscord_ops_clips::live"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-clips/src/autoclips/listeners.rs": {
@@ -2440,11 +2496,6 @@
       "libdiscord_ops_clips::autoclips::montage"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-clips/src/autoclips/post_session_offer.rs": {
-    "tracing": [
-      "libdiscord_ops_clips::autoclips::post_session_offer"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-clips/src/autoclips/recap.rs": {
     "tracing": [
       "libdiscord_ops_clips::autoclips::recap"
@@ -2460,37 +2511,23 @@
       "/channels/{}/messages"
     ],
     "tracing": [
-      "libdiscord_ops_clips::clips"
+      "libdiscord_ops_clips::clips",
+      "libdiscord_ops_clips::live"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-clips/src/clips/clip_message_notice.rs": {
+  "misc/incubator/libdiscord/crates/ops-clips/src/clips/auto_delete.rs": {
     "tracing": [
-      "libdiscord_ops_clips::clips::clip_message_notice"
+      "libdiscord_ops_clips::clips::auto_delete"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-clips/src/clips/ea_announcement.rs": {
+  "misc/incubator/libdiscord/crates/ops-clips/src/clips/export_markers.rs": {
     "tracing": [
-      "libdiscord_ops_clips::clips::ea_announcement"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-clips/src/clips/library_off_education.rs": {
-    "tracing": [
-      "libdiscord_ops_clips::clips::library_off_education"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-clips/src/clips/library_voice_banner.rs": {
-    "tracing": [
-      "libdiscord_ops_clips::clips::library_voice_banner"
+      "libdiscord_ops_clips::clips::export_markers"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-clips/src/clips/ntp.rs": {
     "tracing": [
       "libdiscord_ops_clips::clips::ntp::io"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-clips/src/clips/rtc_mode_row.rs": {
-    "tracing": [
-      "libdiscord_ops_clips::clips::rtc_mode_row"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-clips/src/live.rs": {
@@ -2527,9 +2564,19 @@
       "libdiscord_ops_conjure::conjure::composer_drafts"
     ]
   },
+  "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/copy_widget_offer.rs": {
+    "tracing": [
+      "libdiscord_ops_conjure::conjure::copy_widget_offer"
+    ]
+  },
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/debug.rs": {
     "tracing": [
       "libdiscord::conjure"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/deep_links.rs": {
+    "tracing": [
+      "libdiscord_ops_conjure::conjure::deep_links"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/device_permissions.rs": {
@@ -2542,6 +2589,14 @@
       "libdiscord_ops_conjure::conjure::devtools_snapshots"
     ]
   },
+  "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/discord_access.rs": {
+    "strings": [
+      "CONJURE_DISCORD_ACCESS_DONE_ALLOWED",
+      "CONJURE_DISCORD_ACCESS_DONE_DECLINED",
+      "CONJURE_DISCORD_ACCESS_FAILED",
+      "CONJURE_DISCORD_ACCESS_OWNER_ONLY"
+    ]
+  },
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/game_capture.rs": {
     "tracing": [
       "libdiscord_ops_conjure::conjure::game_capture",
@@ -2551,6 +2606,11 @@
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/game_setting.rs": {
     "tracing": [
       "libdiscord::conjure"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/landing_catalog.rs": {
+    "tracing": [
+      "libdiscord_ops_conjure::conjure::landing_catalog"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/link_embeds.rs": {
@@ -2596,6 +2656,11 @@
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/overlay.rs": {
     "tracing": [
       "libdiscord_ops_conjure::conjure::overlay"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/pinned_apps.rs": {
+    "tracing": [
+      "libdiscord_ops_conjure::conjure::pinned_apps"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/prefetch.rs": {
@@ -2682,16 +2747,6 @@
       "libdiscord_ops_devtools::storefront_preview"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-discovery/src/games_tab_coachmark.rs": {
-    "tracing": [
-      "libdiscord_ops_discovery::games_tab_coachmark"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-expressions/src/emoji_picker.rs": {
-    "tracing": [
-      "libdiscord_ops_expressions::emoji_picker"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-external-reports/src/crash_report.rs": {
     "tracing": [
       "libdiscord_ops_external_reports::crash_report"
@@ -2743,11 +2798,6 @@
   "misc/incubator/libdiscord/crates/ops-forums/src/forum_posts.rs": {
     "tracing": [
       "libdiscord_ops_forums::forum_posts"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-forums/src/forum_upsell.rs": {
-    "tracing": [
-      "libdiscord_ops_forums::forum_upsell"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-forums/src/forums.rs": {
@@ -2820,10 +2870,6 @@
     "routes": [
       "/guilds/{}/auto-moderation/report-raid"
     ],
-    "strings": [
-      "CONFIRM",
-      "GUILD_AUTOMOD_REMOVE_MENTION_RAID_MODAL_BODY"
-    ],
     "tracing": [
       "libdiscord_ops_guild_settings::moderation"
     ]
@@ -2854,16 +2900,6 @@
   "misc/incubator/libdiscord/crates/ops-invites/src/invites.rs": {
     "routes": [
       "/invites/{}"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-overlay/src/overlay_notifications.rs": {
-    "tracing": [
-      "libdiscord_ops_overlay::overlay_notifications"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-pinot/src/pinot.rs": {
-    "tracing": [
-      "libdiscord_ops_pinot::pinot"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-premium/src/app_subscriptions.rs": {
@@ -2899,9 +2935,9 @@
       "libdiscord_ops_profile::application_widgets"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-profile/src/edit_profile_badge.rs": {
+  "misc/incubator/libdiscord/crates/ops-profile/src/custom_typing_indicator_saving.rs": {
     "tracing": [
-      "libdiscord_ops_profile::edit_profile_badge"
+      "libdiscord_ops_profile::custom_typing_indicator_saving"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-profile/src/profile_widget_suggested_games.rs": {
@@ -2951,8 +2987,7 @@
   "misc/incubator/libdiscord/crates/ops-quests/src/surveys/embedded_survey.rs": {
     "routes": [
       "/users/@me/embedded-survey/{}",
-      "/users/@me/embedded-surveys/{}/responses",
-      "/users/@me/survey/{}/seen"
+      "/users/@me/embedded-surveys/{}/responses"
     ],
     "tracing": [
       "libdiscord_ops_quests::surveys::embedded_survey"
@@ -2994,11 +3029,6 @@
       "libdiscord_ops_shop::creator_admin"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-shop/src/devtools_billing.rs": {
-    "experiments": [
-      "2026-02-gift-cards"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-shop/src/game_shop_config.rs": {
     "tracing": [
       "libdiscord_ops_shop::game_shop_config"
@@ -3037,11 +3067,6 @@
       "libdiscord_ops_shop::orb_void"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-shop/src/orb_wallet_analytics.rs": {
-    "tracing": [
-      "libdiscord_ops_shop::orb_wallet_analytics"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-shop/src/orbs_arcade.rs": {
     "tracing": [
       "libdiscord_ops_shop::orbs_arcade"
@@ -3056,6 +3081,11 @@
   "misc/incubator/libdiscord/crates/ops-shop/src/premium_upsell_core.rs": {
     "tracing": [
       "libdiscord_ops_shop::premium_upsell_core"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/ops-shop/src/shop_own_profile.rs": {
+    "tracing": [
+      "libdiscord_ops_shop::shop_own_profile"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-shop/src/shop_similar_items.rs": {
@@ -3100,29 +3130,12 @@
       "libdiscord_ops_store::writer"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-surfaces/src/build_override.rs": {
-    "routes": [
-      "/__development/link"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-surfaces/src/checkpoint/intro_entrypoint.rs": {
-    "tracing": [
-      "libdiscord_ops_surfaces::checkpoint::intro_entrypoint"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-surfaces/src/checkpoint/relaunch.rs": {
-    "tracing": [
-      "libdiscord_ops_surfaces::checkpoint::relaunch"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-surfaces/src/client_access.rs": {
+    "experiments": [
+      "2026-11-phoenix-app-access"
+    ],
     "tracing": [
       "libdiscord_ops_surfaces::client_access"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-surfaces/src/devtools_panels.rs": {
-    "routes": [
-      "/generated-pools/{}"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-surfaces/src/devtools_profile_effect_editor.rs": {
@@ -3191,11 +3204,6 @@
       "libdiscord_ops_surfaces::safety_flows"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-surfaces/src/sponsored_content.rs": {
-    "experiments": [
-      "2026-08-ad-topic-opt-out-client"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-surfaces/src/tutorial_indicators.rs": {
     "tracing": [
       "libdiscord_ops_surfaces::tutorial_indicators"
@@ -3239,11 +3247,6 @@
       "libdiscord_ops_voice::guild_rooms_sync"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-voice/src/nitro_premium_sounds.rs": {
-    "tracing": [
-      "libdiscord_ops_voice::nitro_premium_sounds"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-voice/src/oop_media.rs": {
     "tracing": [
       "libdiscord_ops_voice::oop_media"
@@ -3274,11 +3277,6 @@
       "libdiscord_ops_voice::rtc_regions"
     ]
   },
-  "misc/incubator/libdiscord/crates/ops-voice/src/soundboard_coachmark.rs": {
-    "tracing": [
-      "libdiscord_ops_voice::soundboard_coachmark"
-    ]
-  },
   "misc/incubator/libdiscord/crates/ops-voice/src/soundshare_report.rs": {
     "tracing": [
       "libdiscord::go_live::soundshare"
@@ -3287,16 +3285,6 @@
   "misc/incubator/libdiscord/crates/ops-voice/src/stream_drawing.rs": {
     "tracing": [
       "libdiscord_ops_voice::stream_drawing"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-voice/src/stream_drawing/streamer_education.rs": {
-    "tracing": [
-      "libdiscord_ops_voice::stream_drawing::streamer_education"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-voice/src/stream_drawing/viewer_education.rs": {
-    "tracing": [
-      "libdiscord_ops_voice::stream_drawing::viewer_education"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-voice/src/voice.rs": {
@@ -3313,12 +3301,6 @@
   "misc/incubator/libdiscord/crates/ops-voice/src/voice_last_session.rs": {
     "tracing": [
       "libdiscord_ops_voice::voice_last_session"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/ops-voice/src/voice_ui_experiments.rs": {
-    "experiments": [
-      "2026-10-stage-unified-call",
-      "2026-10-stage-unified-call-user"
     ]
   },
   "misc/incubator/libdiscord/crates/ops-voice/src/webtransport_datagrams/hub.rs": {
@@ -3370,13 +3352,8 @@
     ]
   },
   "misc/incubator/libdiscord/crates/state-core/src/channel_map.rs": {
-    "experiments": [
-      "2022-07_voice_in_threads",
-      "2026-03-soundmoji-rendering"
-    ],
     "strings": [
       "CHANNEL_BROWSER_DISABLED_BY_CATEGORY",
-      "COMMUNITY",
       "DEFAULT_CHANNELS_DISABLED_PRIVATE",
       "GUILD_AUTOMOD_REMOVED_MESSAGE_TOAST"
     ]
@@ -3449,6 +3426,7 @@
   },
   "misc/incubator/libdiscord/crates/types-models/src/app_link.rs": {
     "routes": [
+      "/@me/{}",
       "/activities/{}",
       "/app/invite-with-guild-onboarding/{}",
       "/app/{}/{}",
@@ -3459,6 +3437,7 @@
       "/channels/{}/{}/{}",
       "/channels/{}/{}/{}/{}",
       "/channels/{}/{}/{}/{}d{}",
+      "/conjure/app/{}",
       "/conjure/{}",
       "/connections/{}/error",
       "/connections/{}/error?error-code={}",
@@ -3508,26 +3487,7 @@
   "misc/incubator/libdiscord/crates/views/src/channel_permissions.rs": {
     "strings": [
       "ADD_REACTIONS",
-      "CREATE_FORUM_POSTS",
-      "KEYBIND_PUSH_TO_TALK_PRIORITY",
-      "READ_MESSAGE_HISTORY",
-      "ROLE_PERMISSIONS_READ_MESSAGE_HISTORY_WITH_TIV_DESCRIPTION_TEXT_DISABLED",
-      "ROLE_PERMISSIONS_SECTION_FORUMS",
-      "ROLE_PERMISSIONS_SECTION_FORUMS_DESCRIPTION",
-      "ROLE_PERMISSIONS_SECTION_MEDIA_CHANNEL",
-      "ROLE_PERMISSIONS_SECTION_MEDIA_CHANNEL_DESCRIPTION",
-      "ROLE_PERMISSIONS_SECTION_VOICE_CHAT",
-      "ROLE_PERMISSIONS_SECTION_VOICE_CHAT_DESCRIPTION",
-      "ROLE_PERMISSIONS_SEND_MESSAGES_WITH_FORUMS_DESCRIPTION_TEXT_DISABLED",
-      "ROLE_PERMISSIONS_SEND_MESSAGES_WITH_TIV_DESCRIPTION_TEXT_DISABLED",
-      "SEND_MESSAGES"
-    ]
-  },
-  "misc/incubator/libdiscord/crates/views/src/info.rs": {
-    "strings": [
-      "CREATE_INSTANT_INVITE",
-      "MANAGE_CHANNEL",
-      "VIEW_CHANNEL"
+      "KEYBIND_PUSH_TO_TALK_PRIORITY"
     ]
   },
   "misc/incubator/libdiscord/crates/voice/src/call.rs": {
@@ -3543,13 +3503,16 @@
   },
   "misc/incubator/libdiscord/crates/voice/src/call/engine_event.rs": {
     "tracing": [
-      "libdiscord_voice::call",
       "libdiscord_voice::call::engine_event"
     ]
   },
   "misc/incubator/libdiscord/crates/voice/src/call/gateway.rs": {
     "tracing": [
-      "libdiscord_voice::call::gateway",
+      "libdiscord_voice::call::gateway"
+    ]
+  },
+  "misc/incubator/libdiscord/crates/voice/src/call/gateway_log.rs": {
+    "tracing": [
       "libdiscord_voice::gateway"
     ]
   },
@@ -3613,11 +3576,6 @@
       "discord_desktop_app_api::chat::component_select"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/chat/custom_reminder.rs": {
-    "strings": [
-      "CANCEL"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/chat/expression_picker.rs": {
     "tracing": [
       "discord_desktop_app_api::chat::expression_picker"
@@ -3638,6 +3596,11 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/clips/gallery.rs": {
     "tracing": [
       "discord_desktop_app_api::clips::gallery"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/clips/writes.rs": {
+    "tracing": [
+      "discord_desktop_app_api::clips::writes"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/feature_hooks.rs": {
@@ -3662,6 +3625,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/modal/ask.rs": {
     "strings": [
+      "E2EE_PERSISTENT_KEYS_ERROR_BODY",
       "LEAVE_SERVER",
       "LEAVE_SERVER_TITLE",
       "OKAY"
@@ -3702,11 +3666,6 @@
       "LEAVE_GROUP_DM"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/profile_upsell.rs": {
-    "tracing": [
-      "discord_desktop_app_api::nav::profile_upsell"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/settings/user/clips_page_shared.rs": {
     "tracing": [
       "discord_desktop_app_api::nav::settings::user::clips_page_shared"
@@ -3739,7 +3698,13 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/voice.rs": {
     "tracing": [
-      "discord_desktop_app_api::voice"
+      "discord_desktop_app_api::voice",
+      "discord_desktop_app_api::voice::call_chat_toasts"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/voice/device_menu.rs": {
+    "tracing": [
+      "discord_desktop_app_api::voice::device_menu"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/voice/not_friend.rs": {
@@ -3757,14 +3722,9 @@
       "discord_desktop_apps_view::app_dm_dialogs"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/game_server_join.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/components/selects.rs": {
     "tracing": [
-      "discord_desktop_apps_view::game_server_join"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/game_servers.rs": {
-    "tracing": [
-      "discord_desktop_apps_view::game_servers"
+      "discord_desktop_apps_view::components::selects"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/interaction_modal.rs": {
@@ -3786,6 +3746,11 @@
     ],
     "tracing": [
       "discord_desktop_apps_view::interaction_modal"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/storefront_details.rs": {
+    "tracing": [
+      "discord_desktop_apps_view::storefront_details"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/activities/change.rs": {
@@ -3821,11 +3786,6 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/app_storefront.rs": {
     "tracing": [
       "discord_desktop_apps::nav::app_storefront"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/app_storefront_details.rs": {
-    "tracing": [
-      "discord_desktop_apps::nav::app_storefront_details"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/apps/authorize_modal.rs": {
@@ -3920,11 +3880,6 @@
       "discord_desktop_apps::nav::game_profile::sections"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/linked_lobby_header.rs": {
-    "tracing": [
-      "discord_desktop_apps::nav::linked_lobby_header"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/settings/game_report.rs": {
     "tracing": [
       "discord_desktop_apps::nav::settings::game_report"
@@ -3955,11 +3910,6 @@
       "discord_desktop_auth_view::login"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-auth-view/src/login_invite.rs": {
-    "strings": [
-      "SOUNDPACK_WINTER_LABEL"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-auth-view/src/mfa.rs": {
     "tracing": [
       "discord_desktop_auth_view::mfa"
@@ -3980,9 +3930,14 @@
       "discord_desktop_auth_view::shared"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-auth/src/login.rs": {
-    "tracing": [
-      "discord_desktop_auth::login"
+  "misc/incubator/libdiscord/desktop/discord-desktop-auth/src/login/one_time_login.rs": {
+    "strings": [
+      "CANCEL"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-auth/src/login/unauthed_report.rs": {
+    "strings": [
+      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-auth/src/mfa.rs": {
@@ -4079,12 +4034,9 @@
       "discord_desktop_boosting::nav::settings::user::guild_boosting"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/channel_overview/voice_app.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/channel_add_access.rs": {
     "strings": [
-      "CATEGORY_NAME",
-      "FORM_LABEL_CHANNEL_NAME",
-      "FORUM_POST_TITLE",
-      "THREAD_NAME"
+      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/create_channel.rs": {
@@ -4110,14 +4062,12 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/forum_post_permission.rs": {
     "strings": [
-      "CANCEL",
       "FORUM_CHANNEL_ONBOARDING_PERMISSION_MODAL_TITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/guild_menu.rs": {
     "strings": [
-      "LEAVE_HUB",
-      "LEAVE_SERVER"
+      "CREATE_CATEGORY"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/linked_lobby_edit.rs": {
@@ -4150,24 +4100,9 @@
       "discord_desktop_channel_list::notices"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-channel-list/src/rows.rs": {
-    "tracing": [
-      "discord_desktop_channel_list::rows"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat-attachments/src/tiles.rs": {
-    "tracing": [
-      "discord_desktop_chat_attachments::tiles"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/chat_hooks.rs": {
     "tracing": [
       "discord_desktop_chat_cards::chat_hooks"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/poll_chat_hooks.rs": {
-    "tracing": [
-      "discord_desktop_chat_cards::poll_chat_hooks"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-composer-view/src/forum_add_media.rs": {
@@ -4178,7 +4113,7 @@
       "discord_desktop_chat_composer_view::forum_add_media"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat-editor/src/editor.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-editor-view/src/editor.rs": {
     "strings": [
       "NO_ACCESS",
       "UNKNOWN_CHANNEL",
@@ -4197,19 +4132,59 @@
       "discord_desktop_chat_timeline_view::clips"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/components.rs": {
+    "strings": [
+      "ADD_REACTION"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/edit.rs": {
+    "strings": [
+      "OKAY"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/flagged.rs": {
     "tracing": [
       "discord_desktop_chat_timeline_view::flagged"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/gift_cards.rs": {
+    "tracing": [
+      "discord_desktop_chat_timeline_view::gift_cards"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/message_row.rs": {
+    "tracing": [
+      "discord_desktop_chat_timeline_view::message_row"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/poll_chat_hooks.rs": {
+    "tracing": [
+      "discord_desktop_chat_timeline_view::poll_chat_hooks"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/publish.rs": {
+    "strings": [
+      "OKAY"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/row_attachments/tiles.rs": {
+    "tracing": [
+      "discord_desktop_chat_timeline_view::row_attachments::tiles"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/system_cards.rs": {
+    "tracing": [
+      "discord_desktop_chat_timeline_view::system_cards"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/text.rs": {
+    "strings": [
+      "NOTIFICATION_SETTINGS"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-uploads/src/drag_log.rs": {
     "tracing": [
       "discord_desktop_chat::chat::uploads::drag_log"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat-uploads/src/modify.rs": {
-    "strings": [
-      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/card_chat_hooks.rs": {
@@ -4225,11 +4200,6 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/accessories/embed_slots.rs": {
     "strings": [
       "SUPPRESS_EMBED_CONFIRM"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/actions/edit.rs": {
-    "tracing": [
-      "discord_desktop_chat::chat::actions::edit"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/actions/events.rs": {
@@ -4419,20 +4389,9 @@
       "discord_desktop_chat::nav::channel_tabs::thread_tracker"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/nav/message_requests/preview.rs": {
-    "strings": [
-      "CLOSE"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/row_openers.rs": {
     "tracing": [
       "discord_desktop_chat::row_openers"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/ui/accessories.rs": {
-    "strings": [
-      "OKAY",
-      "POLL_GUILD_MEMBER_UNVERIFIED_SUBTITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/voice_messages/player.rs": {
@@ -4531,6 +4490,8 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/builder.rs": {
     "strings": [
       "CONJURE_BUILDER_DRAFT_BADGE",
+      "CONJURE_EXTERNAL_APP_BODY",
+      "CONJURE_EXTERNAL_APP_TITLE",
       "CONJURE_MOVE_WALKTHROUGH_MOVED",
       "CONJURE_PROJECT_NO_ACCESS"
     ],
@@ -4545,6 +4506,11 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/cards_view.rs": {
     "strings": [
+      "CONJURE_DISCORD_ACCESS_ALLOW",
+      "CONJURE_DISCORD_ACCESS_BODY",
+      "CONJURE_DISCORD_ACCESS_DECLINE",
+      "CONJURE_DISCORD_ACCESS_LIMITS",
+      "CONJURE_DISCORD_ACCESS_TITLE",
       "CONJURE_LINKED_APP_CHAT_ARIA",
       "CONJURE_LINKED_APP_DATA_CHANGE",
       "CONJURE_PROJECT_GROUP_UNKNOWN_SERVER"
@@ -4555,7 +4521,29 @@
       "CONJURE_SHARE_TO_SERVER_WILL"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/chat/queued.rs": {
+    "strings": [
+      "CONJURE_QUEUED_MESSAGE_REMOVE",
+      "CONJURE_QUEUED_MESSAGE_STEER"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/chat_view.rs": {
+    "strings": [
+      "CONJURE_SETUP_ASK_BAR_CLOSE_ARIA",
+      "CONJURE_SETUP_ASK_BAR_COUNT",
+      "CONJURE_SETUP_ASK_BAR_OPEN",
+      "CONJURE_SETUP_ASK_BAR_TITLE"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/copy_widget_setup.rs": {
+    "strings": [
+      "CONJURE_REMIX_WIDGET_SETUP_TITLE"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/custom_widget.rs": {
+    "strings": [
+      "CANCEL"
+    ],
     "tracing": [
       "discord_desktop_conjure::conjure::custom_widget"
     ]
@@ -4580,9 +4568,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/managed_copy.rs": {
     "strings": [
-      "CONJURE_DOWNSTREAM_UPDATES_DESCRIPTION",
       "CONJURE_DOWNSTREAM_UPDATES_SAVE_FAILED",
-      "CONJURE_DOWNSTREAM_UPDATES_TOGGLE",
       "CONJURE_MANAGED_COPY_TITLE"
     ]
   },
@@ -4712,8 +4698,19 @@
       "CONJURE_SHARE_TO_SERVER_PICKER"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/publish_changes_popout.rs": {
+    "strings": [
+      "CONJURE_BOT_PERMISSIONS_ALLOW_FAILED",
+      "CONJURE_PUBLISH",
+      "CONJURE_PUBLISH_CHANGES_LAST_PUBLISHED",
+      "CONJURE_PUBLISH_CHANGES_TITLE"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/publish_modal.rs": {
     "strings": [
+      "CONJURE_APP_COVER_CHANGE",
+      "CONJURE_APP_COVER_SCREENSHOT_PUBLIC",
+      "CONJURE_APP_COVER_UPLOAD",
       "CONJURE_APP_DESCRIPTION",
       "CONJURE_FIRST_PUBLISH_NAME_PLACEHOLDER",
       "CONJURE_FIRST_PUBLISH_PROJECT_CAN",
@@ -4767,12 +4764,18 @@
       "CONJURE_PATCH_NOTE_TITLE",
       "CONJURE_POPOUT_SEARCH_EMPTY",
       "CONJURE_POPOUT_SEARCH_PLACEHOLDER",
+      "CONJURE_PROJECT_GROUP_PERSONAL",
       "CONJURE_SERVER_HOME_DESCRIPTION",
       "CONJURE_SERVER_HOME_FEATURED_PROJECTS",
+      "CONJURE_SERVER_HOME_GRID_VIEW",
+      "CONJURE_SERVER_HOME_LIST_VIEW",
+      "CONJURE_SERVER_HOME_SEARCH_PROJECTS",
+      "CONJURE_SERVER_HOME_SEARCH_RESULTS",
       "CONJURE_SERVER_HOME_SECTION_COUNT",
       "CONJURE_SERVER_HOME_SECTION_COUNT_A11Y",
+      "CONJURE_SERVER_HOME_SHARED_PROJECTS",
       "CONJURE_SERVER_HOME_TITLE_PREFIX",
-      "SEARCH_CONTEXT_PLACEHOLDER"
+      "CONJURE_SERVER_HOME_VIEW"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/server_overlay.rs": {
@@ -4791,24 +4794,28 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/settings_dialog.rs": {
     "strings": [
-      "CONJURE_APP_DESCRIPTION",
       "CONJURE_BOT_PERMISSIONS_SETTINGS_EMPTY",
       "CONJURE_BOT_PERMISSIONS_SETTINGS_FAILED",
       "CONJURE_LINKED_APPS_INCOMING_TITLE",
       "CONJURE_LINKED_APPS_OPTIONS_ARIA",
       "CONJURE_LINKED_APPS_OUTGOING_OPEN",
       "CONJURE_LINKED_APPS_OUTGOING_TITLE",
+      "CONJURE_LINKED_APPS_SAVE_ERROR",
       "CONJURE_LINKED_APP_SETTING_LIVE_PREVIEW_NOTE",
       "CONJURE_SECRETS_PRIVACY",
       "CONJURE_SETTINGS_FORM_SECTION_KEYS",
       "CONJURE_SETTINGS_FORM_SECTION_SETTINGS",
       "CONJURE_SETTINGS_FORM_SECTION_SETTINGS_HINT",
-      "CONJURE_SETTINGS_SAVE"
+      "CONJURE_SETTINGS_SAVE",
+      "CONJURE_SETTINGS_SAVE_FAILED",
+      "CONJURE_SETTINGS_TAB_PERMISSIONS",
+      "CONJURE_SHARE_WHO_CAN_INSTALL_OR_REMIX"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/settings_tabs.rs": {
     "strings": [
       "CONJURE_SECRETS_SENT_TO",
+      "CONJURE_SETTINGS_CHANNEL_NO_BOT_ACCESS",
       "CONJURE_SETTINGS_SUBMITTED_MESSAGE",
       "CONJURE_SETUP_KEY_REPLACE",
       "CONJURE_SETUP_KEY_REPLACE_ARIA",
@@ -4817,7 +4824,14 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/setup_ask_card.rs": {
     "strings": [
+      "CONJURE_SETTINGS_CARD_SAVED",
+      "CONJURE_SETTINGS_CARD_SUPERSEDED",
+      "CONJURE_SETTINGS_CARD_TITLE",
+      "CONJURE_SETTINGS_CHANNEL_NO_BOT_ACCESS",
+      "CONJURE_SETTINGS_OPEN_FORM",
       "CONJURE_SETTINGS_REBUILD_HINT",
+      "CONJURE_SETTINGS_SAVE",
+      "CONJURE_SETTINGS_SAVE_FAILED",
       "CONJURE_SETTINGS_SUBMITTED_MESSAGE",
       "CONJURE_SETUP_OPTIONAL"
     ]
@@ -4831,6 +4845,11 @@
       "CONJURE_SECRETS_SAVE_FAILED",
       "CONJURE_SECRETS_STEP_COPY",
       "CONJURE_SECRETS_STEP_COPY_HINT"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/share.rs": {
+    "strings": [
+      "SHARE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/share_popout.rs": {
@@ -4860,7 +4879,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/title_bar_popover.rs": {
     "strings": [
-      "CONJURE_PAGES_SHOW_MORE",
+      "CONJURE_PAGES_SHOW_ALL",
       "CONJURE_POPOUT_SEARCH",
       "CONJURE_POPOUT_SEARCH_PLACEHOLDER",
       "CONJURE_PROJECT_GROUP_COLLABORATING",
@@ -4923,9 +4942,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/publish_modal.rs": {
     "strings": [
-      "CANCEL",
-      "CONJURE_APP_DESCRIPTION",
-      "CONJURE_BOT_PERMISSIONS_ALLOWING"
+      "CONJURE_PUBLISH_APP_CHANNELS_PRIVATE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/publish_notes.rs": {
@@ -4938,25 +4955,19 @@
       "CANCEL"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/server_unavailable.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_frame.rs": {
     "strings": [
-      "CONJURE_PROJECT_NO_ACCESS"
+      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_tabs.rs": {
     "strings": [
-      "CONJURE_SECRETS_PRIVACY",
-      "CONJURE_SETTINGS_SAVE_FAILED"
+      "CONJURE_SECRETS_PRIVACY"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/features_ui/bug_reporter.rs": {
     "tracing": [
       "discord_desktop_devtools::features_ui::bug_reporter"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/features_ui/devtools/spatial.rs": {
-    "strings": [
-      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/nav/bug_reporter.rs": {
@@ -5008,15 +5019,6 @@
       "discord_desktop_devtools::platform::build_override"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/platform/sdk_devtools_panel.rs": {
-    "strings": [
-      "CANCEL",
-      "SOCIAL_LAYER_STOREFRONT_DEVTOOLS_TEST_MODE_FAILED"
-    ],
-    "tracing": [
-      "discord_desktop_devtools::platform::sdk_devtools_panel"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/platform/shader_layer.rs": {
     "tracing": [
       "discord_desktop_devtools::platform::shader_layer"
@@ -5025,6 +5027,14 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools.rs": {
     "tracing": [
       "discord_desktop_devtools::ui::devtools"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/analytics.rs": {
+    "strings": [
+      "DESKTOP_DEVTOOLS_ANALYTICS_PROPERTY_FILTER",
+      "DESKTOP_DEVTOOLS_ANALYTICS_SEARCH",
+      "DESKTOP_DEVTOOLS_DCF_SEARCH",
+      "DESKTOP_DEVTOOLS_LOGS_FILTER_REGEX"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/conjure.rs": {
@@ -5111,9 +5121,6 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/panels/payments.rs": {
-    "experiments": [
-      "2026-02-gift-cards"
-    ],
     "strings": [
       "OTHER"
     ]
@@ -5153,11 +5160,6 @@
       "discord_desktop_devtools::ui::devtools::panels::shop_collectibles::profile_frames"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/panels/toasts.rs": {
-    "strings": [
-      "DESKTOP_DEVTOOLS_ORDERS_CHANNEL_PLACEHOLDER"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/panels/user_settings.rs": {
     "strings": [
       "ACCOUNT"
@@ -5183,18 +5185,18 @@
       "DESKTOP_DEVTOOLS_PREMIUM_ONE_HOUR"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/premium/mod.rs": {
+    "strings": [
+      "DESKTOP_DEVTOOLS_PREMIUM_ONE_HOUR",
+      "DESKTOP_DEVTOOLS_PREMIUM_PLAN_NITRO_MONTHLY"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/premium/offers.rs": {
     "strings": [
       "DESKTOP_DEVTOOLS_PREMIUM_FIVE_MINUTES"
     ],
     "tracing": [
       "discord_desktop_devtools::ui::devtools::premium::offers"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/premium/perks.rs": {
-    "strings": [
-      "DESKTOP_DEVTOOLS_PREMIUM_ONE_HOUR",
-      "DESKTOP_DEVTOOLS_PREMIUM_PLAN_NITRO_MONTHLY"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/premium/subscriptions.rs": {
@@ -5216,6 +5218,24 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/tools.rs": {
     "tracing": [
       "discord_desktop_devtools::ui::devtools::tools"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-expression-picker-view/src/gif.rs": {
+    "tracing": [
+      "discord_desktop_expression_picker_view::gif"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-expression-picker-view/src/legacy_emoji.rs": {
+    "strings": [
+      "EMOJI_MODIFIER_MENU_BUTTON_WITH_VALUE"
+    ],
+    "tracing": [
+      "discord_desktop_expression_picker_view::legacy_emoji"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-expression-picker-view/src/role_upsell.rs": {
+    "strings": [
+      "GUILD_ROLE_SUBSCRIPTION_EMOJI_PICKER_UPSELL_TITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-expressions/src/chat/emoji_picker.rs": {
@@ -5310,6 +5330,11 @@
       "FORUM_POST_MESSAGE_PLACEHOLDER"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-forwarding-view/src/game_shop_share.rs": {
+    "tracing": [
+      "discord_desktop_forwarding_view::game_shop_share"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-forwarding-view/src/profile_share.rs": {
     "routes": [
       "/users/{}"
@@ -5328,14 +5353,17 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/friends.rs": {
     "strings": [
       "POMELO_ADD_FRIEND_PLACEHOLDER"
-    ],
-    "tracing": [
-      "discord_desktop_friends::nav::friends"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/group_dm_edit.rs": {
     "tracing": [
       "discord_desktop_friends::nav::group_dm_edit"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/panels.rs": {
+    "strings": [
+      "ADD_FRIENDS_NOTE_PLACEHOLDER",
+      "SEARCH_FRIENDS_PLACEHOLDER"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/member_activity_popout/mod.rs": {
@@ -5351,13 +5379,14 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/create_invite.rs": {
     "strings": [
-      "CANCEL",
       "DESKTOP_RECIPIENTS_WILL_LAND_IN_CHANNEL_NAME",
       "EMBEDDED_ACTIVITIES_INVITE_FRIENDS_TO_ACTIVITY_NAME"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/directory_entries.rs": {
     "strings": [
+      "GUILD_TEMPLATE_HEADER_SCHOOL_CLUB",
+      "GUILD_TEMPLATE_HEADER_STUDY",
       "HUB_ENTRY_REMOVE_BODY",
       "NUF_CREATE_SERVER_CUSTOMIZE_HEADER",
       "REMOVE"
@@ -5370,7 +5399,13 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/guild_space/image_text_edit.rs": {
     "strings": [
-      "CANCEL"
+      "CANCEL",
+      "REMOVE"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/accept_invite_modal.rs": {
+    "strings": [
+      "FORM_PLACEHOLDER_USERNAME"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/discover.rs": {
@@ -5378,29 +5413,14 @@
       "discord_desktop_guild_discovery::nav::discover"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/guild_space.rs": {
-    "tracing": [
-      "discord_desktop_guild_discovery::nav::guild_space"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/guild_space_row.rs": {
-    "strings": [
-      "DISABLE"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/guild_space_sharing.rs": {
-    "strings": [
-      "OKAY"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/nuf_modal.rs": {
     "strings": [
       "INVALID_INVITE_LINK_ERROR"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/settings/guild/discoverable_settings.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/settings/guild/landing_page.rs": {
     "strings": [
-      "en-US"
+      "DISCOVERY_LANDING_PAGE_DISABLE_TITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/settings/guild/pinot.rs": {
@@ -5421,6 +5441,11 @@
       "discord_desktop_guild_events::nav::event_card"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-events/src/nav/event_details.rs": {
+    "strings": [
+      "END_EVENT"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-rail/src/rail.rs": {
     "tracing": [
       "discord_desktop_guild_rail::rail"
@@ -5431,14 +5456,33 @@
       "discord_desktop_guild_rail::rail::folder_settings"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/access_discoverable.rs": {
+    "strings": [
+      "en-US"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/automod.rs": {
     "tracing": [
       "discord_desktop_guild_settings_view::automod"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/enable_community.rs": {
+    "strings": [
+      "CANCEL"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/link_game_organization.rs": {
+    "strings": [
+      "CANCEL"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/onboarding_connection_modal.rs": {
+    "strings": [
+      "CANCEL"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/onboarding_option.rs": {
     "strings": [
-      "CANCEL",
       "ONBOARDING_PROMPT_DEFAULT_TITLE"
     ]
   },
@@ -5453,11 +5497,27 @@
       "discord_desktop_guild_settings_view::rejected"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/safety_setup.rs": {
+    "tracing": [
+      "discord_desktop_guild_settings_view::safety_setup"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/safety_setup/modals.rs": {
+    "strings": [
+      "FORM_LABEL_VERIFICATION_ROLE_MODAL_TITLE",
+      "SAFETY_REMOVE_RISKY_PERMS_MODAL_TITLE"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/soundboard.rs": {
     "strings": [
       "DELETE",
       "DESKTOP_GUILD_SETTINGS_SOUNDBOARD_DELETE_SOUND_BODY",
       "GUILD_SETTINGS_SOUNDBOARD_DELETE_SOUND_TITLE"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/template.rs": {
+    "tracing": [
+      "discord_desktop_guild_settings_view::template"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/community.rs": {
@@ -5481,17 +5541,17 @@
       "VERIFIED"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/audience.rs": {
-    "strings": [
-      "REMOVE"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild.rs": {
     "strings": [
       "MODERATION"
     ],
     "tracing": [
       "discord_desktop_guild_settings::nav::settings::guild"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/community_multistep.rs": {
+    "tracing": [
+      "discord_desktop_guild_settings::nav::settings::guild::community_multistep"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/delete_guild.rs": {
@@ -5535,16 +5595,6 @@
     ],
     "tracing": [
       "discord_desktop_guild_settings::nav::settings::guild::roles_page"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/roles_page/links.rs": {
-    "strings": [
-      "REMOVE"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/template.rs": {
-    "tracing": [
-      "discord_desktop_guild_settings::nav::settings::guild::template"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/integration_app.rs": {
@@ -5670,11 +5720,6 @@
       "discord_desktop_message_preview::preview"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-message-row/src/chat/message_row.rs": {
-    "tracing": [
-      "discord_desktop_message_row::chat::message_row"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-message-row/src/chat/row_body.rs": {
     "tracing": [
       "discord_desktop_message_row::chat::row_body"
@@ -5700,19 +5745,14 @@
       "discord_desktop_onboarding_view::customize"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-onboarding-view/src/onboarding_flow.rs": {
+    "tracing": [
+      "discord_desktop_onboarding_view::onboarding_flow"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-onboarding/src/dm_welcome.rs": {
     "tracing": [
       "discord_desktop_onboarding::dm_welcome"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-onboarding/src/nav/member/onboarding.rs": {
-    "tracing": [
-      "discord_desktop_onboarding::nav::member::onboarding"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-onboarding/src/nav/settings/guild/onboarding_deprivate.rs": {
-    "strings": [
-      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-onboarding/src/ui/tutorial_indicator.rs": {
@@ -5730,6 +5770,11 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-overlay/src/overlay/controller.rs": {
     "tracing": [
       "discord_desktop_overlay::overlay::controller"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-overlay/src/overlay/feed.rs": {
+    "tracing": [
+      "discord_desktop_overlay::overlay::feed"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-overlay/src/overlay/ingame.rs": {
@@ -5799,8 +5844,14 @@
       "discord_desktop_platform::activities::page"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/activities/storage_access.rs": {
+    "tracing": [
+      "discord_desktop_platform::activities::storage_access"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/app_title.rs": {
     "strings": [
+      "FRIENDS",
       "ICYMI_TITLE"
     ]
   },
@@ -5831,8 +5882,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/boot_state.rs": {
     "tracing": [
-      "discord_desktop_platform::boot_state",
-      "discord_desktop_platform::startup_failure_marker"
+      "discord_desktop_platform::boot_state"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/browser.rs": {
@@ -5990,8 +6040,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/lifecycle/mod.rs": {
     "tracing": [
-      "discord_desktop_platform::lifecycle::native",
-      "discord_desktop_platform::lifecycle::session::imp"
+      "discord_desktop_platform::lifecycle::native"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/lifecycle/network.rs": {
@@ -6116,7 +6165,8 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/relaunch.rs": {
     "tracing": [
-      "discord_desktop_platform::relaunch"
+      "discord_desktop_platform::relaunch",
+      "discord_desktop_platform::system"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/ring_toasts.rs": {
@@ -6346,9 +6396,14 @@
       "CANCEL"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/gift_selection_modal.rs": {
+    "strings": [
+      "PREMIUM"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/inbound_promotion_checkout.rs": {
     "strings": [
-      "CANCEL"
+      "OKAY"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/nitro_home.rs": {
@@ -6381,11 +6436,6 @@
       "discord_desktop_premium::nav::payment_entry::host::imp"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_account_gate_modal.rs": {
-    "strings": [
-      "NEVERMIND"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_cancel_flow.rs": {
     "tracing": [
       "discord_desktop_premium::nav::premium_cancel_flow"
@@ -6401,17 +6451,15 @@
       "discord_desktop_premium::nav::premium_checkout_modal::source_plans"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_checkout_switch.rs": {
-    "strings": [
-      "BILLING_TRIAL_FREE_TRIAL_TEXT"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_gift_checkout.rs": {
     "tracing": [
       "discord_desktop_premium::nav::premium_gift_checkout"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_resubscribe.rs": {
+    "strings": [
+      "CONFIRM"
+    ],
     "tracing": [
       "discord_desktop_premium::nav::premium_resubscribe"
     ]
@@ -6434,7 +6482,6 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/billing.rs": {
     "strings": [
-      "BILLING_EXTERNAL_HEADER",
       "COUNTRY_NAME_AF"
     ],
     "tracing": [
@@ -6447,32 +6494,34 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/game_server_subscriptions.rs": {
-    "strings": [
-      "CANCEL"
-    ],
     "tracing": [
       "discord_desktop_premium::nav::settings::user::game_server_subscriptions"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/gifted_subscriptions.rs": {
     "strings": [
-      "CANCEL"
+      "CANCEL",
+      "RESUBSCRIBE"
     ],
     "tracing": [
       "discord_desktop_premium::nav::settings::user::gifted_subscriptions"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/nitro.rs": {
+    "strings": [
+      "PREMIUM_TIER_CARD_ANNUAL_DISCOUNT_HEADER_V2",
+      "PREMIUM_TIER_CARD_DISCOUNT_APPLIED",
+      "PREMIUM_TIER_CARD_DISCOUNT_HEADER_AFTER_REDEMPTION_GENERIC",
+      "PREMIUM_TIER_CARD_TRIAL_ACTIVATED"
+    ],
     "tracing": [
       "discord_desktop_premium::nav::settings::user::nitro"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/payment_source_edit.rs": {
-    "strings": [
-      "CANCEL"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/premium_group.rs": {
+    "strings": [
+      "CONFIRM"
+    ],
     "tracing": [
       "discord_desktop_premium::nav::settings::user::premium_group"
     ]
@@ -6489,7 +6538,6 @@
       "CANCEL",
       "GUILD_BOOSTING_DISABLED_HEADER",
       "PREMIUM",
-      "PREMIUM_DISCOUNT_AMOUNT_OFF_BADGE",
       "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO",
       "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD",
       "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD_NO_PRICE",
@@ -6511,16 +6559,8 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/subscriptions_notices.rs": {
-    "strings": [
-      "CANCEL"
-    ],
     "tracing": [
       "discord_desktop_premium::nav::settings::user::subscriptions_notices"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/system_cards.rs": {
-    "tracing": [
-      "discord_desktop_premium::nav::system_cards"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/third_party_promotions_modal.rs": {
@@ -6548,19 +6588,29 @@
       "USER_PROFILE_YOUR_FULL_PER_SERVER_PROFILE_A11Y_LABEL"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/overflow_menu.rs": {
-    "experiments": [
-      "2023-09_iar_user_reporting"
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/full_profile.rs": {
+    "strings": [
+      "REMOVE_FRIEND",
+      "REMOVE_FRIEND_TITLE",
+      "USER_PROFILE_MODAL_ARIA_LABEL"
+    ],
+    "tracing": [
+      "discord_desktop_profile_view::full_profile"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/wishlist_load.rs": {
+    "tracing": [
+      "discord_desktop_profile_view::wishlist_load"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/badge_directory.rs": {
+    "strings": [
+      "GENERIC_ERROR_TITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/orb_void/sound.rs": {
     "tracing": [
       "discord_desktop_profile::nav::orb_void::sound::imp"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/private_profile.rs": {
-    "tracing": [
-      "discord_desktop_profile::nav::private_profile"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile.rs": {
@@ -6578,8 +6628,16 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile/clips_widget.rs": {
+    "strings": [
+      "GENERIC_ERROR_TITLE"
+    ],
     "tracing": [
       "discord_desktop_profile::nav::profile::clips_widget"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile/delete_history.rs": {
+    "strings": [
+      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile/modal.rs": {
@@ -6595,16 +6653,6 @@
       "discord_desktop::perf::profile_popout"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile/tabs.rs": {
-    "tracing": [
-      "discord_desktop_profile::nav::profile::tabs"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile/wishlist.rs": {
-    "tracing": [
-      "discord_desktop_profile::nav::profile::wishlist"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile_edit.rs": {
     "tracing": [
       "discord_desktop_profile::nav::profile_edit"
@@ -6612,17 +6660,18 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile_widget_modals.rs": {
     "strings": [
-      "WIDGETS_ADD_APPLICATION_WIDGET_ARIA_LABEL",
-      "WIDGETS_ADD_CLIPS_GALLERY_WIDGET_ARIA_LABEL",
-      "WIDGETS_ADD_CURRENT_GAMES_WIDGET_ARIA_LABEL",
-      "WIDGETS_ADD_FAVORITE_GAMES_WIDGET_ARIA_LABEL",
-      "WIDGETS_ADD_PLAYED_GAMES_WIDGET_ARIA_LABEL",
-      "WIDGETS_ADD_WANT_TO_PLAY_GAMES_WIDGET_ARIA_LABEL"
+      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/profile_widgets.rs": {
     "strings": [
       "CONJURE_REMIX"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/settings/recent_avatars.rs": {
+    "strings": [
+      "CANCEL",
+      "GENERIC_ERROR_TITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/status.rs": {
@@ -6640,9 +6689,22 @@
       "CLOSE"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/features_ui/video_quest_player.rs": {
+    "strings": [
+      "CLOSE"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_claim.rs": {
+    "strings": [
+      "CLOSE"
+    ],
     "tracing": [
       "discord_desktop_quests::nav::quest_claim"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_console_errors.rs": {
+    "strings": [
+      "CLOSE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_game_sheet.rs": {
@@ -6660,22 +6722,14 @@
       "discord_desktop_quests::nav::quest_surface"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quests_entrypoint.rs": {
-    "tracing": [
-      "discord_desktop_quests::nav::quests_entrypoint"
+  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_survey.rs": {
+    "strings": [
+      "CLOSE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-quickswitcher-view/src/nav/interactive.rs": {
-    "experiments": [
-      "2021-02_staff_qc_debugging"
-    ],
     "tracing": [
       "discord_desktop_quickswitcher_view::nav::interactive"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/alert_card.rs": {
-    "tracing": [
-      "discord_desktop_safety_view::alert_card"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/email_verification.rs": {
@@ -6713,11 +6767,6 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/remediation_confirm.rs": {
-    "strings": [
-      "CANCEL"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/report_raid.rs": {
     "strings": [
       "CANCEL"
     ]
@@ -6763,9 +6812,6 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/family_center/request.rs": {
-    "strings": [
-      "CANCEL"
-    ],
     "tracing": [
       "discord_desktop_safety::nav::family_center::request"
     ]
@@ -6786,14 +6832,6 @@
       "discord_desktop_safety::nav::required_actions::captcha_slot::native"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/restricted_access.rs": {
-    "strings": [
-      "OKAY"
-    ],
-    "tracing": [
-      "discord_desktop_safety::nav::restricted_access"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/safety_flows/consent.rs": {
     "tracing": [
       "discord_desktop_safety::nav::safety_flows::consent"
@@ -6807,19 +6845,9 @@
       "discord_desktop_safety::nav::safety_flows"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/settings/guild/safety/moderation.rs": {
-    "tracing": [
-      "discord_desktop_safety::nav::settings::guild::safety::moderation"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/settings/user/standing/system_dm.rs": {
     "tracing": [
       "discord_desktop_safety::nav::settings::user::system_dm"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/tiny_bronco.rs": {
-    "tracing": [
-      "discord_desktop_safety::nav::tiny_bronco"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/urgent_system_dm.rs": {
@@ -6827,12 +6855,20 @@
       "discord_desktop_safety::nav::urgent_system_dm"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-search-view/src/rules.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-sdk-devtools-view/src/panel.rs": {
+    "strings": [
+      "SOCIAL_LAYER_STOREFRONT_DEVTOOLS_TEST_MODE_FAILED"
+    ],
+    "tracing": [
+      "discord_desktop_sdk_devtools_view::panel"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-search-view/src/popout.rs": {
     "strings": [
       "SEARCH_FROM_USER_LABEL"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-search/src/nav/search/popout.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-search-view/src/rules.rs": {
     "strings": [
       "SEARCH_FROM_USER_LABEL"
     ]
@@ -6942,11 +6978,6 @@
       "discord_desktop_shared::workspace_layout"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-shell-view/src/account_notices.rs": {
-    "tracing": [
-      "discord_desktop_shell_view::account_notices"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-shop/src/nav/game_shop.rs": {
     "tracing": [
       "discord_desktop_shop::nav::game_shop"
@@ -7046,6 +7077,11 @@
       "discord_desktop_updater::engine_analytics"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-updater/src/engine_relay.rs": {
+    "tracing": [
+      "discord_desktop_updater::engine_relay"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-updater/src/install.rs": {
     "tracing": [
       "discord_desktop_updater::install"
@@ -7086,17 +7122,7 @@
       "discord_desktop_updater::updater"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-panel-view/src/device_menu.rs": {
-    "tracing": [
-      "discord_desktop_user_panel_view::device_menu"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/account/mod.rs": {
-    "tracing": [
-      "discord_desktop_user_settings_view::account"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/rows.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/theme.rs": {
     "strings": [
       "en-US"
     ]
@@ -7136,6 +7162,14 @@
       "SOUNDPACK_WINTER_LABEL"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/soundboard.rs": {
+    "strings": [
+      "CAMERA",
+      "SETTINGS_ADVANCED",
+      "SOUNDBOARD",
+      "VOICE"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/sounds.rs": {
     "strings": [
       "DEAFEN",
@@ -7161,11 +7195,6 @@
       "CONNECTED_ACCOUNT_VERIFY_FAILURE_ERROR_CODE"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/console_connection_coachmark.rs": {
-    "tracing": [
-      "discord_desktop_user_settings::nav::console_connection_coachmark"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/keybind_store.rs": {
     "tracing": [
       "discord_desktop_user_settings::nav::keybind_store"
@@ -7186,11 +7215,6 @@
       "discord_desktop_user_settings::nav::settings::account_security_shared"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/games_page.rs": {
-    "strings": [
-      "CANCEL"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/accessibility.rs": {
     "tracing": [
       "discord_desktop_user_settings::nav::settings::user::accessibility"
@@ -7199,11 +7223,6 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/connections_link.rs": {
     "tracing": [
       "discord_desktop_user_settings::nav::settings::user::connections_link"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/data_request.rs": {
-    "strings": [
-      "DATA_PRIVACY_CONTROLS_REQUEST_DATA_FAILURE_TITLE"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/developer_options.rs": {
@@ -7256,9 +7275,15 @@
       "discord_desktop_user_settings::nav::settings::user::privacy"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/voice_security.rs": {
+    "strings": [
+      "E2EE_CLEAR_VERIFICATION_CONFIRM_TITLE"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/platform/client_themes_editor.rs": {
     "strings": [
       "BILLING_TRIAL_FREE_TRIAL_TEXT",
+      "THEME",
       "no"
     ]
   },
@@ -7346,11 +7371,6 @@
       "discord_desktop_video::windows"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/call_feedback.rs": {
-    "strings": [
-      "CANCEL"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/call_sounds.rs": {
     "tracing": [
       "discord_desktop_voice_view::call_sounds"
@@ -7358,9 +7378,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/console.rs": {
     "strings": [
-      "CONSOLE_DEVICE_UNKNOWN_ERROR",
-      "CONSOLE_DEVICE_UNKNOWN_ERROR_BODY",
-      "OKAY"
+      "CONSOLE_DEVICE_UNKNOWN_ERROR_BODY"
     ],
     "tracing": [
       "discord_desktop_voice_view::console"
@@ -7371,6 +7389,16 @@
       "discord_desktop_voice_view::entrance_sound"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/guild_room.rs": {
+    "tracing": [
+      "discord_desktop_voice_view::guild_room"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/stage_music.rs": {
+    "tracing": [
+      "discord_desktop_voice_view::stage_music"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/stage_welcome.rs": {
     "tracing": [
       "discord_desktop_voice_view::stage_welcome"
@@ -7378,7 +7406,6 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/verify_code.rs": {
     "strings": [
-      "CANCEL",
       "OKAY"
     ]
   },
@@ -7402,20 +7429,9 @@
       "ACTIVITY_INVITE_MODAL_HEADER"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/alerts.rs": {
-    "strings": [
-      "CANCEL",
-      "OKAY"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/app_voice_settings.rs": {
     "tracing": [
       "discord_desktop_voice::voice::app_voice_settings"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/call_chat_toasts_state.rs": {
-    "tracing": [
-      "discord_desktop_voice::voice::call_chat_toasts_state"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/call_device_menu.rs": {
@@ -7501,15 +7517,9 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/guild_room.rs": {
     "strings": [
-      "CANCEL",
-      "GUILD_ROOM_ANNOUNCE_JOINED",
-      "GUILD_ROOM_ANNOUNCE_MOVED",
-      "GUILD_ROOM_ANNOUNCE_NOTE_ADDED",
-      "GUILD_ROOM_ANNOUNCE_NOTE_REMOVED",
-      "GUILD_ROOM_ANNOUNCE_POSTURE",
-      "GUILD_ROOM_ANNOUNCE_POSTURE_CLEARED",
       "GUILD_ROOM_LIVING_ROOM_NUMBERED",
       "GUILD_ROOM_NOTE_LIMIT_REACHED",
+      "GUILD_ROOM_NOTE_PLACEMENT_TARGET",
       "GUILD_ROOM_NOTE_TOOLTIP",
       "GUILD_ROOM_ORIENTATION_SUMMARY",
       "GUILD_ROOM_POSTURE_CONTROLLER",
@@ -7603,11 +7613,6 @@
       "discord_desktop_voice::voice::rtc_debug"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/rtc_popout_ui.rs": {
-    "strings": [
-      "DONE"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/settings/test_video.rs": {
     "tracing": [
       "discord_desktop_voice::voice::settings::test_video"
@@ -7618,14 +7623,9 @@
       "OKAY"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/soundboard.rs": {
-    "strings": [
-      "SOUNDBOARD"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/soundboard_keybind.rs": {
-    "tracing": [
-      "discord_desktop_voice::voice::soundboard_keybind"
+    "strings": [
+      "CANCEL"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/soundboard_wheel.rs": {
@@ -7636,17 +7636,6 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/stage.rs": {
     "tracing": [
       "discord_desktop_voice::voice::stage"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/stage_music.rs": {
-    "tracing": [
-      "discord_desktop_voice::voice::stage_music"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/stream_menu.rs": {
-    "strings": [
-      "CANCEL",
-      "OKAY"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/stream_panel.rs": {
@@ -7672,6 +7661,7 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/video_surfaces.rs": {
     "tracing": [
+      "discord_desktop_voice::voice::video",
       "discord_desktop_voice::voice::video_surfaces"
     ]
   },
@@ -7737,12 +7727,9 @@
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/modal.rs": {
     "strings": [
-      "ERROR_GENERIC_TITLE",
       "GOT_IT",
       "HOLD_UP",
-      "OKAY",
-      "SKU_REPORT_CONFIRMATION_HEADER",
-      "SYSTEM_PERMISSION_GRANT"
+      "OKAY"
     ],
     "tracing": [
       "discord_desktop_workspace::modal"
@@ -7773,6 +7760,11 @@
       "discord_desktop_workspace::nav::keybind_nav"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/keybinds.rs": {
+    "tracing": [
+      "discord_desktop_workspace::nav::keybinds"
+    ]
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/page_scroll.rs": {
     "routes": [
       "/channels/@favorites/{}"
@@ -7781,6 +7773,11 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/route_walk.rs": {
     "tracing": [
       "discord_desktop_workspace::nav::route_walk"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/settings/mfa_modal.rs": {
+    "tracing": [
+      "discord_desktop_workspace::nav::settings::mfa_modal"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/toolbar.rs": {
@@ -7798,9 +7795,9 @@
       "discord_desktop_workspace::session"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/ui/account_notices.rs": {
-    "tracing": [
-      "discord_desktop_workspace::ui::account_notices"
+  "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/ui/off_platform_perk_notice.rs": {
+    "routes": [
+      "/store/skus/{}"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/voice.rs": {
@@ -7849,16 +7846,6 @@
       "discord_desktop::feature_hooks"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop/src/nav/settings/mfa_modal.rs": {
-    "tracing": [
-      "discord_desktop::nav::settings::mfa_modal"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop/src/nav/tiny_bronco.rs": {
-    "tracing": [
-      "discord_desktop::nav::tiny_bronco"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop/src/platform/mod.rs": {
     "tracing": [
       "discord_desktop::platform"
@@ -7901,6 +7888,7 @@
       "DEFAULT",
       "FAVORITE_GIF_CATEGORIES_MANAGE",
       "FAVORITE_GIF_CATEGORIES_NEW_CATEGORY",
+      "GUILD_SETTINGS_DISCOVERY_CHECKLIST_HEALTHY_FAILING",
       "OTHER",
       "PROVISIONAL_ACCOUNT",
       "no"
@@ -7924,6 +7912,7 @@
   },
   "misc/incubator/libdiscord/desktop/leyline/src/hosted/popout.rs": {
     "strings": [
+      "CONJURE_APP_COVER_USE_SCREENSHOT",
       "CONJURE_APP_IMAGE_CONJURE",
       "CONJURE_HISTORY_REWIND_TO_TIME",
       "CONJURE_HISTORY_SAVE_BACKUP"
@@ -7942,6 +7931,12 @@
   "misc/incubator/libdiscord/desktop/mana-foundation/src/external_url.rs": {
     "tracing": [
       "mana_foundation::external_url"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/mana-foundation/src/ids.rs": {
+    "strings": [
+      "CONJURE_PREVIEW_FRAME_SURFACE_APP_CHANNEL",
+      "CONJURE_PUBLISHED_POPOUT_OVERLAY"
     ]
   },
   "misc/incubator/libdiscord/desktop/mana-foundation/src/redraw.rs": {
@@ -8036,6 +8031,9 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/mana-gpui/src/fonts.rs": {
+    "strings": [
+      "REMOVE"
+    ],
     "tracing": [
       "mana_gpui::fonts",
       "mana_gpui::fonts::installed"
