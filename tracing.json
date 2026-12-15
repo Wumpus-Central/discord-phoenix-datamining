@@ -179,6 +179,30 @@
       ]
     ]
   },
+  "discord_desktop::memory_report": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/diagnostics/memory_report.rs",
+    "events": [
+      [
+        "message",
+        "rss",
+        "anon",
+        "shmem",
+        "file",
+        "swap",
+        "swap_anon",
+        "footprint",
+        "private",
+        "gpu",
+        "gpu_dedicated",
+        "gpu_shared",
+        "drm"
+      ],
+      [
+        "message",
+        "warning"
+      ]
+    ]
+  },
   "discord_desktop::perf::chat": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-model/src/perf.rs",
     "events": [
@@ -2610,15 +2634,6 @@
       ]
     ]
   },
-  "discord_desktop_guild_settings::nav::settings::guild::delete_guild": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/delete_guild.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_guild_settings::nav::settings::guild::moderation::page": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/moderation/page.rs",
     "events": [
@@ -2657,6 +2672,15 @@
   },
   "discord_desktop_guild_settings_view::automod": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/automod.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_guild_settings_view::delete_server": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/delete_server.rs",
     "events": [
       [
         "message",
@@ -6646,15 +6670,6 @@
       ]
     ]
   },
-  "discord_desktop_user_settings::nav::settings::user::privacy": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/privacy.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_user_settings::platform::custom_theme": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/platform/custom_theme.rs"
   },
@@ -6669,6 +6684,15 @@
   },
   "discord_desktop_user_settings_view::content_social": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/content_social/mod.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_user_settings_view::data_privacy": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/data_privacy/mod.rs",
     "events": [
       [
         "message",
@@ -11335,6 +11359,11 @@
       ],
       [
         "message",
+        "key",
+        "error"
+      ],
+      [
+        "message",
         "table"
       ],
       [
@@ -11447,6 +11476,11 @@
         "message",
         "n",
         "sealed_secrets_file"
+      ],
+      [
+        "message",
+        "name",
+        "error"
       ],
       [
         "message",
