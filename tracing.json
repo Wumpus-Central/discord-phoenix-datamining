@@ -403,11 +403,15 @@
     ]
   },
   "discord_desktop::video": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/player.rs",
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/windows.rs",
     "events": [
       [
         "message",
         "action"
+      ],
+      [
+        "message",
+        "at_ms"
       ],
       [
         "message",
@@ -438,6 +442,11 @@
       [
         "message",
         "event"
+      ],
+      [
+        "message",
+        "event",
+        "at_ms"
       ],
       [
         "message",
@@ -484,6 +493,8 @@
         "end",
         "reason",
         "play_wall_time_ms",
+        "first_play_waiting_ms",
+        "first_play_data_waiting_ms",
         "failed",
         "legacy",
         "lane"
@@ -566,6 +577,10 @@
         "message",
         "url",
         "why"
+      ],
+      [
+        "message",
+        "waited_ms"
       ],
       [
         "message",
@@ -6847,6 +6862,12 @@
     "events": [
       [
         "message",
+        "at",
+        "at_ms",
+        "ahead"
+      ],
+      [
+        "message",
         "error"
       ],
       [
@@ -6855,8 +6876,25 @@
       ],
       [
         "message",
+        "id"
+      ],
+      [
+        "message",
         "id",
         "after_ms"
+      ],
+      [
+        "message",
+        "id",
+        "at_ms",
+        "protocol"
+      ],
+      [
+        "message",
+        "id",
+        "start",
+        "len",
+        "at_ms"
       ],
       [
         "message",
@@ -6866,6 +6904,8 @@
         "network_bytes",
         "disk_blocks",
         "held_back",
+        "first_byte_ms",
+        "header_ms",
         "protocol",
         "bitrate"
       ],
@@ -6919,6 +6959,16 @@
       [
         "message",
         "matrix"
+      ],
+      [
+        "message",
+        "ms"
+      ],
+      [
+        "message",
+        "ms",
+        "read",
+        "profile"
       ],
       [
         "message",
@@ -7287,6 +7337,10 @@
   "discord_desktop_voice::voice::ptt": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/ptt.rs",
     "events": [
+      [
+        "message",
+        "access"
+      ],
       [
         "message",
         "active"
