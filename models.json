@@ -500,6 +500,7 @@
     "type?"
   ],
   "ApplicationStorefront": [
+    "application?",
     "application_id",
     "assets?",
     "id?",
@@ -1520,6 +1521,7 @@
     "gradient_preset_id?",
     "theme?"
   ],
+  "ClipClock": [],
   "ClipEditMetadata": [
     "end?",
     "start?"
@@ -1624,6 +1626,13 @@
     "storageLocation?"
   ],
   "ClipsSource": [],
+  "CodeIntegrity": [
+    "bytes_compared",
+    "bytes_different",
+    "flags",
+    "nearest_difference_from_instruction_pointer?",
+    "reloc_bytes_different"
+  ],
   "Codec": [
     "decode?",
     "encode?",
@@ -2569,6 +2578,7 @@
     "seen_effect_ids?",
     "seen_font_ids?"
   ],
+  "DisplayPlanes": [],
   "DisplaySurvey": [
     "color_space",
     "desktop_height",
@@ -3009,7 +3019,6 @@
   ],
   "Envelope": [
     "manifest",
-    "payload",
     "signatures?"
   ],
   "ErrorResponse": [],
@@ -3178,6 +3187,7 @@
     "total?"
   ],
   "FamilyCenterInvoiceItem": [
+    "amount?",
     "sku_id?",
     "subscription_plan_id?"
   ],
@@ -3711,13 +3721,6 @@
     "unavailable?",
     "version?",
     "voice_states?"
-  ],
-  "GatewaySession": [
-    "active?",
-    "activities?",
-    "client_info?",
-    "hidden_activities?",
-    "session_id"
   ],
   "GeneratedPool": [
     "id",
@@ -4610,7 +4613,8 @@
     "release_channel"
   ],
   "HostOnRecord": [
-    "host_version"
+    "host_version",
+    "install_state?"
   ],
   "HostScreen": [],
   "HostUpdatePackage": [],
@@ -5152,6 +5156,10 @@
   "KeptAffinity": [
     "affinity?"
   ],
+  "KernelPlanes": [
+    "max_planes",
+    "max_rgb_planes"
+  ],
   "KeyStat": [
     "col?",
     "f?",
@@ -5451,8 +5459,6 @@
     "threads?"
   ],
   "Listed": [
-    "activities?",
-    "hidden_activities?",
     "id"
   ],
   "ListenedMedia": [
@@ -6202,6 +6208,29 @@
     "encode",
     "encoder?"
   ],
+  "NativeCrashDetail": [
+    "exception_type?",
+    "module_code_id?",
+    "module_name?",
+    "module_version?",
+    "relative_address?",
+    "thread_name?"
+  ],
+  "NativeCrashSummary": [
+    "at_ms?",
+    "code?",
+    "code_integrity?",
+    "module_code_id?",
+    "module_name?",
+    "module_version?",
+    "os?",
+    "pid?",
+    "relative_address?",
+    "sent?",
+    "source?",
+    "stacktrace?",
+    "thread_name?"
+  ],
   "NativeSurvey": [
     "available_video_decoders?",
     "available_video_encoders?"
@@ -6710,6 +6739,7 @@
     "pending_turn?",
     "reason?"
   ],
+  "OutputKey": [],
   "Overflow": [
     "fingerprints",
     "occurrences"
@@ -8904,6 +8934,7 @@
     "clean_exit?",
     "crash?",
     "crash_location?",
+    "crash_summary?",
     "crashed_at_ms?",
     "exit_ctx?",
     "highest_memory_kb?",
@@ -8914,13 +8945,13 @@
     "last_memory_uptime_s?",
     "last_rss_kb?",
     "launch_id?",
+    "native_crash?",
     "oom_kills?",
     "pid?",
     "prev_launch_id?",
     "previous?",
     "previous_reported?",
     "process_start?",
-    "renderer_crash?",
     "started_at_ms?",
     "undelivered_jank?",
     "unreportable?",
@@ -9489,10 +9520,6 @@
     "key_id",
     "sig"
   ],
-  "SignatureRef": [
-    "keyId",
-    "signature"
-  ],
   "SimilarApplications": [
     "applications?",
     "load_id?"
@@ -9990,6 +10017,9 @@
     "popover_title?",
     "type?",
     "video_asset_fully_qualified_url?"
+  ],
+  "StorefrontApplication": [
+    "name?"
   ],
   "StorefrontCollection": [
     "description?",
@@ -10719,6 +10749,7 @@
     "text"
   ],
   "Token": [
+    "installation?",
     "token"
   ],
   "TokenDelete": [
@@ -11162,6 +11193,7 @@
     "mounts",
     "new_view_channels?",
     "placed",
+    "renamable_app_channel_ids?",
     "views",
     "views_without_app_channel?"
   ],
@@ -11544,6 +11576,7 @@
     "target_type_2_detectable_app_name?"
   ],
   "WireAppChannel": [
+    "custom_name?",
     "name",
     "private?",
     "view"
@@ -11659,6 +11692,13 @@
     "files?",
     "product?",
     "version"
+  ],
+  "WireSession": [
+    "active?",
+    "activities?",
+    "client_info?",
+    "hidden_activities?",
+    "session_id"
   ],
   "WireStyle": [
     "animation?",
