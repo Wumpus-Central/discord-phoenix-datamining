@@ -335,12 +335,27 @@
   "discord_desktop::platform::test_control": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop/src/platform/test_control.rs"
   },
+  "discord_desktop::platform::test_control::ui::never_shown": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop/src/platform/test_control/ui/never_shown.rs",
+    "events": [
+      [
+        "message",
+        "error",
+        "path"
+      ]
+    ]
+  },
   "discord_desktop::platform::test_control::ui::overlay": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop/src/platform/test_control/ui/overlay.rs",
     "events": [
       [
         "message",
         "removed"
+      ],
+      [
+        "message",
+        "setting",
+        "enabled"
       ]
     ]
   },
@@ -421,7 +436,7 @@
     ]
   },
   "discord_desktop::video": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/windows.rs",
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/player.rs",
     "events": [
       [
         "message",
@@ -497,6 +512,11 @@
         "from",
         "to",
         "error"
+      ],
+      [
+        "message",
+        "held_ms",
+        "stalls"
       ],
       [
         "message",
@@ -681,6 +701,15 @@
       [
         "message",
         "at",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_app_api::chat::status_interaction": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/chat/status_interaction.rs",
+    "events": [
+      [
+        "message",
         "error"
       ]
     ]
@@ -995,6 +1024,15 @@
   },
   "discord_desktop_apps_view::activities::panel": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/activities/panel.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_apps_view::app_directory_profile_page": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/app_directory_profile_page.rs",
     "events": [
       [
         "message",
@@ -1483,15 +1521,6 @@
       ]
     ]
   },
-  "discord_desktop_chat::feature_hooks::clips": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/feature_hooks/clips.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_chat::feature_hooks::expressions": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/feature_hooks/expressions.rs"
   },
@@ -1584,6 +1613,15 @@
   },
   "discord_desktop_chat_timeline_view::edit": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/edit.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_chat_timeline_view::feature_hooks::clips": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat-timeline-view/src/feature_hooks/clips.rs",
     "events": [
       [
         "message",
@@ -1776,15 +1814,6 @@
       ]
     ]
   },
-  "discord_desktop_clips::clips::inspector": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/inspector.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_clips::clips::player::extras": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/player/extras.rs",
     "events": [
@@ -1805,6 +1834,15 @@
         "message",
         "what",
         "panic"
+      ]
+    ]
+  },
+  "discord_desktop_clips_view::clips::inspector": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips-view/src/clips/inspector.rs",
+    "events": [
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -1963,6 +2001,12 @@
         "message",
         "channel",
         "error"
+      ],
+      [
+        "message",
+        "channel",
+        "opened",
+        "app"
       ]
     ]
   },
@@ -4368,8 +4412,7 @@
       [
         "message",
         "state",
-        "saving",
-        "pauses_autoplay"
+        "saving"
       ]
     ]
   },
@@ -5161,7 +5204,17 @@
       [
         "message",
         "error",
+        "end"
+      ],
+      [
+        "message",
+        "error",
         "folder"
+      ],
+      [
+        "message",
+        "error",
+        "step"
       ],
       [
         "message",
@@ -5285,7 +5338,15 @@
     ]
   },
   "discord_desktop_platform::win_pointer_hold": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/win_pointer_hold.rs"
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/win_pointer_hold.rs",
+    "events": [
+      [
+        "message",
+        "area",
+        "scale",
+        "why"
+      ]
+    ]
   },
   "discord_desktop_platform::win_taskbar": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/win_taskbar.rs",
@@ -5711,6 +5772,10 @@
       [
         "message",
         "captcha_service"
+      ],
+      [
+        "message",
+        "captcha_sitekey"
       ],
       [
         "message",
@@ -6926,6 +6991,15 @@
   },
   "discord_desktop_user_settings_view::subscriptions::notices": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/notices.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_user_settings_view::subscriptions::squad": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/squad.rs",
     "events": [
       [
         "message",
@@ -13690,7 +13764,7 @@
     "events": [
       [
         "message",
-        "error"
+        "status"
       ]
     ]
   },
@@ -14921,15 +14995,6 @@
   },
   "libdiscord_ops_voice::guild_rooms": {
     "file": "misc/incubator/libdiscord/crates/ops-voice/src/guild_rooms.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "libdiscord_ops_voice::guild_rooms_sync": {
-    "file": "misc/incubator/libdiscord/crates/ops-voice/src/guild_rooms_sync.rs",
     "events": [
       [
         "message",
@@ -16591,6 +16656,11 @@
       [
         "message",
         "error"
+      ],
+      [
+        "message",
+        "error",
+        "dump"
       ],
       [
         "message",
