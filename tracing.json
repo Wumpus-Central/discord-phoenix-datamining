@@ -250,10 +250,16 @@
         "paint_ms",
         "layer_replay_ms",
         "present_ms",
+        "present_at_ms",
         "invalidations",
         "blur_layers",
         "blur_paint_ms",
         "sources"
+      ],
+      [
+        "kind",
+        "present_ms",
+        "present_at_ms"
       ]
     ]
   },
@@ -1684,32 +1690,6 @@
       ]
     ]
   },
-  "discord_desktop_clips::clips::doggo::render": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/doggo/render.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_clips::clips::doggo::sound::imp": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/doggo/sound.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ],
-      [
-        "message",
-        "file"
-      ],
-      [
-        "message",
-        "rate"
-      ]
-    ]
-  },
   "discord_desktop_clips::clips::editor": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/editor.rs",
     "events": [
@@ -1755,15 +1735,6 @@
   },
   "discord_desktop_clips::clips::editor::waveform": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/editor/waveform.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_clips::clips::feedback": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips/src/clips/feedback.rs",
     "events": [
       [
         "message",
@@ -1834,6 +1805,41 @@
         "message",
         "what",
         "panic"
+      ]
+    ]
+  },
+  "discord_desktop_clips_view::clips::doggo::render": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips-view/src/clips/doggo/render.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_clips_view::clips::doggo::sound::imp": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips-view/src/clips/doggo/sound.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ],
+      [
+        "message",
+        "file"
+      ],
+      [
+        "message",
+        "rate"
+      ]
+    ]
+  },
+  "discord_desktop_clips_view::clips::feedback": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-clips-view/src/clips/feedback.rs",
+    "events": [
+      [
+        "message",
+        "error"
       ]
     ]
   },
@@ -2920,8 +2926,8 @@
       ]
     ]
   },
-  "discord_desktop_kit::settings::key_recorder": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-kit/src/settings/key_recorder.rs",
+  "discord_desktop_kit_view::settings::key_recorder": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-kit-view/src/settings/key_recorder.rs",
     "events": [
       [
         "message",
@@ -6796,6 +6802,15 @@
       ]
     ]
   },
+  "discord_desktop_user_settings::nav::settings::user::host::system": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/host/system.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_user_settings::nav::settings::user::host::voice": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/host/voice.rs",
     "events": [
@@ -6873,6 +6888,15 @@
   },
   "discord_desktop_user_settings_view::mfa_setup": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa_setup.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_user_settings_view::nav::connection_authorize_continue": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/nav/connection_authorize_continue.rs",
     "events": [
       [
         "message",
@@ -7045,6 +7069,10 @@
   "discord_desktop_video::owned_surface::d3d11": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-video/src/owned_surface.rs",
     "events": [
+      [
+        "message",
+        "error"
+      ],
       [
         "message",
         "why"
@@ -7772,6 +7800,10 @@
         "account",
         "stream",
         "why"
+      ],
+      [
+        "message",
+        "error"
       ],
       [
         "message",
@@ -14148,6 +14180,15 @@
   },
   "libdiscord_ops_premium::discord_labs": {
     "file": "misc/incubator/libdiscord/crates/ops-premium/src/discord_labs.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "libdiscord_ops_premium::discord_labs_feedback": {
+    "file": "misc/incubator/libdiscord/crates/ops-premium/src/discord_labs_feedback.rs",
     "events": [
       [
         "message",
