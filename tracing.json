@@ -827,9 +827,6 @@
   "discord_desktop_app_api::menu": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/menu.rs"
   },
-  "discord_desktop_app_api::mfa": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/mfa.rs"
-  },
   "discord_desktop_app_api::nav::activity_card": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/activity_card.rs"
   },
@@ -1746,6 +1743,10 @@
       ],
       [
         "message",
+        "reason"
+      ],
+      [
+        "message",
         "width",
         "height"
       ]
@@ -2568,15 +2569,6 @@
       ]
     ]
   },
-  "discord_desktop_expressions_view::nav::settings::guild::uploads": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-expressions-view/src/nav/settings/guild/uploads.rs",
-    "events": [
-      [
-        "message",
-        "error"
-      ]
-    ]
-  },
   "discord_desktop_expressions_view::view_reactions": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-expressions-view/src/view_reactions.rs",
     "events": [
@@ -2852,6 +2844,15 @@
   },
   "discord_desktop_guild_settings_view::safety_setup": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/safety_setup.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
+  "discord_desktop_guild_settings_view::sticker_upload": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/sticker_upload.rs",
     "events": [
       [
         "message",
@@ -5146,6 +5147,15 @@
       ]
     ]
   },
+  "discord_desktop_platform::webview::page_drag": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/webview/page_drag.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_platform::webview::ui_thread": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/webview/ui_thread.rs",
     "events": [
@@ -6915,6 +6925,15 @@
       ]
     ]
   },
+  "discord_desktop_user_settings_view::mfa_dialogs": {
+    "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa_dialogs.rs",
+    "events": [
+      [
+        "message",
+        "error"
+      ]
+    ]
+  },
   "discord_desktop_user_settings_view::mfa_keys": {
     "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa_keys.rs",
     "events": [
@@ -8176,15 +8195,6 @@
       [
         "message",
         "channel",
-        "error"
-      ]
-    ]
-  },
-  "discord_desktop_workspace::nav::settings::mfa_modal": {
-    "file": "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/settings/mfa_modal.rs",
-    "events": [
-      [
-        "message",
         "error"
       ]
     ]
@@ -16963,6 +16973,10 @@
   "oop_media::supervisor": {
     "file": "misc/incubator/libdiscord/media_engine/engine/oop-media/src/supervisor.rs",
     "events": [
+      [
+        "message",
+        "crashes"
+      ],
       [
         "message",
         "crashes",
