@@ -2041,8 +2041,7 @@
     "events": [
       [
         "message",
-        "location",
-        "has_guild"
+        "location"
       ]
     ]
   },
@@ -14848,6 +14847,15 @@
       ]
     ]
   },
+  "libdiscord_ops_shop::store_listing_embed": {
+    "file": "misc/incubator/libdiscord/crates/ops-shop/src/store_listing_embed.rs",
+    "events": [
+      [
+        "message",
+        "sku"
+      ]
+    ]
+  },
   "libdiscord_ops_shop::storefront_nav": {
     "file": "misc/incubator/libdiscord/crates/ops-shop/src/storefront_nav.rs",
     "events": [
@@ -15730,6 +15738,12 @@
       ],
       [
         "message",
+        "from_address",
+        "from_port",
+        "to"
+      ],
+      [
+        "message",
         "old",
         "new"
       ],
@@ -15737,6 +15751,10 @@
         "message",
         "probe",
         "waited_ms"
+      ],
+      [
+        "message",
+        "spec"
       ],
       [
         "message",
@@ -17183,6 +17201,45 @@
         "stream",
         "frame_adapter",
         "render_adapter"
+      ]
+    ]
+  },
+  "voice_session::call_summary": {
+    "file": "misc/incubator/libdiscord/crates/voice-session/src/call_summary.rs",
+    "events": [
+      [
+        "message",
+        "call_id",
+        "channel_id",
+        "kind",
+        "platform",
+        "build",
+        "elapsed_ms",
+        "cause",
+        "code",
+        "source",
+        "connect_ms",
+        "host",
+        "region",
+        "reconnects",
+        "resumes",
+        "rtt_ms",
+        "jitter_ms",
+        "in_loss_pct",
+        "out_loss_pct",
+        "audio_codec",
+        "ns",
+        "aec",
+        "input_device",
+        "output_device",
+        "video_send",
+        "video_recv",
+        "go_live_sent",
+        "go_live_received",
+        "dave_version",
+        "dave_members_peak",
+        "decrypt_failures",
+        "participants_peak"
       ]
     ]
   },
