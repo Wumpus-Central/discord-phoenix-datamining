@@ -2633,18 +2633,6 @@
       ]
     ]
   },
-  "discord_desktop_conjure_view::conjure::custom_widget": {
-    "files": [
-      "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/custom_widget.rs"
-    ],
-    "spans": [],
-    "events": [
-      [
-        "message",
-        "location"
-      ]
-    ]
-  },
   "discord_desktop_conjure_view::features_ui::conjure::helper_mark": {
     "files": [
       "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/helper_mark.rs"
@@ -13746,6 +13734,10 @@
     "events": [
       [
         "message",
+        "error"
+      ],
+      [
+        "message",
         "parent_id",
         "error"
       ],
@@ -14322,6 +14314,20 @@
       [
         "message",
         "waited_ms"
+      ]
+    ]
+  },
+  "libdiscord::telemetry::voice::video_stream_analytics": {
+    "files": [
+      "misc/incubator/libdiscord/crates/client/src/telemetry/voice/video_stream_analytics.rs"
+    ],
+    "spans": [],
+    "events": [
+      [
+        "message",
+        "stream_key",
+        "generation",
+        "newest"
       ]
     ]
   },
@@ -20121,6 +20127,7 @@
         "t",
         "cost_kib",
         "budgeted",
+        "exact_copy",
         "wait_ms",
         "decode_ms",
         "ms"
