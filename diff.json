@@ -1,19 +1,19 @@
 {
   "previous": {
-    "release_version": "0.1.0-dev.20261224084850.g5b9cb4d",
-    "build_number": "20261224084850",
-    "version_hash": "5b9cb4d"
-  },
-  "current": {
     "release_version": "0.1.0-dev.20261224113145.g9d66f85",
     "build_number": "20261224113145",
     "version_hash": "9d66f85"
   },
+  "current": {
+    "release_version": "0.1.0-dev.20261224143130.gd334cab",
+    "build_number": "20261224143130",
+    "version_hash": "d334cab"
+  },
   "code_diff_available": false,
   "summary": {
     "strings": {
-      "added": 8,
-      "removed": 1,
+      "added": 1,
+      "removed": 2,
       "updated": 1
     },
     "routes": {
@@ -27,18 +27,18 @@
       "updated": 0
     },
     "paths": {
-      "added": 9,
-      "removed": 4,
+      "added": 11,
+      "removed": 6,
       "updated": 0
     },
     "models": {
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 1
     },
     "tracing_targets": {
-      "added": 4,
-      "removed": 3,
+      "added": 0,
+      "removed": 0,
       "updated": 0
     },
     "imports": {
@@ -46,7 +46,7 @@
       "removed": 0,
       "updated": 0
     },
-    "changed_files": 58,
+    "changed_files": 26,
     "logic_only_files": 0
   },
   "added_routes": [],
@@ -56,12 +56,14 @@
   "updated_experiments": [],
   "added_models": [],
   "removed_models": [],
-  "updated_models": [],
+  "updated_models": [
+    "WireSession"
+  ],
   "added_imports": [],
   "removed_imports": [],
   "changed_files": [
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/clips/mod.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/settings_menu_quick.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -69,10 +71,14 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "CLIPS_SETTINGS_ENABLE_CLIPS",
-        "CLIPS_SETTINGS_FRAMERATE",
-        "CLIPS_SETTINGS_LENGTH",
-        "CLIPS_SETTINGS_RESOLUTION"
+        "ACCESSIBILITY_HIGH_CONTRAST_MODE_ENABLE",
+        "ACCESSIBILITY_PREFERS_REDUCED_MOTION_ENABLE",
+        "ACCESSIBILITY_SETTINGS_HDR_TITLE",
+        "ACCESSIBILITY_SETTINGS_ROLE_STYLE_HIDDEN_LABEL",
+        "ACCESSIBILITY_SETTINGS_ROLE_STYLE_TITLE",
+        "ACCESSIBILITY_SWITCH_ICONS_ENABLE",
+        "USER_SETTINGS_APPEARANCE_MESSAGE_DISPLAY_TITLE",
+        "USER_SETTINGS_APPEARANCE_SPACING_TITLE"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -83,14 +89,14 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_tier_templates.rs",
+      "file": "misc/incubator/libdiscord/crates/client/src/ops/game_art.rs",
       "kind": "changed",
       "functions": null,
-      "added_routes": [
-        "/creator-portal/learn-from-creators?tab=lightning-lessons"
-      ],
+      "added_routes": [],
       "removed_routes": [],
-      "added_experiments": [],
+      "added_experiments": [
+        "2026-07-vibegrations-user"
+      ],
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [],
@@ -102,7 +108,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/crates/views/src/info.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/account/status.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -110,9 +116,9 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "UNKNOWN_CHANNEL_PLACEHOLDER",
-        "UNKNOWN_ROLE_PLACEHOLDER",
-        "UNKNOWN_USER_MENTION_PLACEHOLDER"
+        "PRIVACY_AND_SAFETY_TAB_TITLE_ACCOUNT_STANDING",
+        "SETTINGS_TWO_FA",
+        "USER_SETTINGS_SESSIONS_TITLE"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -123,16 +129,15 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/web_presence.rs",
-      "kind": "added",
+      "file": "misc/incubator/libdiscord/crates/types-foundation/src/quests/vtt.rs",
+      "kind": "changed",
       "functions": null,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "DISABLE",
-        "DISCOVERY_LANDING_PAGE_DISABLE_VANITY_URL_WARNING"
+        "COUNTRY_NAME_AF"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -143,7 +148,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/sounds.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/rewind_time.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -151,9 +156,7 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "SOUNDS",
-        "SOUND_CAMERA_ON",
-        "VOICE"
+        "CANCEL"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -164,7 +167,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/streaming.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_frame.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -172,9 +175,7 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "SIDECHAIN_COMPRESSION",
-        "SIDECHAIN_COMPRESSION_STRENGTH",
-        "STREAM_DRAWING_ENABLE"
+        "CANCEL"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -185,45 +186,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/web_presence/pinot.rs",
-      "kind": "added",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [
-        "discord_desktop_guild_discovery_view::web_presence::pinot"
-      ],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/sound_upload.rs",
-      "kind": "added",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [
-        "discord_desktop_guild_settings_view::sound_upload"
-      ],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_transfer.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-inbox/src/nav/inbox.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -231,8 +194,7 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "CANCEL",
-        "SAVE"
+        "MARK_AS_READ"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -243,7 +205,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/premium_emoji_access.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_upsell_modal.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -251,8 +213,7 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "CANCEL",
-        "SAVE"
+        "BILLING_TRIAL_FREE_TRIAL_TEXT"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -263,15 +224,15 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/web_presence/draw.rs",
-      "kind": "added",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety/src/nav/restricted_access_host.rs",
+      "kind": "changed",
       "functions": null,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "DISCOVERY_LANDING_PAGE_DISABLE_TITLE"
+        "OKAY"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -282,162 +243,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/entrance.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "SOUNDBOARD",
-        "USER_SETTINGS_INCOMING_SOUNDBOARD_VOLUME"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/voice/video_background_feedback.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "DONE",
-        "STREAM_REPORTED"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/leyline/src/el_style.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "CANCEL",
-        "GOT_IT"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/nav/settings/guild/pinot_summaries.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [
-        "discord_desktop_guild_discovery_view::nav::settings::guild::pinot_summaries"
-      ],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/single_instance.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [
-        "discord_desktop_platform::cross_client"
-      ],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/accessibility.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [
-        "discord_desktop_user_settings_view::accessibility"
-      ],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/channels/src/lib.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "NUMBER_ABBREVIATIONS_MILLION"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/intl/src/lib.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "BILLING_SWITCH_PLAN_CURRENT_PLAN"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/ops-user-settings/src/changelog.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/theme.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -456,7 +262,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/crates/state-core/src/queries.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/voice_security.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -464,7 +270,7 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "GUILD_SIDEBAR_VOICE_CHANNEL_DESCRIBED_BY_LABEL_ACTIVITIES"
+        "E2EE_CLEAR_VERIFICATION_CONFIRM_TITLE"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -475,7 +281,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_new_owner.rs",
+      "file": "misc/incubator/libdiscord/desktop/mana-gpui/src/theme.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -483,45 +289,7 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "CANCEL"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_tier_benefit_channel.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "SAVE"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/project_history_dialog.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "CANCEL"
+        "UPLOAD_LOGS"
       ],
       "removed_strings": [],
       "added_models": [],
@@ -539,10 +307,10 @@
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
+      "added_strings": [],
+      "removed_strings": [
         "CANCEL"
       ],
-      "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
@@ -558,10 +326,10 @@
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
+      "added_strings": [],
+      "removed_strings": [
         "CANCEL"
       ],
-      "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
@@ -577,10 +345,48 @@
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
+      "added_strings": [],
+      "removed_strings": [
         "CANCEL"
       ],
-      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/settings_dialog.rs",
+      "kind": "changed",
+      "functions": null,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "CONJURE_PROJECT_SETTINGS_SAVE_FAILED"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/settings_save.rs",
+      "kind": "changed",
+      "functions": null,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "CONJURE_PROJECT_SETTINGS_SAVE_FAILED"
+      ],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
@@ -596,10 +402,10 @@
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
+      "added_strings": [],
+      "removed_strings": [
         "CANCEL"
       ],
-      "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
@@ -608,93 +414,17 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/first_publish_steps.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_tabs.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
-        "CANCEL"
+      "added_strings": [],
+      "removed_strings": [
+        "CONJURE_SETTINGS_SAVE_FAILED"
       ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/accept_invite.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "FORM_PLACEHOLDER_USERNAME"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/entry_menu.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "HUB_ENTRY_REMOVE"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/invite_page.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "FORM_PLACEHOLDER_USERNAME"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/confirm.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "CANCEL"
-      ],
-      "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
@@ -710,10 +440,10 @@
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
+      "added_strings": [],
+      "removed_strings": [
         "CANCEL"
       ],
-      "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
@@ -722,45 +452,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/ui/sidebar_voice/rows.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [
-        "CONNECTING"
-      ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/client/src/ops/game_art.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [
-        "2026-10-animated-shop-bundle-previews"
-      ],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/intl/src/dates.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_checkout_modal.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -769,7 +461,7 @@
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "GUILD_SETTINGS_DISCOVERY_CHECKLIST_HEALTHY_FAILING"
+        "PREMIUM_DISCOUNT_AMOUNT_OFF_BADGE"
       ],
       "added_models": [],
       "removed_models": [],
@@ -779,69 +471,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_tier.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL",
-        "SAVE"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_tier_benefits.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL",
-        "SAVE"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/channel_overview.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CATEGORY_NAME",
-        "FORM_LABEL_CHANNEL_NAME",
-        "FORUM_POST_TITLE",
-        "THREAD_NAME"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_frame.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/remediation_confirm.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -860,7 +490,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/nav/send_feedback.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/rows.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -869,7 +499,7 @@
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "CANCEL"
+        "en-US"
       ],
       "added_models": [],
       "removed_models": [],
@@ -879,26 +509,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/conjure.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [
-        "discord_desktop_devtools::ui::devtools::sidebar"
-      ],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/panels/quest_preview.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/clips/mod.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -907,7 +518,10 @@
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "NONE"
+        "CLIPS_SETTINGS_ENABLE_CLIPS",
+        "CLIPS_SETTINGS_FRAMERATE",
+        "CLIPS_SETTINGS_LENGTH",
+        "CLIPS_SETTINGS_RESOLUTION"
       ],
       "added_models": [],
       "removed_models": [],
@@ -917,7 +531,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/create_invite.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/mod.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -926,7 +540,7 @@
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "CANCEL"
+        "DEAFEN"
       ],
       "added_models": [],
       "removed_models": [],
@@ -936,7 +550,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/guild_space/image_text_edit.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/sounds.rs",
       "kind": "changed",
       "functions": null,
       "added_routes": [],
@@ -945,249 +559,13 @@
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "CANCEL"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/delete_server.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/linked_lobby_edit.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/question_editor.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/roles/display.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "DELETE"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/cross_client.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [
-        "discord_desktop_platform::cross_client"
-      ],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/nav/settings/user/accessibility.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [
-        "discord_desktop_user_settings_view::nav::settings::user::accessibility"
-      ],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/soundboard.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CAMERA",
-        "SIDECHAIN_COMPRESSION",
-        "SIDECHAIN_COMPRESSION_STRENGTH",
-        "SOUNDBOARD",
         "SOUNDS",
-        "SOUND_CAMERA_ON",
-        "STATUS_STREAMING",
-        "STREAM_DRAWING_ENABLE",
-        "USER_SETTINGS_INCOMING_SOUNDBOARD_VOLUME",
         "VOICE"
       ],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/call_view_menus.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "EDIT_STAGE_SUBTITLE"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/leyline/src/gpui_fields.rs",
-      "kind": "changed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/nav/settings/guild/landing_page.rs",
-      "kind": "removed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "DISCOVERY_LANDING_PAGE_DISABLE_TITLE"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/nav/settings/guild/pinot.rs",
-      "kind": "removed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [
-        "discord_desktop_guild_discovery_view::nav::settings::guild::pinot"
-      ],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/nav/settings/guild/sound_upload.rs",
-      "kind": "removed",
-      "functions": null,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [
-        "discord_desktop_voice_view::nav::settings::guild::sound_upload"
-      ],
       "modified_functions": [],
       "added_functions": []
     }
