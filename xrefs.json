@@ -168,7 +168,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/cache_lock.rs": {
-    "functions": 6,
+    "functions": 7,
     "routes": [
       "/channels/{}/{}/threads/{}/{}"
     ],
@@ -179,6 +179,7 @@
       "2026-11-windows-subwindow-capture"
     ],
     "strings": [
+      "FORUM_TAG_EDIT_ERROR",
       "VANITY_URL",
       "en-US"
     ],
@@ -585,7 +586,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/badges.rs": {
-    "functions": 6,
+    "functions": 7,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -1032,8 +1033,10 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/game_server_shop.rs": {
-    "functions": 4,
-    "routes": [],
+    "functions": 5,
+    "routes": [
+      "/store/skus/{}/public"
+    ],
     "experiments": [],
     "strings": [],
     "models": [],
@@ -2292,7 +2295,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/resource.rs": {
-    "functions": 20,
+    "functions": 21,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -5500,10 +5503,9 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/ops-guild-settings/src/guild_role_connections.rs": {
-    "functions": 2,
+    "functions": 1,
     "routes": [
-      "/guilds/{}/roles/{}/connections/assign",
-      "/guilds/{}/roles/{}/connections/unassign"
+      "/guilds/{}/roles/{}/connections/assign"
     ],
     "experiments": [],
     "strings": [],
@@ -5996,16 +5998,6 @@
     "tracing": [
       "libdiscord_ops_shop::creator_admin"
     ]
-  },
-  "misc/incubator/libdiscord/crates/ops-shop/src/game_shop.rs": {
-    "functions": 1,
-    "routes": [
-      "/store/skus/{}/public"
-    ],
-    "experiments": [],
-    "strings": [],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/crates/ops-shop/src/game_shop_config.rs": {
     "functions": 4,
@@ -6916,7 +6908,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/types-models/src/app_link.rs": {
-    "functions": 8,
+    "functions": 9,
     "routes": [
       "/@me/{}",
       "/activities/{}",
@@ -8036,22 +8028,13 @@
     "routes": [],
     "experiments": [],
     "strings": [
-      "CANCEL"
+      "CANCEL",
+      "SAVE"
     ],
     "models": [],
     "tracing": [
       "discord_desktop_boosting::nav::settings::guild::monetization_tier"
     ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_tier_benefit_channel.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "SAVE"
-    ],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_tier_benefits.rs": {
     "functions": 5,
@@ -8061,7 +8044,8 @@
       "CANCEL",
       "GUILD_ROLE_SUBSCRIPTION_BENEFIT_INTANGIBLE_NAME_TITLE",
       "GUILD_ROLE_SUBSCRIPTION_SETUP_CHANNEL_BENEFITS_CHANNELS_TITLE",
-      "GUILD_ROLE_SUBSCRIPTION_SETUP_INTANGIBLE_BENEFITS_TITLE"
+      "GUILD_ROLE_SUBSCRIPTION_SETUP_INTANGIBLE_BENEFITS_TITLE",
+      "SAVE"
     ],
     "models": [],
     "tracing": []
@@ -8073,26 +8057,6 @@
     ],
     "experiments": [],
     "strings": [],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/monetization_transfer.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "SAVE"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-boosting/src/nav/settings/guild/premium_emoji_access.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "SAVE"
-    ],
     "models": [],
     "tracing": []
   },
@@ -9886,6 +9850,16 @@
       "discord_desktop_friends_view::nav::group_dm_edit"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/friend_nickname.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CANCEL"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/friends.rs": {
     "functions": 1,
     "routes": [],
@@ -9905,6 +9879,16 @@
       "ERROR_GENERIC_TITLE",
       "FRIEND_REQUESTS",
       "SEARCH_FRIENDS_PLACEHOLDER"
+    ],
+    "models": [],
+    "tracing": []
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_widget/rows.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "ACCEPT"
     ],
     "models": [],
     "tracing": []
@@ -10160,16 +10144,6 @@
       "discord_desktop_guild_settings_view::automod"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/confirm.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CANCEL"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/delete_server.rs": {
     "functions": 1,
     "routes": [],
@@ -10202,16 +10176,6 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_safety/deny.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CANCEL"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_verification/view.rs": {
     "functions": 1,
     "routes": [],
@@ -10219,6 +10183,16 @@
     "strings": [
       "MEMBER_VERIFICATION_EMAIL_VERIFICATION_EMAIL_SENT",
       "SERVER_DISCOVERY_AGREE_TO_RULES"
+    ],
+    "models": [],
+    "tracing": []
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/members_frame.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "SELECT_ALL"
     ],
     "models": [],
     "tracing": []
@@ -10234,16 +10208,6 @@
     "tracing": [
       "discord_desktop_guild_settings_view::members_page"
     ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/nav/guild_settings_picker.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "GUILD_SETTINGS_PICKER_DEFAULT_TITLE"
-    ],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/nav/guild_transfer_modal.rs": {
     "functions": 1,
@@ -10477,10 +10441,12 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/integration_app.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [],
+    "strings": [
+      "INTEGRATIONS_APPLICATION_REMOVE"
+    ],
     "models": [],
     "tracing": [
       "discord_desktop_guild_settings::nav::settings::integration_app"
@@ -12055,16 +12021,6 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/inbound_promotion_checkout.rs": {
-    "functions": 3,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "OKAY"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/nitro_home.rs": {
     "functions": 2,
     "routes": [],
@@ -12158,11 +12114,10 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/billing.rs": {
-    "functions": 5,
+    "functions": 4,
     "routes": [],
     "experiments": [],
     "strings": [
-      "BILLING_EXTERNAL_HEADER",
       "COUNTRY_NAME_AF"
     ],
     "models": [],
@@ -12299,12 +12254,11 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_profile::nav::orb_void::shop_hotspot",
-      "discord_desktop_profile::nav::orb_void::sound::imp"
+      "discord_desktop_profile::nav::orb_void::shop_hotspot"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/orb_void/sound.rs": {
-    "functions": 3,
+    "functions": 4,
     "routes": [],
     "experiments": [],
     "strings": [],
