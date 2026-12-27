@@ -996,16 +996,6 @@
       "libdiscord::ops::friend_online"
     ]
   },
-  "misc/incubator/libdiscord/crates/client/src/ops/game_art.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [
-      "2026-07-attachment-image-ladder"
-    ],
-    "strings": [],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/crates/client/src/ops/game_claim.rs": {
     "functions": 2,
     "routes": [],
@@ -1926,10 +1916,11 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/client/src/ops/soundboard.rs": {
-    "functions": 4,
+    "functions": 5,
     "routes": [
       "/channels/{}/custom-call-sounds",
-      "/guilds/{}/soundboard-sounds/{}"
+      "/guilds/{}/soundboard-sounds/{}",
+      "/soundboard-sounds/{}/guild/{}"
     ],
     "experiments": [],
     "strings": [],
@@ -7486,16 +7477,6 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/settings/image_crop.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "AVATAR_UPLOAD_EDIT_MEDIA"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/settings/user/clips_page_shared.rs": {
     "functions": 1,
     "routes": [],
@@ -10244,26 +10225,6 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery/src/nav/nuf_modal.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "JOIN_SERVER_TITLE"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-events-view/src/create.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "NEVERMIND"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-events-view/src/nav/event_card.rs": {
     "functions": 3,
     "routes": [
@@ -12628,7 +12589,17 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_activity_header.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_claim.rs": {
+    "functions": 2,
+    "routes": [],
+    "experiments": [],
+    "strings": [],
+    "models": [],
+    "tracing": [
+      "discord_desktop_quests::nav::quest_claim"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_console_errors.rs": {
     "functions": 1,
     "routes": [],
     "experiments": [],
@@ -12637,18 +12608,6 @@
     ],
     "models": [],
     "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_claim.rs": {
-    "functions": 3,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CLOSE"
-    ],
-    "models": [],
-    "tracing": [
-      "discord_desktop_quests::nav::quest_claim"
-    ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_home.rs": {
     "functions": 4,
@@ -12659,16 +12618,6 @@
     "tracing": [
       "discord_desktop_quests::nav::quest_home"
     ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_modals.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CLOSE"
-    ],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-quests/src/nav/quest_surface.rs": {
     "functions": 1,
@@ -14464,6 +14413,16 @@
       "discord_desktop_voice::voice::camera_capture"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/camera_preview.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "OKAY"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/camera_preview_entry.rs": {
     "functions": 3,
     "routes": [],
@@ -14792,16 +14751,6 @@
       "media::flight"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/video_guard.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "OKAY"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/video_surfaces.rs": {
     "functions": 6,
     "routes": [],
@@ -15060,7 +15009,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/nav/toolbar.rs": {
-    "functions": 3,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [],
