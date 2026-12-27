@@ -7706,6 +7706,16 @@
       "discord_desktop_apps_view::nav::app_storefront"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/nav/game_install_locations.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CANCEL"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps-view/src/nav/game_org_join.rs": {
     "functions": 1,
     "routes": [],
@@ -8171,16 +8181,6 @@
     "strings": [
       "CANCEL",
       "ERROR_OCCURRED_TRY_AGAIN"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/delete_channel.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "DELETE_MESSAGE"
     ],
     "models": [],
     "tracing": []
@@ -8877,6 +8877,16 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-checkpoint/src/nav/checkpoint/layer.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "INSTALL_LOCATION_MAIN"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-checkpoint/src/nav/checkpoint/screens.rs": {
     "functions": 4,
     "routes": [],
@@ -9014,26 +9024,6 @@
     "tracing": [
       "discord_desktop_clips::clips::sound"
     ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/move_project.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CONJURE_REMIX_DESTINATION_SERVERS_GROUP"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/remix/draw.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CONJURE_REMIX_DESTINATION_SERVERS_GROUP"
-    ],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/helper_mark.rs": {
     "functions": 1,
@@ -10323,6 +10313,16 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/integrations/platform.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "REMOVE_SYNCED_ROLE"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/integrations_overview.rs": {
     "functions": 2,
     "routes": [],
@@ -10440,22 +10440,22 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/onboarding_option.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CANCEL"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/onboarding_page.rs": {
     "functions": 1,
     "routes": [],
     "experiments": [],
     "strings": [
       "GUILD_SETTINGS_DEFAULT_CHANNELS"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/onboarding_questions.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "OKAY"
     ],
     "models": [],
     "tracing": []
@@ -11509,7 +11509,8 @@
     "models": [],
     "tracing": [
       "discord_desktop_platform::lifecycle::native",
-      "discord_desktop_platform::lifecycle::network"
+      "discord_desktop_platform::lifecycle::network",
+      "discord_desktop_platform::lifecycle::session::imp"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/lifecycle/network.rs": {
@@ -11523,7 +11524,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/lifecycle/session.rs": {
-    "functions": 3,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -13149,6 +13150,16 @@
       "discord_desktop_shared::workspace_layout"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-shell-view/src/ui/off_platform_perk_notice.rs": {
+    "functions": 1,
+    "routes": [
+      "/store/skus/{}"
+    ],
+    "experiments": [],
+    "strings": [],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-shop-view/src/nav/shop_collected.rs": {
     "functions": 2,
     "routes": [],
@@ -14154,12 +14165,14 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/call_feedback.rs": {
-    "functions": 2,
+    "functions": 4,
     "routes": [],
     "experiments": [],
     "strings": [
       "CALL_FEEDBACK_OPTION_OTHER",
-      "DONT_SHOW_AGAIN"
+      "DONE",
+      "DONT_SHOW_AGAIN",
+      "STREAM_REPORTED"
     ],
     "models": [],
     "tracing": []
@@ -14193,6 +14206,16 @@
     "tracing": [
       "discord_desktop_voice_view::entrance_sound"
     ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/rtc_popout.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "DONE"
+    ],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/sound_files.rs": {
     "functions": 1,
@@ -14317,17 +14340,6 @@
     "experiments": [],
     "strings": [
       "OKAY"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/voice/video_background_feedback.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "DONE",
-      "STREAM_REPORTED"
     ],
     "models": [],
     "tracing": []
@@ -15550,7 +15562,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/mana-gpui/src/theme.rs": {
-    "functions": 7,
+    "functions": 8,
     "routes": [],
     "experiments": [],
     "strings": [
@@ -15561,6 +15573,7 @@
       "ACCESSIBILITY_SWITCH_ICONS_ENABLE",
       "CANCEL",
       "CHANNEL_NAME_PLACEHOLDER",
+      "INTEGRATIONS_LINKED_LOBBY_CHANNELS_SYNCING",
       "SAVE"
     ],
     "models": [],
