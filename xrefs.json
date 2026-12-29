@@ -966,16 +966,6 @@
       "libdiscord::ops::emoji_picker"
     ]
   },
-  "misc/incubator/libdiscord/crates/client/src/ops/experiments/staff_gates.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "DELETE"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/crates/client/src/ops/experiments/staff_list.rs": {
     "functions": 1,
     "routes": [],
@@ -1025,6 +1015,16 @@
     "tracing": [
       "libdiscord::ops::friend_online"
     ]
+  },
+  "misc/incubator/libdiscord/crates/client/src/ops/game_art.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [
+      "2025-11-enhanced-jpeg-encoding-on-ios"
+    ],
+    "strings": [],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/crates/client/src/ops/game_claim.rs": {
     "functions": 2,
@@ -4179,6 +4179,16 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/crates/intl/src/intl_text.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "FILE_SIZE_KB_NO_SPACE"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/crates/intl/src/lib.rs": {
     "functions": 10,
     "routes": [],
@@ -6980,7 +6990,7 @@
       "libdiscord_task::rt::blocking::refusal"
     ]
   },
-  "misc/incubator/libdiscord/crates/types-foundation/src/keyboard_layout.rs": {
+  "misc/incubator/libdiscord/crates/types-foundation/src/quests/vtt.rs": {
     "functions": 1,
     "routes": [],
     "experiments": [],
@@ -7710,8 +7720,7 @@
     "routes": [],
     "experiments": [],
     "strings": [
-      "FILE_SIZE_GB",
-      "FILE_SIZE_MB",
+      "FILE_SIZE_KB",
       "FILE_UPLOAD_COMPONENT_LIMIT_ERROR",
       "FILE_UPLOAD_COMPONENT_MIN_ERROR",
       "FILE_UPLOAD_COMPONENT_SUBTITLE",
@@ -7865,11 +7874,10 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/game_library.rs": {
-    "functions": 4,
+    "functions": 3,
     "routes": [],
     "experiments": [],
     "strings": [
-      "APPLICATION_LIBRARY_FILTER_PLACEHOLDER",
       "GAME_ACTION_BUTTON_GAME_NOT_DETECTED"
     ],
     "models": [],
@@ -9097,8 +9105,7 @@
     "experiments": [],
     "strings": [
       "CONJURE_EFFORT_HIGH_USAGE_NOTE",
-      "CONJURE_EFFORT_LOW_USAGE_NOTE",
-      "CONJURE_EFFORT_TITLE"
+      "CONJURE_EFFORT_LOW_USAGE_NOTE"
     ],
     "models": [],
     "tracing": []
@@ -9203,6 +9210,16 @@
       "discord_desktop_conjure::conjure::publish"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/select_overlay.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CONJURE_DESIGN_FEEDBACK_COMPOSER_PLACEHOLDER"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/server_home.rs": {
     "functions": 1,
     "routes": [],
@@ -9237,6 +9254,16 @@
     "tracing": [
       "discord_desktop_conjure::conjure::settings_dialog"
     ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/setup_ask_card.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CONJURE_SECRETS_CARD_BODY"
+    ],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/share_popout.rs": {
     "functions": 1,
@@ -9279,6 +9306,16 @@
       "CONJURE_PLAN_EXPERIENCE_KIND_BOT",
       "CONJURE_PLAN_EXPERIENCE_KIND_OVERLAY",
       "CONJURE_PLAN_EXPERIENCE_KIND_USER_WIDGET"
+    ],
+    "models": [],
+    "tracing": []
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/debug_log.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CLOSE"
     ],
     "models": [],
     "tracing": []
@@ -11570,7 +11607,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/memory_release.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -11767,7 +11804,8 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_platform::relaunch"
+      "discord_desktop_platform::relaunch",
+      "discord_desktop_platform::system"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/ring_toasts.rs": {
@@ -11921,7 +11959,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/system.rs": {
-    "functions": 6,
+    "functions": 5,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -12064,7 +12102,6 @@
     "models": [],
     "tracing": [
       "discord_desktop_platform::webview",
-      "discord_desktop_platform::webview::embed_crash",
       "discord_desktop_platform::webview::win"
     ]
   },
@@ -12086,6 +12123,16 @@
     "models": [],
     "tracing": [
       "discord_desktop_platform::webview::checkout_wipe"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/webview/embed_crash.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [],
+    "models": [],
+    "tracing": [
+      "discord_desktop_platform::webview::embed_crash"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/webview/page_drag.rs": {
@@ -12120,7 +12167,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/win_composition.rs": {
-    "functions": 7,
+    "functions": 8,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -13442,7 +13489,7 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/rows.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/theme.rs": {
     "functions": 1,
     "routes": [],
     "experiments": [],
@@ -13603,11 +13650,10 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa_keys.rs": {
-    "functions": 4,
+    "functions": 3,
     "routes": [],
     "experiments": [],
     "strings": [
-      "CANCEL",
       "TWO_FA_WEBAUTHN_DELETE_CREDENTIAL"
     ],
     "models": [],
@@ -13886,19 +13932,17 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/sounds.rs": {
-    "functions": 6,
+    "functions": 5,
     "routes": [],
     "experiments": [],
     "strings": [
       "DEAFEN",
-      "SETTINGS_ADVANCED",
       "SIDECHAIN_COMPRESSION",
       "SIDECHAIN_COMPRESSION_STRENGTH",
       "SOUNDS",
       "SOUND_CAMERA_ON",
       "STATUS_STREAMING",
       "STREAM_DRAWING_ENABLE",
-      "UPLOAD_LOGS",
       "VOICE"
     ],
     "models": [],
@@ -15261,21 +15305,13 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/leyline/src/el_style.rs": {
-    "functions": 7,
+    "functions": 4,
     "routes": [],
     "experiments": [],
     "strings": [
-      "CANCEL",
       "DEFAULT",
       "FAVORITE_GIF_CATEGORIES_MANAGE",
       "FAVORITE_GIF_CATEGORIES_NEW_CATEGORY",
-      "FORM_LABEL_MOBILE_PUSH_NOTIFICATIONS",
-      "FORM_LABEL_MUTE_SCHEDULED_EVENTS",
-      "FORM_LABEL_SUPPRESS_HIGHLIGHTS",
-      "FORM_LABEL_SUPPRESS_ROLES",
-      "GAME_DETECTION_REPORT_GAME_NOT_DETECTED",
-      "GAME_DETECTION_REPORT_OTHER_FEEDBACK",
-      "GAME_DETECTION_REPORT_WRONG_GAME_SHOWN",
       "GUILD_SETTINGS_DISCOVERY_CHECKLIST_HEALTHY_FAILING",
       "OKAY"
     ],
@@ -15566,6 +15602,26 @@
     "tracing": [
       "mana_gpui::press_drops"
     ]
+  },
+  "misc/incubator/libdiscord/desktop/mana-gpui/src/theme.rs": {
+    "functions": 12,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "ACCESSIBILITY_HIGH_CONTRAST_MODE_ENABLE",
+      "ACCESSIBILITY_PREFERS_REDUCED_MOTION_ENABLE",
+      "ACCESSIBILITY_SETTINGS_HDR_TITLE",
+      "ACCESSIBILITY_SETTINGS_ROLE_STYLE_TITLE",
+      "ACCESSIBILITY_SWITCH_ICONS_ENABLE",
+      "CANCEL",
+      "CLOSE",
+      "DONE",
+      "DONT_SHOW_AGAIN",
+      "STREAM_REPORTED",
+      "USER_SETTINGS_GAMES_INSTALL_LOCATION_REMOVE"
+    ],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/mana-gpui/src/window_theme.rs": {
     "functions": 1,
