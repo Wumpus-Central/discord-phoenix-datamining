@@ -966,6 +966,16 @@
       "libdiscord::ops::emoji_picker"
     ]
   },
+  "misc/incubator/libdiscord/crates/client/src/ops/experiments/staff_gates.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "DELETE"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/crates/client/src/ops/experiments/staff_list.rs": {
     "functions": 1,
     "routes": [],
@@ -7843,10 +7853,11 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-apps/src/nav/game_library.rs": {
-    "functions": 3,
+    "functions": 4,
     "routes": [],
     "experiments": [],
     "strings": [
+      "APPLICATION_LIBRARY_FILTER_PLACEHOLDER",
       "GAME_ACTION_BUTTON_GAME_NOT_DETECTED"
     ],
     "models": [],
@@ -8789,10 +8800,12 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/chat/thread_pane.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [],
+    "strings": [
+      "CLOSE"
+    ],
     "models": [],
     "tracing": [
       "discord_desktop_chat::chat::thread_pane"
@@ -10372,16 +10385,6 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_safety/deny.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CANCEL"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_verification/view.rs": {
     "functions": 1,
     "routes": [],
@@ -10389,6 +10392,16 @@
     "strings": [
       "MEMBER_VERIFICATION_EMAIL_VERIFICATION_EMAIL_SENT",
       "SERVER_DISCOVERY_AGREE_TO_RULES"
+    ],
+    "models": [],
+    "tracing": []
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/members_frame.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "SELECT_ALL"
     ],
     "models": [],
     "tracing": []
@@ -12433,6 +12446,16 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/voice_divider.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "SELECT_IMAGE_MODAL_CHOOSE_GIF"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/wishlist_load.rs": {
     "functions": 1,
     "routes": [],
@@ -12450,12 +12473,11 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_profile::nav::orb_void::shop_hotspot",
-      "discord_desktop_profile::nav::orb_void::sound::imp"
+      "discord_desktop_profile::nav::orb_void::shop_hotspot"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile/src/nav/orb_void/sound.rs": {
-    "functions": 3,
+    "functions": 4,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -13855,17 +13877,19 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/sounds.rs": {
-    "functions": 5,
+    "functions": 6,
     "routes": [],
     "experiments": [],
     "strings": [
       "DEAFEN",
+      "SETTINGS_ADVANCED",
       "SIDECHAIN_COMPRESSION",
       "SIDECHAIN_COMPRESSION_STRENGTH",
       "SOUNDS",
       "SOUND_CAMERA_ON",
       "STATUS_STREAMING",
       "STREAM_DRAWING_ENABLE",
+      "UPLOAD_LOGS",
       "VOICE"
     ],
     "models": [],
@@ -14518,16 +14542,6 @@
       "discord_desktop_voice::voice::go_live_capture"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/gpu_fallback.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [],
-    "models": [],
-    "tracing": [
-      "discord_desktop_voice::voice::gpu_fallback"
-    ]
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/join_ops.rs": {
     "functions": 3,
     "routes": [],
@@ -14597,7 +14611,16 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_voice::voice::pass_controller_hook",
+      "discord_desktop_voice::voice::pass_controller_hook"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/pass_controller_hook_input.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [],
+    "models": [],
+    "tracing": [
       "discord_desktop_voice::voice::pass_controller_hook_input"
     ]
   },
@@ -14706,7 +14729,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/video.rs": {
-    "functions": 25,
+    "functions": 27,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -14733,7 +14756,7 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_voice::voice::video",
+      "discord_desktop_voice::voice::gpu_fallback",
       "discord_desktop_voice::voice::video_surfaces"
     ]
   },
@@ -15216,15 +15239,24 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/leyline/src/el_style.rs": {
-    "functions": 4,
+    "functions": 8,
     "routes": [],
     "experiments": [],
     "strings": [
+      "CANCEL",
       "DEFAULT",
       "FAVORITE_GIF_CATEGORIES_MANAGE",
       "FAVORITE_GIF_CATEGORIES_NEW_CATEGORY",
+      "FORM_LABEL_MOBILE_PUSH_NOTIFICATIONS",
+      "FORM_LABEL_MUTE_SCHEDULED_EVENTS",
+      "FORM_LABEL_SUPPRESS_HIGHLIGHTS",
+      "FORM_LABEL_SUPPRESS_ROLES",
+      "GAME_DETECTION_REPORT_GAME_NOT_DETECTED",
+      "GAME_DETECTION_REPORT_OTHER_FEEDBACK",
+      "GAME_DETECTION_REPORT_WRONG_GAME_SHOWN",
       "GUILD_SETTINGS_DISCOVERY_CHECKLIST_HEALTHY_FAILING",
-      "OKAY"
+      "OKAY",
+      "PREMIUM_GUILD_SUBSCRIPTION_TRANSFER_BUTTON"
     ],
     "models": [],
     "tracing": []
@@ -15513,29 +15545,6 @@
     "tracing": [
       "mana_gpui::press_drops"
     ]
-  },
-  "misc/incubator/libdiscord/desktop/mana-gpui/src/theme.rs": {
-    "functions": 16,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "ACCESSIBILITY_HIGH_CONTRAST_MODE_ENABLE",
-      "ACCESSIBILITY_PREFERS_REDUCED_MOTION_ENABLE",
-      "ACCESSIBILITY_SETTINGS_HDR_TITLE",
-      "ACCESSIBILITY_SETTINGS_ROLE_STYLE_TITLE",
-      "ACCESSIBILITY_SWITCH_ICONS_ENABLE",
-      "CANCEL",
-      "CHANNEL_NAME_PLACEHOLDER",
-      "CLOSE",
-      "DONE",
-      "DONT_SHOW_AGAIN",
-      "INTEGRATIONS_LINKED_LOBBY_CHANNELS_SYNCING",
-      "SAVE",
-      "STREAM_REPORTED",
-      "USER_SETTINGS_GAMES_INSTALL_LOCATION_REMOVE"
-    ],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/mana-gpui/src/window_theme.rs": {
     "functions": 1,
