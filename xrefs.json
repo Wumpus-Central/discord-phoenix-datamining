@@ -1900,10 +1900,11 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/client/src/ops/soundboard.rs": {
-    "functions": 4,
+    "functions": 5,
     "routes": [
       "/channels/{}/custom-call-sounds",
-      "/guilds/{}/soundboard-sounds/{}"
+      "/guilds/{}/soundboard-sounds/{}",
+      "/soundboard-sounds/{}/guild/{}"
     ],
     "experiments": [],
     "strings": [],
@@ -8055,16 +8056,6 @@
       "discord_desktop_channel_list::notices"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-channel-members-view/src/member_looks.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "PREMIUM_GUILD_SUBSCRIPTION_TOOLTIP"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/chat_hooks.rs": {
     "functions": 1,
     "routes": [],
@@ -8731,12 +8722,16 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/history_dialog.rs": {
-    "functions": 3,
+    "functions": 5,
     "routes": [],
     "experiments": [],
     "strings": [
+      "CONJURE_HISTORY_REWIND_TOO_OLD",
       "CONJURE_HISTORY_TODAY",
-      "CONJURE_HISTORY_YESTERDAY"
+      "CONJURE_HISTORY_VERSION_RESTORE_DATA_FAILED",
+      "CONJURE_HISTORY_YESTERDAY",
+      "CONJURE_RESTORE_DATA_FAILED",
+      "CONJURE_RESTORE_DATA_UNCONFIRMED"
     ],
     "models": [],
     "tracing": [
@@ -8972,6 +8967,16 @@
     "tracing": [
       "discord_desktop_conjure::conjure::settings_dialog"
     ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/setup_ask_card.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CONJURE_SECRETS_CARD_BODY"
+    ],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/surfaces.rs": {
     "functions": 2,
@@ -13136,16 +13141,6 @@
     "models": [],
     "tracing": []
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/discord_labs.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [
-      "2026-11-nitro-trials-brand-refresh"
-    ],
-    "strings": [],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/experiments.rs": {
     "functions": 1,
     "routes": [],
@@ -13257,9 +13252,7 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/nav/settings/user/overlay.rs": {
     "functions": 1,
     "routes": [],
-    "experiments": [
-      "2026-11-nitro-trials-brand-refresh"
-    ],
+    "experiments": [],
     "strings": [
       "FORM_LABEL_AVATAR_SIZE",
       "FORM_LABEL_DISPLAY_NAMES",
@@ -13366,28 +13359,14 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/legacy.rs": {
-    "functions": 7,
+    "functions": 6,
     "routes": [],
     "experiments": [],
     "strings": [
       "BILLING_MANAGED_BY_PAYMENT_GATEWAY",
       "CONFIRM",
-      "GUILD_BOOSTING_DISABLED_HEADER",
       "PREMIUM",
       "PREMIUM_CANCEL_PAST_DUE_CONFIRM_BODY",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD_NO_PRICE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD_TAX_EXCLUSIVE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_NO_PRICE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PARTIAL_PENDING_CANCELATION",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PARTIAL_PENDING_CANCELATION_NO_PRICE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PARTIAL_PENDING_CANCELATION_TAX_EXCLUSIVE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PENDING_CANCELATION",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PENDING_CANCELATION_NO_PRICE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PENDING_CANCELATION_TAX_EXCLUSIVE",
-      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_TAX_EXCLUSIVE",
-      "PREMIUM_SUBSCRIPTION_DESCRIPTION_PAST_DUE_WITH_HC_LINK",
       "USER_SETTINGS_SUBSCRIPTIONS_HEADER"
     ],
     "models": [],
