@@ -1089,7 +1089,6 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "libdiscord::ops::billing",
       "libdiscord::ops::gift_code_store"
     ]
   },
@@ -1848,7 +1847,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/settings.rs": {
-    "functions": 15,
+    "functions": 14,
     "routes": [
       "/users/@me/settings-proto/{}"
     ],
@@ -2016,9 +2015,10 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/threads.rs": {
-    "functions": 18,
+    "functions": 19,
     "routes": [
       "/channels/{}/messages",
+      "/channels/{}/thread-members/@me",
       "/channels/{}/thread-members/{}"
     ],
     "experiments": [],
@@ -2063,7 +2063,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/users/mod.rs": {
-    "functions": 3,
+    "functions": 4,
     "routes": [
       "/users/{}/relationships"
     ],
@@ -2260,7 +2260,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/wishlist.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -7090,7 +7090,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/chat/pin_toggle.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [
@@ -7214,10 +7214,12 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-app-api/src/nav/age_verification.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [],
+    "strings": [
+      "LOADING"
+    ],
     "models": [],
     "tracing": [
       "discord_desktop_app_api::nav::age_verification"
@@ -7931,6 +7933,16 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/delete_channel.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "DELETE_MESSAGE"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/dnd.rs": {
     "functions": 1,
     "routes": [],
@@ -8042,6 +8054,16 @@
     "tracing": [
       "discord_desktop_channel_list::notices"
     ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-channel-members-view/src/member_looks.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "PREMIUM_GUILD_SUBSCRIPTION_TOOLTIP"
+    ],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/chat_hooks.rs": {
     "functions": 1,
@@ -11963,7 +11985,7 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/editor/bars.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [
@@ -12001,6 +12023,16 @@
     "strings": [
       "OKAY",
       "RECENT_AVATARS_DELETE_ERROR"
+    ],
+    "models": [],
+    "tracing": []
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/voice_divider.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "SELECT_IMAGE_MODAL_CHOOSE_GIF"
     ],
     "models": [],
     "tracing": []
@@ -13106,6 +13138,16 @@
     "models": [],
     "tracing": []
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/discord_labs.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [
+      "2026-11-nitro-trials-brand-refresh"
+    ],
+    "strings": [],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/experiments.rs": {
     "functions": 1,
     "routes": [],
@@ -13217,7 +13259,9 @@
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/nav/settings/user/overlay.rs": {
     "functions": 1,
     "routes": [],
-    "experiments": [],
+    "experiments": [
+      "2026-11-nitro-trials-brand-refresh"
+    ],
     "strings": [
       "FORM_LABEL_AVATAR_SIZE",
       "FORM_LABEL_DISPLAY_NAMES",
@@ -13324,14 +13368,28 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/legacy.rs": {
-    "functions": 6,
+    "functions": 7,
     "routes": [],
     "experiments": [],
     "strings": [
       "BILLING_MANAGED_BY_PAYMENT_GATEWAY",
       "CONFIRM",
+      "GUILD_BOOSTING_DISABLED_HEADER",
       "PREMIUM",
       "PREMIUM_CANCEL_PAST_DUE_CONFIRM_BODY",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD_NO_PRICE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_ACCOUNT_HOLD_TAX_EXCLUSIVE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_NO_PRICE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PARTIAL_PENDING_CANCELATION",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PARTIAL_PENDING_CANCELATION_NO_PRICE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PARTIAL_PENDING_CANCELATION_TAX_EXCLUSIVE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PENDING_CANCELATION",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PENDING_CANCELATION_NO_PRICE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_PENDING_CANCELATION_TAX_EXCLUSIVE",
+      "PREMIUM_GUILD_SUBSCRIPTIONS_RENEWAL_INFO_TAX_EXCLUSIVE",
+      "PREMIUM_SUBSCRIPTION_DESCRIPTION_PAST_DUE_WITH_HC_LINK",
       "USER_SETTINGS_SUBSCRIPTIONS_HEADER"
     ],
     "models": [],
