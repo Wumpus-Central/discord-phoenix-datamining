@@ -2,6 +2,7 @@
 
 | Build | Client version | Built | Summary |
 | --- | --- | --- | --- |
+| [canary 701869 (dc74ee7)](102298.md) | `2.0.102298` | 2026-12-31 03:23 UTC | +50 -42 ~8 strings, 114 files (42 logic) |
 | [canary 701828 (2926dbd)](102297.md) | `2.0.102297` | 2026-12-31 01:23 UTC | +2 -5 strings, ~2 models, 53 files (21 logic) |
 | [canary 701828 (ca83699)](102296.md) | `2.0.102296` | 2026-12-30 23:23 UTC | -1 routes, -8 strings, -13 ~2 models, 121 files (36 logic) |
 | [canary 701822 (6a428a6)](102295.md) | `2.0.102295` | 2026-12-30 21:23 UTC | 50 files (22 logic) |

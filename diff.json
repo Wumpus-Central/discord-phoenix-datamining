@@ -1,20 +1,20 @@
 {
   "previous": {
-    "release_version": "0.1.0-dev.20261230232356.gca83699",
-    "build_number": "20261230232356",
-    "version_hash": "ca83699"
-  },
-  "current": {
     "release_version": "0.1.0-dev.20261231012341.g2926dbd",
     "build_number": "20261231012341",
     "version_hash": "2926dbd"
   },
+  "current": {
+    "release_version": "0.1.0-dev.20261231032338.gdc74ee7",
+    "build_number": "20261231032338",
+    "version_hash": "dc74ee7"
+  },
   "code_diff_available": true,
   "summary": {
     "strings": {
-      "added": 2,
-      "removed": 5,
-      "updated": 0
+      "added": 50,
+      "removed": 42,
+      "updated": 8
     },
     "routes": {
       "added": 0,
@@ -27,27 +27,27 @@
       "updated": 0
     },
     "paths": {
-      "added": 15,
-      "removed": 10,
+      "added": 19,
+      "removed": 13,
       "updated": 0
     },
     "models": {
       "added": 0,
       "removed": 0,
-      "updated": 2
+      "updated": 0
     },
     "tracing_targets": {
       "added": 1,
       "removed": 1,
-      "updated": 1
+      "updated": 0
     },
     "imports": {
       "added": 0,
       "removed": 0,
       "updated": 0
     },
-    "changed_files": 53,
-    "logic_only_files": 21
+    "changed_files": 114,
+    "logic_only_files": 42
   },
   "added_routes": [],
   "removed_routes": [],
@@ -56,99 +56,56 @@
   "updated_experiments": [],
   "added_models": [],
   "removed_models": [],
-  "updated_models": [
-    "SavedPending",
-    "ViewsStatus"
-  ],
+  "updated_models": [],
   "added_imports": [],
   "removed_imports": [],
   "changed_files": [
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/history_dialog.rs",
-      "kind": "added",
-      "functions": 25,
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/sounds.rs",
+      "kind": "changed",
+      "functions": 2,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "CONJURE_HISTORY_REWIND_TOO_OLD",
-        "CONJURE_HISTORY_TODAY",
-        "CONJURE_HISTORY_VERSION_RESTORE_DATA_FAILED",
-        "CONJURE_HISTORY_YESTERDAY",
-        "CONJURE_RESTORE_DATA_FAILED",
-        "CONJURE_RESTORE_DATA_UNCONFIRMED"
+        "FORM_LABEL_INPUT_PROFILE",
+        "SETTINGS_ADVANCED",
+        "SIDECHAIN_COMPRESSION",
+        "SOUNDS",
+        "STATUS_STREAMING",
+        "STREAM_DRAWING_ENABLE",
+        "VOICE"
       ],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
-      "added_tracing": [
-        "discord_desktop_conjure_view::conjure::history_dialog"
-      ],
+      "added_tracing": [],
       "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
+      "modified_functions": [
         {
-          "rva": 106710868,
-          "size": 11228,
-          "calls": 203
-        },
-        {
-          "rva": 105162145,
-          "size": 5521,
-          "calls": 89
-        },
-        {
-          "rva": 106678064,
-          "size": 3822,
-          "calls": 68
-        },
-        {
-          "rva": 107010608,
-          "size": 2729,
-          "calls": 32
-        },
-        {
-          "rva": 107020176,
-          "size": 2305,
-          "calls": 43
-        },
-        {
-          "rva": 106028336,
-          "size": 1964,
-          "calls": 23
-        },
-        {
-          "rva": 106022224,
-          "size": 1833,
-          "calls": 22
-        },
-        {
-          "rva": 107014752,
-          "size": 1800,
-          "calls": 30
-        },
-        {
-          "rva": 106876496,
-          "size": 1618,
-          "calls": 27
-        },
-        {
-          "rva": 106879152,
-          "size": 1523,
-          "calls": 26
+          "prev_rva": 128488210,
+          "next_rva": 133534257,
+          "prev_size": 5083,
+          "next_size": 14707,
+          "calls_delta": 158,
+          "match_reason": "semantic"
         }
-      ]
+      ],
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/server_app_dialog.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends-view/src/ui/friends_sidebar/sidebar/panels.rs",
       "kind": "added",
-      "functions": 12,
+      "functions": 19,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [],
+      "added_strings": [
+        "ERROR_GENERIC_TITLE",
+        "FRIEND_REQUESTS"
+      ],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
@@ -157,133 +114,206 @@
       "modified_functions": [],
       "added_functions": [
         {
-          "rva": 106218320,
-          "size": 2860,
-          "calls": 49
+          "rva": 102665757,
+          "size": 19936,
+          "calls": 402
         },
         {
-          "rva": 106906032,
-          "size": 1916,
-          "calls": 28
+          "rva": 102184933,
+          "size": 13059,
+          "calls": 133
         },
         {
-          "rva": 106902752,
-          "size": 1834,
-          "calls": 29
+          "rva": 102635063,
+          "size": 8292,
+          "calls": 161
         },
         {
-          "rva": 106916480,
-          "size": 1834,
-          "calls": 29
+          "rva": 102176309,
+          "size": 4777,
+          "calls": 57
         },
         {
-          "rva": 106913632,
-          "size": 1675,
-          "calls": 28
+          "rva": 102626482,
+          "size": 4133,
+          "calls": 71
         },
         {
-          "rva": 106911168,
-          "size": 1487,
-          "calls": 23
-        },
-        {
-          "rva": 106215667,
-          "size": 1468,
-          "calls": 17
-        },
-        {
-          "rva": 106909024,
-          "size": 1394,
-          "calls": 25
-        },
-        {
-          "rva": 106265344,
-          "size": 1302,
-          "calls": 24
-        },
-        {
-          "rva": 106214486,
-          "size": 912,
-          "calls": 16
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/settings_tabs.rs",
-      "kind": "added",
-      "functions": 16,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 104540405,
-          "size": 15322,
-          "calls": 212
-        },
-        {
-          "rva": 104649146,
-          "size": 2680,
+          "rva": 101494531,
+          "size": 2593,
           "calls": 48
         },
         {
-          "rva": 105885680,
-          "size": 1390,
-          "calls": 11
+          "rva": 102931456,
+          "size": 2273,
+          "calls": 37
         },
         {
-          "rva": 104010083,
-          "size": 1340,
-          "calls": 21
+          "rva": 102621095,
+          "size": 1680,
+          "calls": 35
         },
         {
-          "rva": 104772770,
-          "size": 805,
-          "calls": 13
+          "rva": 102053279,
+          "size": 1623,
+          "calls": 50
         },
         {
-          "rva": 104567037,
-          "size": 524,
-          "calls": 10
-        },
-        {
-          "rva": 103820128,
-          "size": 392,
-          "calls": 5
-        },
-        {
-          "rva": 103966480,
-          "size": 208,
-          "calls": 2
-        },
-        {
-          "rva": 103966176,
-          "size": 199,
-          "calls": 3
-        },
-        {
-          "rva": 103819376,
-          "size": 186,
-          "calls": 2
+          "rva": 102060919,
+          "size": 1572,
+          "calls": 17
         }
       ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-kit-view/src/conjure_intro.rs",
-      "kind": "added",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/server_sections.rs",
+      "kind": "changed",
+      "functions": 9,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "CONJURE_SERVER_HOME_SECTION_COUNT_A11Y"
+      ],
+      "removed_strings": [
+        "CONJURE_SERVER_HOME_SHOW_ALL"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 104795699,
+          "next_rva": 104456565,
+          "prev_size": 5459,
+          "next_size": 3685,
+          "calls_delta": -35,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 104078881,
+          "next_rva": 103908007,
+          "prev_size": 1452,
+          "next_size": 2344,
+          "calls_delta": 12,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 104069297,
+          "next_rva": 104446041,
+          "prev_size": 5538,
+          "next_size": 6150,
+          "calls_delta": -5,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 105404156,
+          "next_rva": 105832219,
+          "prev_size": 1056,
+          "next_size": 1417,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 104081669,
+          "next_rva": 104818339,
+          "prev_size": 471,
+          "next_size": 597,
+          "calls_delta": 8,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 104441041,
+          "next_rva": 103902354,
+          "prev_size": 2396,
+          "next_size": 2448,
+          "calls_delta": 7,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 104440112,
+          "next_rva": 104149264,
+          "prev_size": 715,
+          "next_size": 680,
+          "calls_delta": -5,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/leyline/src/parts.rs",
+      "kind": "changed",
       "functions": 8,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
+      "added_strings": [
+        "DELETE"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 120514004,
+          "next_rva": 121092199,
+          "prev_size": 805,
+          "next_size": 792,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 120467952,
+          "next_rva": 121039073,
+          "prev_size": 1561,
+          "next_size": 1569,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 120492011,
+          "next_rva": 121063140,
+          "prev_size": 1015,
+          "next_size": 1023,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 29289439,
+          "next_rva": 28958319,
+          "prev_size": 967,
+          "next_size": 962,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 121072526,
+          "size": 4006,
+          "calls": 93
+        },
+        {
+          "rva": 121108362,
+          "size": 2697,
+          "calls": 42
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends-view/src/ui/friends_sidebar/sidebar.rs",
+      "kind": "added",
+      "functions": 7,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [],
       "added_models": [],
@@ -293,58 +323,276 @@
       "modified_functions": [],
       "added_functions": [
         {
-          "rva": 188399419,
-          "size": 4913,
-          "calls": 112
+          "rva": 102609391,
+          "size": 4022,
+          "calls": 57
         },
         {
-          "rva": 186752048,
-          "size": 1434,
-          "calls": 23
+          "rva": 102605928,
+          "size": 2054,
+          "calls": 33
         },
         {
-          "rva": 187588232,
-          "size": 547,
-          "calls": 7
+          "rva": 102908752,
+          "size": 2003,
+          "calls": 30
         },
         {
-          "rva": 172383951,
-          "size": 503,
-          "calls": 9
+          "rva": 102912160,
+          "size": 1589,
+          "calls": 25
         },
         {
-          "rva": 188408756,
-          "size": 497,
-          "calls": 9
+          "rva": 102593627,
+          "size": 995,
+          "calls": 19
         },
         {
-          "rva": 187590885,
-          "size": 197,
-          "calls": 2
+          "rva": 102604744,
+          "size": 967,
+          "calls": 13
         },
         {
-          "rva": 188568897,
-          "size": 114,
-          "calls": 3
-        },
-        {
-          "rva": 187588131,
-          "size": 101,
-          "calls": 1
+          "rva": 102526832,
+          "size": 265,
+          "calls": 6
         }
       ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/home_prompt.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-nitro-home-view/src/nav/premium_resubscribe.rs",
+      "kind": "added",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [
+        "discord_desktop_nitro_home_view::nav::premium_resubscribe"
+      ],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 97727960,
+          "size": 2247,
+          "calls": 36
+        },
+        {
+          "rva": 96507680,
+          "size": 1511,
+          "calls": 25
+        },
+        {
+          "rva": 97186240,
+          "size": 751,
+          "calls": 15
+        },
+        {
+          "rva": 95847648,
+          "size": 621,
+          "calls": 8
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium-view/src/nav/gift_card_redeem.rs",
+      "kind": "added",
+      "functions": 7,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 135616864,
+          "size": 2768,
+          "calls": 33
+        },
+        {
+          "rva": 135135504,
+          "size": 2530,
+          "calls": 35
+        },
+        {
+          "rva": 135539718,
+          "size": 2036,
+          "calls": 29
+        },
+        {
+          "rva": 135261889,
+          "size": 1505,
+          "calls": 26
+        },
+        {
+          "rva": 135558288,
+          "size": 1502,
+          "calls": 23
+        },
+        {
+          "rva": 135132944,
+          "size": 1380,
+          "calls": 19
+        },
+        {
+          "rva": 135482264,
+          "size": 580,
+          "calls": 10
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/mod.rs",
+      "kind": "changed",
+      "functions": 7,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "DEAFEN"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133280286,
+          "next_rva": 133568681,
+          "prev_size": 11298,
+          "next_size": 15287,
+          "calls_delta": 85,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 129878573,
+          "next_rva": 130596493,
+          "prev_size": 113,
+          "next_size": 130,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends-view/src/ui/friends_sidebar/sidebar/rows.rs",
+      "kind": "added",
+      "functions": 6,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 102588477,
+          "size": 3290,
+          "calls": 48
+        },
+        {
+          "rva": 102492112,
+          "size": 1823,
+          "calls": 23
+        },
+        {
+          "rva": 102508688,
+          "size": 602,
+          "calls": 6
+        },
+        {
+          "rva": 102598053,
+          "size": 567,
+          "calls": 7
+        },
+        {
+          "rva": 102525584,
+          "size": 192,
+          "calls": 5
+        },
+        {
+          "rva": 102575600,
+          "size": 185,
+          "calls": 5
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-nitro-home-view/src/nav/tenure_level_up.rs",
+      "kind": "added",
+      "functions": 6,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 97646678,
+          "size": 4231,
+          "calls": 112
+        },
+        {
+          "rva": 96505584,
+          "size": 1337,
+          "calls": 21
+        },
+        {
+          "rva": 95925888,
+          "size": 630,
+          "calls": 5
+        },
+        {
+          "rva": 97406884,
+          "size": 584,
+          "calls": 12
+        },
+        {
+          "rva": 97175792,
+          "size": 312,
+          "calls": 5
+        },
+        {
+          "rva": 97381204,
+          "size": 188,
+          "calls": 4
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium-view/src/nav/settings/user/gift_promotions.rs",
       "kind": "added",
       "functions": 5,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
-        "CONJURE_WORK_HOME_PROMPT_BIGQUERY"
-      ],
+      "added_strings": [],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
@@ -353,113 +601,392 @@
       "modified_functions": [],
       "added_functions": [
         {
-          "rva": 104402674,
-          "size": 2196,
-          "calls": 37
+          "rva": 135685728,
+          "size": 4656,
+          "calls": 126
         },
         {
-          "rva": 104016668,
-          "size": 2173,
-          "calls": 8
+          "rva": 135585392,
+          "size": 2282,
+          "calls": 40
         },
         {
-          "rva": 106832624,
-          "size": 1337,
+          "rva": 135583280,
+          "size": 1373,
           "calls": 21
         },
         {
-          "rva": 104611939,
-          "size": 198,
-          "calls": 1
+          "rva": 135289423,
+          "size": 1138,
+          "calls": 20
         },
         {
-          "rva": 104016580,
-          "size": 88,
-          "calls": 1
+          "rva": 135291298,
+          "size": 672,
+          "calls": 11
         }
       ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/project_history_dialog.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/gifted.rs",
       "kind": "changed",
-      "functions": 31,
+      "functions": 5,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "USER_SETTINGS_SUBSCRIPTIONS_HEADER"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 127275904,
+          "next_rva": 131693472,
+          "prev_size": 667,
+          "next_size": 674,
+          "calls_delta": 0,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 132889448,
+          "size": 31537,
+          "calls": 680
+        },
+        {
+          "rva": 131516944,
+          "size": 174,
+          "calls": 5
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/video_surfaces.rs",
+      "kind": "changed",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [
+        "discord_desktop_voice::voice::gpu_fallback"
+      ],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 62510011,
+          "next_rva": 62152686,
+          "prev_size": 5337,
+          "next_size": 5904,
+          "calls_delta": 8,
+          "match_reason": "semantic"
+        },
+        {
+          "prev_rva": 63897146,
+          "next_rva": 63630436,
+          "prev_size": 265,
+          "next_size": 151,
+          "calls_delta": 1,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 63893807,
+          "next_rva": 63627114,
+          "prev_size": 2687,
+          "next_size": 2670,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 63897411,
+          "next_rva": 63478832,
+          "prev_size": 2762,
+          "next_size": 2762,
+          "calls_delta": 1,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/data_privacy/profile.rs",
+      "kind": "changed",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "REGISTERED_GAMES"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 128246884,
+          "next_rva": 133705623,
+          "prev_size": 5018,
+          "next_size": 18248,
+          "calls_delta": 226,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 131994554,
+          "size": 1003,
+          "calls": 21
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/nav/changelog.rs",
+      "kind": "changed",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "OKAY"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 134001222,
+          "next_rva": 134125980,
+          "prev_size": 6662,
+          "next_size": 5485,
+          "calls_delta": -19,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 129391472,
+          "next_rva": 134579136,
+          "prev_size": 1431,
+          "next_size": 1535,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 134121176,
+          "next_rva": 133167798,
+          "prev_size": 575,
+          "next_size": 490,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 133492624,
+          "next_rva": 133816176,
+          "prev_size": 2201,
+          "next_size": 2173,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/overlay.rs",
+      "kind": "changed",
+      "functions": 5,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "CONJURE_HISTORY_TODAY",
-        "CONJURE_HISTORY_YESTERDAY"
+        "MORE"
       ],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
-      "removed_tracing": [
-        "discord_desktop_conjure::conjure::project_history_dialog"
-      ],
+      "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 43701538,
-          "next_rva": 51589472,
-          "prev_size": 756,
-          "next_size": 612,
-          "calls_delta": -4,
+          "prev_rva": 51614752,
+          "next_rva": 50744176,
+          "prev_size": 2567,
+          "next_size": 2576,
+          "calls_delta": 0,
           "match_reason": "structural"
         },
         {
-          "prev_rva": 49296448,
-          "next_rva": 43897648,
-          "prev_size": 449,
-          "next_size": 460,
-          "calls_delta": 1,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 50860219,
-          "next_rva": 45492133,
-          "prev_size": 685,
-          "next_size": 681,
-          "calls_delta": -4,
+          "prev_rva": 43657024,
+          "next_rva": 49594219,
+          "prev_size": 475,
+          "next_size": 470,
+          "calls_delta": 0,
           "match_reason": "structural"
         }
       ],
-      "added_functions": []
+      "added_functions": [
+        {
+          "rva": 49599165,
+          "size": 1585,
+          "calls": 22
+        },
+        {
+          "rva": 49595227,
+          "size": 406,
+          "calls": 10
+        }
+      ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/upload_upsells.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/setup_ask_card.rs",
+      "kind": "changed",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "CONJURE_SECRETS_CARD_BODY"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 49348112,
+          "next_rva": 49463159,
+          "prev_size": 558,
+          "next_size": 561,
+          "calls_delta": -2,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 49450266,
+          "size": 6243,
+          "calls": 86
+        },
+        {
+          "rva": 49466224,
+          "size": 1148,
+          "calls": 18
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-nitro-home-view/src/nav/settings/user/xbox_game_pass_perks.rs",
+      "kind": "added",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 97494053,
+          "size": 5698,
+          "calls": 140
+        },
+        {
+          "rva": 96514832,
+          "size": 1616,
+          "calls": 25
+        },
+        {
+          "rva": 97382646,
+          "size": 1066,
+          "calls": 18
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/inbound_promotion_checkout.rs",
       "kind": "changed",
       "functions": 5,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [
-        "SELECT_IMAGE_MODAL_CHOOSE_GIF"
+      "added_strings": [],
+      "removed_strings": [
+        "CANCEL"
       ],
-      "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
+      "modified_functions": [
         {
-          "rva": 174421633,
-          "size": 13503,
-          "calls": 356
+          "prev_rva": 20588910,
+          "next_rva": 20564301,
+          "prev_size": 13483,
+          "next_size": 13540,
+          "calls_delta": 0,
+          "match_reason": "semantic"
         },
         {
-          "rva": 175188085,
-          "size": 5081,
-          "calls": 101
+          "prev_rva": 19827920,
+          "next_rva": 19992480,
+          "prev_size": 1172,
+          "next_size": 1206,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 20654423,
+          "next_rva": 21087975,
+          "prev_size": 12045,
+          "next_size": 12063,
+          "calls_delta": 1,
+          "match_reason": "semantic"
+        },
+        {
+          "prev_rva": 20909071,
+          "next_rva": 20359952,
+          "prev_size": 669,
+          "next_size": 678,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 20065952,
+          "next_rva": 20105024,
+          "prev_size": 2879,
+          "next_size": 2879,
+          "calls_delta": 0,
+          "match_reason": "structural"
         }
-      ]
+      ],
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/flight_layer.rs",
-      "kind": "added",
-      "functions": 3,
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_resubscribe.rs",
+      "kind": "changed",
+      "functions": 5,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
@@ -469,61 +996,23 @@
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
+      "removed_tracing": [
+        "discord_desktop_premium::nav::premium_resubscribe"
+      ],
+      "modified_functions": [
         {
-          "rva": 105020441,
-          "size": 4730,
-          "calls": 71
-        },
-        {
-          "rva": 104628541,
-          "size": 1671,
-          "calls": 21
-        },
-        {
-          "rva": 104405497,
-          "size": 342,
-          "calls": 5
+          "prev_rva": 24235244,
+          "next_rva": 23847965,
+          "prev_size": 870,
+          "next_size": 926,
+          "calls_delta": 2,
+          "match_reason": "structural"
         }
-      ]
+      ],
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/remove_everything.rs",
-      "kind": "added",
-      "functions": 3,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 104604514,
-          "size": 879,
-          "calls": 14
-        },
-        {
-          "rva": 104784841,
-          "size": 721,
-          "calls": 13
-        },
-        {
-          "rva": 104606269,
-          "size": 184,
-          "calls": 4
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/overlay.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa.rs",
       "kind": "changed",
       "functions": 3,
       "added_routes": [],
@@ -531,31 +1020,8 @@
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [
-        "MORE"
+        "REMOVE"
       ],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 43093346,
-          "size": 9524,
-          "calls": 114
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/worker_http.rs",
-      "kind": "logic_only",
-      "functions": 9,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
@@ -563,132 +1029,34 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 44480704,
-          "next_rva": 106024736,
-          "prev_size": 2076,
-          "next_size": 2720,
+          "prev_rva": 131951109,
+          "next_rva": 131722256,
+          "prev_size": 455,
+          "next_size": 684,
           "calls_delta": 3,
-          "match_reason": "structural"
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 49736957,
-          "next_rva": 46066586,
-          "prev_size": 809,
-          "next_size": 1451,
-          "calls_delta": 8,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49740019,
-          "next_rva": 49049376,
-          "prev_size": 2529,
-          "next_size": 2853,
-          "calls_delta": 3,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49504336,
-          "next_rva": 106119390,
-          "prev_size": 1707,
-          "next_size": 1629,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49561504,
-          "next_rva": 49476383,
-          "prev_size": 1179,
-          "next_size": 1233,
-          "calls_delta": 1,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49734104,
-          "next_rva": 49478836,
-          "prev_size": 744,
-          "next_size": 692,
+          "prev_rva": 133232433,
+          "next_rva": 133462572,
+          "prev_size": 12753,
+          "next_size": 12753,
           "calls_delta": 0,
           "match_reason": "structural"
         }
       ],
       "added_functions": [
         {
-          "rva": 43935584,
-          "size": 3045,
-          "calls": 30
-        },
-        {
-          "rva": 106076464,
-          "size": 2863,
-          "calls": 42
-        },
-        {
-          "rva": 50828336,
-          "size": 1503,
-          "calls": 22
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/browser.rs",
-      "kind": "added",
-      "functions": 2,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 104469951,
-          "size": 296,
+          "rva": 131780528,
+          "size": 233,
           "calls": 7
-        },
-        {
-          "rva": 104470526,
-          "size": 247,
-          "calls": 6
         }
       ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/revealed_prose.rs",
-      "kind": "added",
-      "functions": 2,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 106890592,
-          "size": 1346,
-          "calls": 21
-        },
-        {
-          "rva": 107074774,
-          "size": 1197,
-          "calls": 22
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/browser.rs",
+      "file": "misc/incubator/libdiscord/crates/client/src/resource.rs",
       "kind": "logic_only",
-      "functions": 9,
+      "functions": 19,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
@@ -701,232 +1069,90 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 50258064,
-          "next_rva": 47161020,
-          "prev_size": 694,
-          "next_size": 1108,
-          "calls_delta": 5,
-          "match_reason": "structural"
+          "prev_rva": 263790128,
+          "next_rva": 263911840,
+          "prev_size": 4471,
+          "next_size": 2910,
+          "calls_delta": -12,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 47571169,
-          "next_rva": 48457456,
-          "prev_size": 1330,
-          "next_size": 1362,
-          "calls_delta": -1,
-          "match_reason": "structural"
+          "prev_rva": 263773840,
+          "next_rva": 263915744,
+          "prev_size": 4322,
+          "next_size": 2963,
+          "calls_delta": -12,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 49768978,
-          "next_rva": 50906544,
-          "prev_size": 365,
-          "next_size": 339,
-          "calls_delta": -1,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 50866275,
-          "next_rva": 50146175,
-          "prev_size": 1992,
-          "next_size": 1979,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/cards_view.rs",
-      "kind": "logic_only",
-      "functions": 12,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 51219124,
-          "next_rva": 50194577,
-          "prev_size": 16111,
-          "next_size": 14470,
-          "calls_delta": -27,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 46724992,
-          "next_rva": 51492208,
-          "prev_size": 2985,
-          "next_size": 3325,
-          "calls_delta": 2,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 44710816,
-          "next_rva": 48635328,
-          "prev_size": 647,
-          "next_size": 911,
-          "calls_delta": 3,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 46790608,
-          "next_rva": 51551472,
-          "prev_size": 1835,
-          "next_size": 2021,
-          "calls_delta": 2,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 51263315,
-          "next_rva": 50238873,
-          "prev_size": 27480,
-          "next_size": 27599,
-          "calls_delta": 2,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 46767888,
-          "next_rva": 51528720,
-          "prev_size": 2235,
-          "next_size": 2337,
-          "calls_delta": 1,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 51256530,
-          "next_rva": 50230683,
-          "prev_size": 894,
-          "next_size": 834,
+          "prev_rva": 263768176,
+          "next_rva": 263907888,
+          "prev_size": 4021,
+          "next_size": 2963,
           "calls_delta": -2,
-          "match_reason": "structural"
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 50069401,
-          "next_rva": 49764869,
-          "prev_size": 6783,
-          "next_size": 6793,
-          "calls_delta": 0,
-          "match_reason": "structural"
+          "prev_rva": 263738112,
+          "next_rva": 263903936,
+          "prev_size": 3780,
+          "next_size": 2963,
+          "calls_delta": -6,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 50850630,
-          "next_rva": 49657616,
-          "prev_size": 847,
-          "next_size": 840,
-          "calls_delta": 1,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": [
-        {
-          "rva": 49276032,
-          "size": 269,
-          "calls": 6
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-kit-view/src/conjure_creator.rs",
-      "kind": "added",
-      "functions": 2,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 48671808,
-          "size": 410,
-          "calls": 6
+          "prev_rva": 263748256,
+          "next_rva": 263899984,
+          "prev_size": 3708,
+          "next_size": 2963,
+          "calls_delta": -2,
+          "match_reason": "semantic"
         },
         {
-          "rva": 170464672,
-          "size": 410,
-          "calls": 6
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/nav/profile_widgets.rs",
-      "kind": "logic_only",
-      "functions": 8,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 170758804,
-          "next_rva": 171783511,
-          "prev_size": 11364,
-          "next_size": 9866,
-          "calls_delta": -32,
-          "match_reason": "structural"
+          "prev_rva": 263785184,
+          "next_rva": 263896032,
+          "prev_size": 3587,
+          "next_size": 2963,
+          "calls_delta": -2,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 170148416,
-          "next_rva": 171219515,
-          "prev_size": 4120,
-          "next_size": 2859,
-          "calls_delta": -15,
-          "match_reason": "structural"
+          "prev_rva": 263780192,
+          "next_rva": 263892080,
+          "prev_size": 3586,
+          "next_size": 2963,
+          "calls_delta": -2,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 174321120,
-          "next_rva": 171757256,
-          "prev_size": 1240,
-          "next_size": 761,
-          "calls_delta": -11,
-          "match_reason": "structural"
+          "prev_rva": 263758272,
+          "next_rva": 263864800,
+          "prev_size": 3563,
+          "next_size": 2970,
+          "calls_delta": -2,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 169556391,
-          "next_rva": 170716439,
-          "prev_size": 1894,
-          "next_size": 1838,
-          "calls_delta": 0,
-          "match_reason": "structural"
+          "prev_rva": 263753312,
+          "next_rva": 263860816,
+          "prev_size": 3563,
+          "next_size": 2988,
+          "calls_delta": -2,
+          "match_reason": "semantic"
         },
         {
-          "prev_rva": 170667522,
-          "next_rva": 171689882,
-          "prev_size": 2932,
-          "next_size": 2879,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 170786696,
-          "next_rva": 171805429,
-          "prev_size": 24518,
-          "next_size": 24496,
-          "calls_delta": 0,
-          "match_reason": "structural"
+          "prev_rva": 263763232,
+          "next_rva": 263856832,
+          "prev_size": 3545,
+          "next_size": 2988,
+          "calls_delta": -2,
+          "match_reason": "semantic"
         }
       ],
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/voice_security.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/forum_post_permission.rs",
       "kind": "changed",
       "functions": 4,
       "added_routes": [],
@@ -935,7 +1161,7 @@
       "removed_experiments": [],
       "added_strings": [],
       "removed_strings": [
-        "E2EE_CLEAR_VERIFICATION_CONFIRM_TITLE"
+        "CANCEL"
       ],
       "added_models": [],
       "removed_models": [],
@@ -943,42 +1169,333 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 273912062,
-          "next_rva": 259526158,
-          "prev_size": 4232,
-          "next_size": 4241,
+          "prev_rva": 113924963,
+          "next_rva": 112876951,
+          "prev_size": 3095,
+          "next_size": 3102,
           "calls_delta": 0,
           "match_reason": "structural"
         },
         {
-          "prev_rva": 274547120,
-          "next_rva": 260136573,
-          "prev_size": 5522,
-          "next_size": 5525,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 274226557,
-          "next_rva": 259827801,
-          "prev_size": 1323,
-          "next_size": 1325,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 274786695,
-          "next_rva": 260370597,
-          "prev_size": 1414,
-          "next_size": 1413,
+          "prev_rva": 113508464,
+          "next_rva": 112594240,
+          "prev_size": 2338,
+          "next_size": 2338,
           "calls_delta": 0,
           "match_reason": "structural"
         }
       ],
-      "added_functions": []
+      "added_functions": [
+        {
+          "rva": 113082288,
+          "size": 1596,
+          "calls": 27
+        }
+      ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/leyline/src/hosted/searchable_select.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/friends.rs",
+      "kind": "logic_only",
+      "functions": 14,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 35092415,
+          "next_rva": 35122318,
+          "prev_size": 4379,
+          "next_size": 3815,
+          "calls_delta": -4,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 34994400,
+          "next_rva": 35049968,
+          "prev_size": 5330,
+          "next_size": 5030,
+          "calls_delta": -4,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 34876384,
+          "next_rva": 34173824,
+          "prev_size": 1559,
+          "next_size": 1718,
+          "calls_delta": 2,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 34880272,
+          "next_rva": 35132889,
+          "prev_size": 590,
+          "next_size": 432,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 35136988,
+          "next_rva": 35164799,
+          "prev_size": 14067,
+          "next_size": 14023,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 35109940,
+          "next_rva": 35137677,
+          "prev_size": 10832,
+          "next_size": 10788,
+          "calls_delta": -2,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 35465072,
+          "next_rva": 34578416,
+          "prev_size": 1248,
+          "next_size": 1269,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 35046464,
+          "next_rva": 35229347,
+          "prev_size": 327,
+          "next_size": 310,
+          "calls_delta": 2,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 35101935,
+          "next_rva": 35131141,
+          "prev_size": 1053,
+          "next_size": 1039,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 34866064,
+          "next_rva": 34990192,
+          "prev_size": 3507,
+          "next_size": 3505,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 35092626,
+          "size": 117,
+          "calls": 1
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium-view/src/nav/bulk_gift_success.rs",
+      "kind": "added",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 136933064,
+          "size": 3114,
+          "calls": 49
+        },
+        {
+          "rva": 136730840,
+          "size": 120,
+          "calls": 5
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium-view/src/nav/premium_wow_moment_layer.rs",
+      "kind": "added",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 135572032,
+          "size": 1346,
+          "calls": 21
+        },
+        {
+          "rva": 136535100,
+          "size": 1227,
+          "calls": 21
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/upload_upsells.rs",
+      "kind": "changed",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "SELECT_IMAGE_MODAL_CHOOSE_GIF"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 168875800,
+          "size": 2015,
+          "calls": 37
+        },
+        {
+          "rva": 168879144,
+          "size": 2015,
+          "calls": 37
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/rows.rs",
+      "kind": "logic_only",
+      "functions": 15,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 132561055,
+          "next_rva": 132823250,
+          "prev_size": 11342,
+          "next_size": 10873,
+          "calls_delta": -19,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 131352977,
+          "size": 82,
+          "calls": 2
+        },
+        {
+          "rva": 131353209,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131353325,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131353441,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131353557,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131353673,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131353789,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131353905,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131354021,
+          "size": 82,
+          "calls": 1
+        },
+        {
+          "rva": 131354137,
+          "size": 82,
+          "calls": 1
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/devices.rs",
+      "kind": "changed",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "USER_SETTINGS_SESSIONS_TITLE"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133295142,
+          "next_rva": 133588805,
+          "prev_size": 5815,
+          "next_size": 5875,
+          "calls_delta": 1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 131728672,
+          "size": 921,
+          "calls": 14
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/leyline/src/hosted/slider.rs",
       "kind": "logic_only",
       "functions": 8,
       "added_routes": [],
@@ -991,167 +1508,877 @@
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 290817779,
+          "size": 1958,
+          "calls": 5
+        },
+        {
+          "rva": 290813575,
+          "size": 1936,
+          "calls": 5
+        },
+        {
+          "rva": 290815746,
+          "size": 1904,
+          "calls": 5
+        },
+        {
+          "rva": 290819972,
+          "size": 1904,
+          "calls": 5
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/target_guilds.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 313129329,
+          "size": 215,
+          "calls": 7
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/types-foundation/src/quests/vtt.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "COUNTRY_NAME_AF"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 246658800,
+          "size": 86,
+          "calls": 1
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-boosting-view/src/user_settings.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "GUILD_BOOSTING_DISABLED_FOR_PAUSED_SUBSCRIPTION"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 312387138,
-          "next_rva": 313697514,
-          "prev_size": 654,
-          "next_size": 663,
+          "prev_rva": 176424116,
+          "next_rva": 176905112,
+          "prev_size": 12514,
+          "next_size": 12507,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/target_picker.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 45882038,
+          "size": 288,
+          "calls": 2
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends-view/src/ui/friends_sidebar/sidebar/popout_focus.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 102587291,
+          "size": 200,
+          "calls": 5
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/workspace_host.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 34259861,
+          "size": 327,
+          "calls": 8
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/entry_menu.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "HUB_ENTRY_REMOVE"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 151756603,
+          "next_rva": 154671055,
+          "prev_size": 2028,
+          "next_size": 2028,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-discovery-view/src/guild_space/image_text_edit.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "CANCEL"
+      ],
+      "removed_strings": [
+        "REMOVE"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 154326818,
+          "next_rva": 152515807,
+          "prev_size": 5162,
+          "next_size": 5162,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/nav/settings/guild/profile.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 120607803,
+          "size": 2720,
+          "calls": 41
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/onboarding_questions.rs",
+      "kind": "changed",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "OKAY"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 117896975,
+          "next_rva": 118173220,
+          "prev_size": 5660,
+          "next_size": 5702,
+          "calls_delta": 2,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 117878135,
+          "next_rva": 118154367,
+          "prev_size": 1694,
+          "next_size": 1707,
+          "calls_delta": 4,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 117909916,
+          "next_rva": 118186203,
+          "prev_size": 3563,
+          "next_size": 3563,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/rules_question.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 123077424,
+          "size": 347,
+          "calls": 6
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-nitro-home-view/src/nav/premium_upsell_modal.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 96226924,
+          "size": 493,
+          "calls": 14
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium-view/src/nav/gift_accept_modal.rs",
+      "kind": "added",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 136853874,
+          "size": 4630,
+          "calls": 84
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/safety_flows.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "TIGGER_PAWTECT_GENERIC_ERROR"
+      ],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 179285118,
+          "next_rva": 181199057,
+          "prev_size": 8246,
+          "next_size": 8246,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/data_privacy/mod.rs",
+      "kind": "changed",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "REGISTERED_GAMES"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133468154,
+          "next_rva": 133761524,
+          "prev_size": 1608,
+          "next_size": 2019,
+          "calls_delta": 4,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 127228880,
+          "next_rva": 131648320,
+          "prev_size": 755,
+          "next_size": 625,
+          "calls_delta": -2,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/client/src/ops/subscription_manage.rs",
+      "kind": "logic_only",
+      "functions": 6,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 96122616,
+          "next_rva": 95870500,
+          "prev_size": 6739,
+          "next_size": 6739,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 21114110,
+          "next_rva": 21680348,
+          "prev_size": 970,
+          "next_size": 970,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 20151936,
+          "size": 4768,
+          "calls": 54
+        },
+        {
+          "rva": 20112522,
+          "size": 2238,
+          "calls": 22
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/ops-shop/src/creator_admin.rs",
+      "kind": "changed",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [
+        "/guilds/{}/products/listings/{}"
+      ],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 55279168,
+          "next_rva": 52933968,
+          "prev_size": 1106,
+          "next_size": 1095,
           "calls_delta": 0,
           "match_reason": "structural"
         },
         {
-          "prev_rva": 312387834,
-          "next_rva": 313696114,
-          "prev_size": 658,
-          "next_size": 656,
-          "calls_delta": 0,
+          "prev_rva": 53869216,
+          "next_rva": 52999552,
+          "prev_size": 529,
+          "next_size": 529,
+          "calls_delta": 1,
           "match_reason": "structural"
-        },
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/dialogs.rs",
+      "kind": "changed",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "OKAY"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
         {
-          "prev_rva": 185693423,
-          "next_rva": 186840445,
-          "prev_size": 495,
-          "next_size": 497,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 104503891,
-          "next_rva": 102665213,
-          "prev_size": 491,
-          "next_size": 493,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 167327075,
-          "next_rva": 168421204,
-          "prev_size": 491,
-          "next_size": 493,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 167327608,
-          "next_rva": 168421739,
-          "prev_size": 491,
-          "next_size": 493,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 312388534,
-          "next_rva": 313696812,
-          "prev_size": 661,
-          "next_size": 660,
+          "prev_rva": 113976246,
+          "next_rva": 112897765,
+          "prev_size": 737,
+          "next_size": 737,
           "calls_delta": 0,
           "match_reason": "structural"
         }
       ],
       "added_functions": [
         {
-          "rva": 238302624,
-          "size": 2548,
-          "calls": 41
+          "rva": 112532304,
+          "size": 178,
+          "calls": 5
         }
       ]
     },
     {
-      "file": "misc/incubator/libdiscord/crates/conjure-model/src/preview/focus_request.rs",
-      "kind": "added",
-      "functions": 1,
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/favorites_add.rs",
+      "kind": "changed",
+      "functions": 2,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [],
+      "removed_strings": [
+        "CANCEL"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 113325648,
+          "next_rva": 112514752,
+          "prev_size": 1105,
+          "next_size": 1111,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 113402272,
+          "next_rva": 112570432,
+          "prev_size": 1452,
+          "next_size": 1452,
+          "calls_delta": 0,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list-view/src/guild_menu.rs",
+      "kind": "changed",
+      "functions": 0,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "CREATE_CATEGORY"
+      ],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
       "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 302011271,
-          "size": 1434,
-          "calls": 23
-        }
-      ]
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/collaborator_bar.rs",
-      "kind": "added",
-      "functions": 1,
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/panels.rs",
+      "kind": "removed",
+      "functions": 19,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [],
+      "removed_strings": [
+        "ADD_FRIENDS_NOTE_PLACEHOLDER",
+        "ERROR_GENERIC_TITLE",
+        "FRIEND_REQUESTS",
+        "SEARCH_FRIENDS_PLACEHOLDER"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/linked_lobby_edit.rs",
+      "kind": "changed",
+      "functions": 0,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [
+        "CANCEL"
+      ],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
       "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 106031072,
-          "size": 1613,
-          "calls": 15
-        }
-      ]
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/conjure/contextual_composer.rs",
-      "kind": "added",
-      "functions": 1,
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_safety/deny.rs",
+      "kind": "changed",
+      "functions": 0,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
-      "added_strings": [],
+      "added_strings": [
+        "CANCEL"
+      ],
       "removed_strings": [],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
       "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 103909264,
-          "size": 502,
-          "calls": 14
-        }
-      ]
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/settings_frame.rs",
-      "kind": "added",
-      "functions": 1,
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/nav/guild_transfer_modal.rs",
+      "kind": "changed",
+      "functions": 2,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
       "removed_experiments": [],
       "added_strings": [],
-      "removed_strings": [],
+      "removed_strings": [
+        "CANCEL"
+      ],
       "added_models": [],
       "removed_models": [],
       "added_tracing": [],
       "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
+      "modified_functions": [
         {
-          "rva": 105269734,
-          "size": 687,
-          "calls": 9
+          "prev_rva": 120258736,
+          "next_rva": 120601072,
+          "prev_size": 1082,
+          "next_size": 1098,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 118001246,
+          "next_rva": 123875626,
+          "prev_size": 10353,
+          "next_size": 10341,
+          "calls_delta": 0,
+          "match_reason": "structural"
         }
-      ]
+      ],
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/app_flight.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/tenure_level_up.rs",
       "kind": "logic_only",
+      "functions": 6,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa_dialogs.rs",
+      "kind": "changed",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "CANCEL"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 131632432,
+          "next_rva": 128726896,
+          "prev_size": 746,
+          "next_size": 761,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 131587200,
+          "size": 595,
+          "calls": 12
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/nav/settings/user/overlay.rs",
+      "kind": "changed",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [
+        "2026-11-nitro-trials-brand-refresh"
+      ],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133326551,
+          "next_rva": 133621896,
+          "prev_size": 34330,
+          "next_size": 33813,
+          "calls_delta": 3,
+          "match_reason": "semantic"
+        },
+        {
+          "prev_rva": 131251438,
+          "next_rva": 133343016,
+          "prev_size": 1136,
+          "next_size": 1074,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/ops-external-reports/src/ops.rs",
+      "kind": "logic_only",
+      "functions": 5,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 131959052,
+          "size": 16033,
+          "calls": 165
+        },
+        {
+          "rva": 128687904,
+          "size": 5004,
+          "calls": 70
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-channel-list/src/channel_unread.rs",
+      "kind": "logic_only",
+      "functions": 5,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 345019356,
+          "next_rva": 51966078,
+          "prev_size": 71,
+          "next_size": 92,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 52069301,
+          "size": 839,
+          "calls": 11
+        },
+        {
+          "rva": 51567430,
+          "size": 171,
+          "calls": 2
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-expression-picker-view/src/section_collapse.rs",
+      "kind": "logic_only",
+      "functions": 5,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 287240111,
+          "size": 10032,
+          "calls": 188
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/rows.rs",
+      "kind": "removed",
       "functions": 7,
       "added_routes": [],
       "removed_routes": [],
@@ -1167,8 +2394,930 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/focus_keeper.rs",
-      "kind": "added",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/gift_card_redeem.rs",
+      "kind": "removed",
+      "functions": 7,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/connected_apps/view.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "AUTHORIZED_APPS"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 132862361,
+          "next_rva": 129757243,
+          "prev_size": 5831,
+          "next_size": 6883,
+          "calls_delta": 23,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/discord_labs.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [
+        "2026-11-nitro-trials-brand-refresh"
+      ],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133607468,
+          "next_rva": 130143342,
+          "prev_size": 3864,
+          "next_size": 3837,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/notifications/sounds.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "SOUNDPACK_WINTER_LABEL"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133472528,
+          "next_rva": 129576710,
+          "prev_size": 8532,
+          "next_size": 4547,
+          "calls_delta": -71,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/settings_menu_quick.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "ACCESSIBILITY_HIGH_CONTRAST_MODE_ENABLE",
+        "ACCESSIBILITY_PREFERS_REDUCED_MOTION_ENABLE",
+        "ACCESSIBILITY_SETTINGS_HDR_TITLE",
+        "ACCESSIBILITY_SETTINGS_ROLE_STYLE_HIDDEN_LABEL",
+        "ACCESSIBILITY_SETTINGS_ROLE_STYLE_TITLE",
+        "ACCESSIBILITY_SWITCH_ICONS_ENABLE",
+        "USER_SETTINGS_APPEARANCE_MESSAGE_DISPLAY_TITLE",
+        "USER_SETTINGS_APPEARANCE_SPACING_TITLE"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 132650035,
+          "next_rva": 129608636,
+          "prev_size": 5632,
+          "next_size": 5632,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/system.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "SETTINGS_ADVANCED"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133549317,
+          "next_rva": 130090025,
+          "prev_size": 18334,
+          "next_size": 10765,
+          "calls_delta": -152,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/soundboard.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "FORM_LABEL_INPUT_PROFILE",
+        "SOUNDBOARD",
+        "VOICE"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 133266520,
+          "next_rva": 129837266,
+          "prev_size": 6483,
+          "next_size": 3413,
+          "calls_delta": -57,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/voice/streaming.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "SIDECHAIN_COMPRESSION",
+        "STREAM_DRAWING_ENABLE"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/gpu_fallback.rs",
+      "kind": "changed",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [
+        "discord_desktop_voice::voice::gpu_fallback"
+      ],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-forums/src/nav/forum_card.rs",
+      "kind": "logic_only",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 38931456,
+          "next_rva": 38005062,
+          "prev_size": 730,
+          "next_size": 564,
+          "calls_delta": -5,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/nav/active_now_card.rs",
+      "kind": "logic_only",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 36164657,
+          "next_rva": 35238998,
+          "prev_size": 19037,
+          "next_size": 19048,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 35359349,
+          "size": 23408,
+          "calls": 320
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/sidebar.rs",
+      "kind": "removed",
+      "functions": 6,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/editor.rs",
+      "kind": "logic_only",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 174691092,
+          "next_rva": 175182267,
+          "prev_size": 811,
+          "next_size": 846,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 174703499,
+          "next_rva": 175194797,
+          "prev_size": 9077,
+          "next_size": 9087,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 174147536,
+          "size": 603,
+          "calls": 10
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/mfa_keys.rs",
+      "kind": "changed",
+      "functions": 0,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [
+        "CANCEL"
+      ],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/disk/src/budget.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 323800480,
+          "next_rva": 324207136,
+          "prev_size": 45557,
+          "next_size": 45301,
+          "calls_delta": 6,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 323786272,
+          "next_rva": 324193728,
+          "prev_size": 3004,
+          "next_size": 2908,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/ops-shop/src/subscription_manage.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 97819264,
+          "next_rva": 96401892,
+          "prev_size": 1649,
+          "next_size": 1703,
+          "calls_delta": 2,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 97818072,
+          "next_rva": 96400792,
+          "prev_size": 857,
+          "next_size": 817,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 20267680,
+          "size": 13124,
+          "calls": 140
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure-view/src/features_ui/conjure/title_bar_popover/view.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 107461172,
+          "size": 7002,
+          "calls": 162
+        },
+        {
+          "rva": 105240789,
+          "size": 5530,
+          "calls": 86
+        },
+        {
+          "rva": 106942375,
+          "size": 1229,
+          "calls": 33
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_safety/table.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 125025612,
+          "next_rva": 125542819,
+          "prev_size": 8372,
+          "next_size": 8380,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 122347629,
+          "size": 1226,
+          "calls": 13
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/features_ui/playground/nitro_cancellation.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/gift_promotions.rs",
+      "kind": "removed",
+      "functions": 5,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/notifications/mod.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 133782717,
+          "size": 3463,
+          "calls": 57
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/apps.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 132690830,
+          "next_rva": 130665100,
+          "prev_size": 4809,
+          "next_size": 5374,
+          "calls_delta": 3,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 127272032,
+          "next_rva": 131689664,
+          "prev_size": 1075,
+          "next_size": 1113,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/subscriptions/legacy.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 128659134,
+          "next_rva": 133407436,
+          "prev_size": 27603,
+          "next_size": 29942,
+          "calls_delta": 30,
+          "match_reason": "semantic"
+        },
+        {
+          "prev_rva": 127779406,
+          "next_rva": 132337271,
+          "prev_size": 12755,
+          "next_size": 12765,
+          "calls_delta": 0,
+          "match_reason": "semantic"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-workspace/src/ui/side_panel.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 164722821,
+          "size": 394,
+          "calls": 14
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/mana-stories/src/drawn/typography.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 309482049,
+          "size": 2812,
+          "calls": 52
+        },
+        {
+          "rva": 309487066,
+          "size": 2037,
+          "calls": 29
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/mana-stories/src/void/select.rs",
+      "kind": "logic_only",
+      "functions": 3,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 309486815,
+          "size": 251,
+          "calls": 5
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/ops-external-reports/src/logs.rs",
+      "kind": "logic_only",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 131737456,
+          "next_rva": 132053488,
+          "prev_size": 6959,
+          "next_size": 7029,
+          "calls_delta": -1,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/integration_app.rs",
+      "kind": "removed",
+      "functions": 4,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/editor/frame.rs",
+      "kind": "logic_only",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 172435903,
+          "size": 11369,
+          "calls": 178
+        },
+        {
+          "rva": 170535504,
+          "size": 2958,
+          "calls": 48
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/appearance/messages.rs",
+      "kind": "logic_only",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 127425520,
+          "next_rva": 128671088,
+          "prev_size": 302,
+          "next_size": 395,
+          "calls_delta": 0,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": [
+        {
+          "rva": 129531281,
+          "size": 11110,
+          "calls": 170
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/settings_menu.rs",
+      "kind": "logic_only",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": [
+        {
+          "rva": 260241888,
+          "size": 1863,
+          "calls": 27
+        },
+        {
+          "rva": 259628188,
+          "size": 423,
+          "calls": 6
+        }
+      ]
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/mana-stories/src/web_rows.rs",
+      "kind": "logic_only",
+      "functions": 2,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 296141225,
+          "next_rva": 291483944,
+          "prev_size": 5179,
+          "next_size": 8568,
+          "calls_delta": 55,
+          "match_reason": "structural"
+        },
+        {
+          "prev_rva": 296132071,
+          "next_rva": 291501328,
+          "prev_size": 6316,
+          "next_size": 7535,
+          "calls_delta": -9,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/client/src/ops/gift_code_page.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 134535024,
+          "next_rva": 135176224,
+          "prev_size": 2442,
+          "next_size": 352,
+          "calls_delta": -22,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/disk/src/budget/side.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 323767392,
+          "next_rva": 333173184,
+          "prev_size": 12063,
+          "next_size": 7234,
+          "calls_delta": -57,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/crates/ops-quests/src/quests/in_platform.rs",
+      "kind": "logic_only",
       "functions": 1,
       "added_routes": [],
       "removed_routes": [],
@@ -1181,18 +3330,12 @@
       "added_tracing": [],
       "removed_tracing": [],
       "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 51562592,
-          "size": 659,
-          "calls": 16
-        }
-      ]
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/server_share.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-chat/src/nav/pins/pin_view.rs",
       "kind": "logic_only",
-      "functions": 6,
+      "functions": 1,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
@@ -1205,101 +3348,20 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 44551648,
-          "next_rva": 103870480,
-          "prev_size": 1948,
-          "next_size": 1763,
-          "calls_delta": -9,
+          "prev_rva": 83457392,
+          "next_rva": 88088624,
+          "prev_size": 1806,
+          "next_size": 6958,
+          "calls_delta": 79,
           "match_reason": "structural"
         }
       ],
-      "added_functions": [
-        {
-          "rva": 49519328,
-          "size": 4257,
-          "calls": 34
-        },
-        {
-          "rva": 43904480,
-          "size": 3141,
-          "calls": 30
-        }
-      ]
+      "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/chat/revealed.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-expression-picker-view/src/sticker.rs",
       "kind": "logic_only",
-      "functions": 6,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 52003795,
-          "next_rva": 45992272,
-          "prev_size": 1800,
-          "next_size": 1803,
-          "calls_delta": -1,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": [
-        {
-          "rva": 45994992,
-          "size": 154,
-          "calls": 2
-        },
-        {
-          "rva": 45992048,
-          "size": 137,
-          "calls": 4
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/retry_countdown.rs",
-      "kind": "logic_only",
-      "functions": 6,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": [
-        {
-          "rva": 49401168,
-          "size": 7214,
-          "calls": 117
-        },
-        {
-          "rva": 50692512,
-          "size": 7214,
-          "calls": 94
-        },
-        {
-          "rva": 49319344,
-          "size": 6918,
-          "calls": 89
-        }
-      ]
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/server_app_dialog.rs",
-      "kind": "removed",
-      "functions": 14,
+      "functions": 1,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
@@ -1314,9 +3376,9 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/app_hover_card.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings-view/src/member_safety/tabs.rs",
       "kind": "logic_only",
-      "functions": 6,
+      "functions": 1,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
@@ -1329,52 +3391,72 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 45130574,
-          "next_rva": 49984440,
-          "prev_size": 2027,
-          "next_size": 1121,
-          "calls_delta": -33,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 44900997,
-          "next_rva": 49948884,
-          "prev_size": 9803,
-          "next_size": 9384,
-          "calls_delta": -4,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 45656178,
-          "next_rva": 48205627,
-          "prev_size": 540,
-          "next_size": 366,
-          "calls_delta": -3,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49664528,
-          "next_rva": 49621680,
-          "prev_size": 368,
-          "next_size": 377,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49119792,
-          "next_rva": 48719216,
-          "prev_size": 329,
-          "next_size": 327,
-          "calls_delta": 0,
+          "prev_rva": 115428390,
+          "next_rva": 121697154,
+          "prev_size": 2552,
+          "next_size": 6796,
+          "calls_delta": 95,
           "match_reason": "structural"
         }
       ],
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_tabs.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/nitro_home_name_hold.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 25359979,
+          "next_rva": 23631296,
+          "prev_size": 922,
+          "next_size": 3105,
+          "calls_delta": 32,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/referral_tab_popover.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 20993104,
+          "next_rva": 24310059,
+          "prev_size": 5636,
+          "next_size": 3478,
+          "calls_delta": -27,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/settings/user/xbox_game_pass_perks.rs",
       "kind": "removed",
-      "functions": 16,
+      "functions": 3,
       "added_routes": [],
       "removed_routes": [],
       "added_experiments": [],
@@ -1390,200 +3472,6 @@
     },
     {
       "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/voice_divider.rs",
-      "kind": "changed",
-      "functions": 1,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "SELECT_IMAGE_MODAL_CHOOSE_GIF"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-safety-view/src/remediation_confirm.rs",
-      "kind": "changed",
-      "functions": 1,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [
-        "CANCEL"
-      ],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 178388324,
-          "next_rva": 179363041,
-          "prev_size": 9213,
-          "next_size": 9213,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/ops-app-channels/src/app_channels.rs",
-      "kind": "changed",
-      "functions": 0,
-      "added_routes": [],
-      "removed_routes": [
-        "/channels/{}/{}"
-      ],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/ops-conjure/src/conjure/install_consent.rs",
-      "kind": "logic_only",
-      "functions": 4,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 49359408,
-          "next_rva": 49426910,
-          "prev_size": 1934,
-          "next_size": 1477,
-          "calls_delta": -4,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49353888,
-          "next_rva": 49422066,
-          "prev_size": 4036,
-          "next_size": 3663,
-          "calls_delta": -3,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/quit.rs",
-      "kind": "logic_only",
-      "functions": 4,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/glow.rs",
-      "kind": "logic_only",
-      "functions": 3,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 49756528,
-          "next_rva": 44396396,
-          "prev_size": 4720,
-          "next_size": 3076,
-          "calls_delta": -30,
-          "match_reason": "structural"
-        },
-        {
-          "prev_rva": 49774368,
-          "next_rva": 44523942,
-          "prev_size": 2586,
-          "next_size": 2527,
-          "calls_delta": 0,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/title_bar_popover.rs",
-      "kind": "logic_only",
-      "functions": 2,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 47255193,
-          "next_rva": 48440115,
-          "prev_size": 1048,
-          "next_size": 1687,
-          "calls_delta": 7,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/event_text.rs",
-      "kind": "removed",
-      "functions": 4,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/crates/client/src/ops/voice_e2ee_stats.rs",
       "kind": "logic_only",
       "functions": 1,
       "added_routes": [],
@@ -1599,14 +3487,14 @@
       "modified_functions": [],
       "added_functions": [
         {
-          "rva": 311908768,
-          "size": 3435,
-          "calls": 10
+          "rva": 175663069,
+          "size": 3040,
+          "calls": 65
         }
       ]
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/managed_copy.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/clips/mod.rs",
       "kind": "logic_only",
       "functions": 1,
       "added_routes": [],
@@ -1621,18 +3509,18 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 48689045,
-          "next_rva": 44500151,
-          "prev_size": 1661,
-          "next_size": 10760,
-          "calls_delta": 131,
+          "prev_rva": 133257896,
+          "next_rva": 133488035,
+          "prev_size": 2396,
+          "next_size": 20015,
+          "calls_delta": 319,
           "match_reason": "structural"
         }
       ],
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/plan_sketches.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/content_social/games.rs",
       "kind": "logic_only",
       "functions": 1,
       "added_routes": [],
@@ -1647,139 +3535,87 @@
       "removed_tracing": [],
       "modified_functions": [
         {
-          "prev_rva": 45682082,
-          "next_rva": 49279113,
-          "prev_size": 8255,
-          "next_size": 18066,
-          "calls_delta": 189,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/settings_linked.rs",
-      "kind": "logic_only",
-      "functions": 1,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 46077386,
-          "next_rva": 46103135,
-          "prev_size": 25520,
-          "next_size": 15556,
-          "calls_delta": -145,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/plan_automod.rs",
-      "kind": "logic_only",
-      "functions": 1,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 51537218,
-          "next_rva": 45681288,
-          "prev_size": 3640,
-          "next_size": 1399,
-          "calls_delta": -42,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/remove_everything.rs",
-      "kind": "removed",
-      "functions": 3,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-profile-view/src/choose_gif.rs",
-      "kind": "logic_only",
-      "functions": 1,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 172607440,
-          "next_rva": 173580832,
-          "prev_size": 2314,
-          "next_size": 6418,
-          "calls_delta": 97,
-          "match_reason": "structural"
-        }
-      ],
-      "added_functions": []
-    },
-    {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/host/connections.rs",
-      "kind": "logic_only",
-      "functions": 1,
-      "added_routes": [],
-      "removed_routes": [],
-      "added_experiments": [],
-      "removed_experiments": [],
-      "added_strings": [],
-      "removed_strings": [],
-      "added_models": [],
-      "removed_models": [],
-      "added_tracing": [],
-      "removed_tracing": [],
-      "modified_functions": [
-        {
-          "prev_rva": 274174446,
-          "next_rva": 769271,
-          "prev_size": 11040,
-          "next_size": 1056,
-          "calls_delta": -47,
+          "prev_rva": 133706159,
+          "next_rva": 133937601,
+          "prev_size": 26758,
+          "next_size": 20953,
+          "calls_delta": -116,
           "match_reason": "semantic"
         }
       ],
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/change_list.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings-view/src/notifications/advanced.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 128269562,
+          "next_rva": 133766261,
+          "prev_size": 5271,
+          "next_size": 9327,
+          "calls_delta": 75,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/soundboard_upsell.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [
+        {
+          "prev_rva": 60237563,
+          "next_rva": 63689805,
+          "prev_size": 2817,
+          "next_size": 298,
+          "calls_delta": -41,
+          "match_reason": "structural"
+        }
+      ],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/mana-stories/src/view_tree.rs",
+      "kind": "logic_only",
+      "functions": 1,
+      "added_routes": [],
+      "removed_routes": [],
+      "added_experiments": [],
+      "removed_experiments": [],
+      "added_strings": [],
+      "removed_strings": [],
+      "added_models": [],
+      "removed_models": [],
+      "added_tracing": [],
+      "removed_tracing": [],
+      "modified_functions": [],
+      "added_functions": []
+    },
+    {
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/premium_wow_moment.rs",
       "kind": "removed",
       "functions": 2,
       "added_routes": [],
@@ -1796,7 +3632,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/chat/collaborator_bar.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-user-settings/src/nav/settings/user/gear_menu.rs",
       "kind": "removed",
       "functions": 2,
       "added_routes": [],
@@ -1813,7 +3649,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/pages_view.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/host.rs",
       "kind": "removed",
       "functions": 1,
       "added_routes": [],
@@ -1830,7 +3666,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/floating_activity.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-friends/src/ui/friends_sidebar/popout_focus.rs",
       "kind": "removed",
       "functions": 1,
       "added_routes": [],
@@ -1847,7 +3683,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/rewind_time.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-guild-settings/src/nav/settings/guild/profile.rs",
       "kind": "removed",
       "functions": 1,
       "added_routes": [],
@@ -1864,7 +3700,7 @@
       "added_functions": []
     },
     {
-      "file": "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/features_ui/conjure/settings_frame.rs",
+      "file": "misc/incubator/libdiscord/desktop/discord-desktop-premium/src/nav/gift_accept.rs",
       "kind": "removed",
       "functions": 1,
       "added_routes": [],
