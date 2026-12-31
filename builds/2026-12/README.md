@@ -2,6 +2,7 @@
 
 | Build | Client version | Built | Summary |
 | --- | --- | --- | --- |
+| [canary 701916 (fcf6426)](102305.md) | `2.0.102305` | 2026-12-31 09:24 UTC | +9 strings, 20 files (7 logic) |
 | [canary 701916 (df80337)](102300.md) | `2.0.102300` | 2026-12-31 07:23 UTC | -1 strings, 15 files (7 logic) |
 | [canary 701891 (104fb6b)](102299.md) | `2.0.102299` | 2026-12-31 05:24 UTC | +2 -3 strings, 108 files (43 logic) |
 | [canary 701869 (dc74ee7)](102298.md) | `2.0.102298` | 2026-12-31 03:23 UTC | +50 -42 ~8 strings, 114 files (42 logic) |
