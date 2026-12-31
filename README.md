@@ -4,8 +4,8 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 
 ## Latest Build
 
-**[canary 701974 (6fcf526)](builds/2026-12/102308.md)** (`2.0.102308`) — built 2026-12-31 15:24 UTC  
-+19 -13 ~1 strings, 18 files (7 logic)
+**[canary 701977 (88f3f25)](builds/2026-12/102309.md)** (`2.0.102309`) — built 2026-12-31 17:23 UTC  
+-2 strings, 40 files (20 logic)
 
 ## Data Files
 
@@ -13,20 +13,21 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 | --- | --- |
 | [info.json](info.json) | Build metadata and dataset counts |
 | [super-properties.json](super-properties.json) | Client identity / `X-Super-Properties` values |
-| [strings.json](strings.json) | 22802 i18n key-value strings |
+| [strings.json](strings.json) | 22800 i18n key-value strings |
 | [routes.json](routes.json) | 782 API and app routes |
 | [experiments.json](experiments.json) | 504 experiments with kind, variations, and metadata |
 | [models.json](models.json) | 1919 struct/model schemas |
-| [paths.json](paths.json) | 6396 source paths |
+| [paths.json](paths.json) | 6391 source paths |
 | [tracing.json](tracing.json) | 1268 tracing targets (74 spans) |
 | [imports.json](imports.json) | 796 imported native APIs |
-| [xrefs.json](xrefs.json) | 1437 file-level cross-reference maps |
+| [xrefs.json](xrefs.json) | 1439 file-level cross-reference maps |
 | [diff.json](diff.json) | Latest machine-readable build & binary diff |
 
 ## Recent Builds
 
 | Build | Client version | Built | Summary |
 | --- | --- | --- | --- |
+| [canary 701977 (88f3f25)](builds/2026-12/102309.md) | `2.0.102309` | 2026-12-31 17:23 UTC | -2 strings, 40 files (20 logic) |
 | [canary 701974 (6fcf526)](builds/2026-12/102308.md) | `2.0.102308` | 2026-12-31 15:24 UTC | +19 -13 ~1 strings, 18 files (7 logic) |
 | [canary 701947 (7299501)](builds/2026-12/102307.md) | `2.0.102307` | 2026-12-31 13:23 UTC | +11 -14 strings, 28 files (12 logic) |
 | [canary 701937 (545a813)](builds/2026-12/102306.md) | `2.0.102306` | 2026-12-31 11:25 UTC | ~5 strings, 24 files (10 logic) |
@@ -46,6 +47,5 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 | [canary 701758 (4759285)](builds/2026-12/102282.md) | `2.0.102282` | 2026-12-30 06:23 UTC | -1 strings |
 | [canary 701758 (91fab38)](builds/2026-12/102281.md) | `2.0.102281` | 2026-12-30 03:48 UTC | +2 -2 ~6 strings, 118 files (46 logic) |
 | [canary 701719 (b1d11d9)](builds/2026-12/102280.md) | `2.0.102280` | 2026-12-30 01:23 UTC | +5 strings, 22 files (2 logic) |
-| [canary 701719 (046e529)](builds/2026-12/102279.md) | `2.0.102279` | 2026-12-29 23:23 UTC | +16 strings, ~1 models, 96 files (47 logic) |
 
 Archives: [2026-12](builds/2026-12/README.md)
