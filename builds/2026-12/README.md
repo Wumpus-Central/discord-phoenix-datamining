@@ -2,6 +2,7 @@
 
 | Build | Client version | Built | Summary |
 | --- | --- | --- | --- |
+| [canary 701977 (76bdb87)](102310.md) | `2.0.102310` | 2026-12-31 19:24 UTC | +1 strings, 19 files (9 logic) |
 | [canary 701977 (88f3f25)](102309.md) | `2.0.102309` | 2026-12-31 17:23 UTC | -2 strings, 40 files (20 logic) |
 | [canary 701974 (6fcf526)](102308.md) | `2.0.102308` | 2026-12-31 15:24 UTC | +19 -13 ~1 strings, 18 files (7 logic) |
 | [canary 701947 (7299501)](102307.md) | `2.0.102307` | 2026-12-31 13:23 UTC | +11 -14 strings, 28 files (12 logic) |
