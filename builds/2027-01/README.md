@@ -2,6 +2,7 @@
 
 | Build | Client version | Built | Summary |
 | --- | --- | --- | --- |
+| [canary 702086 (dcf71da)](102359.md) | `2.0.102359` | 2027-01-02 00:25 UTC | -1 routes, +1 strings, 36 files (11 logic) |
 | [canary 702086 (27a801b)](102358.md) | `2.0.102358` | 2027-01-01 23:02 UTC | +1 strings, 32 files (17 logic) |
 | [canary 702061 (3920a29)](102350.md) | `2.0.102350` | 2027-01-01 20:03 UTC | +28 strings, 24 files (13 logic) |
 | [canary 702061 (83e312b)](102349.md) | `2.0.102349` | 2027-01-01 18:17 UTC | 23 files (14 logic) |
