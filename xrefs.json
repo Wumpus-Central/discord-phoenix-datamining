@@ -1890,11 +1890,10 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/client/src/ops/soundboard.rs": {
-    "functions": 5,
+    "functions": 4,
     "routes": [
       "/channels/{}/custom-call-sounds",
-      "/guilds/{}/soundboard-sounds/{}",
-      "/soundboard-sounds/{}/guild/{}"
+      "/guilds/{}/soundboard-sounds/{}"
     ],
     "experiments": [],
     "strings": [],
@@ -4619,7 +4618,7 @@
     ]
   },
   "misc/incubator/libdiscord/crates/ops-clips/src/clips.rs": {
-    "functions": 23,
+    "functions": 24,
     "routes": [
       "/channels/{}/messages"
     ],
@@ -9040,12 +9039,10 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/project_about.rs": {
-    "functions": 3,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [
-      "SHARE"
-    ],
+    "strings": [],
     "models": [],
     "tracing": [
       "discord_desktop_conjure::conjure::project_about"
@@ -11233,7 +11230,8 @@
     "models": [],
     "tracing": [
       "discord_desktop_platform::lifecycle::native",
-      "discord_desktop_platform::lifecycle::network"
+      "discord_desktop_platform::lifecycle::network",
+      "discord_desktop_platform::lifecycle::session::imp"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/lifecycle/network.rs": {
@@ -11247,7 +11245,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-platform/src/lifecycle/session.rs": {
-    "functions": 3,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -13839,11 +13837,12 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/call_feedback.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [
-      "DONT_SHOW_AGAIN"
+      "DONT_SHOW_AGAIN",
+      "STREAM_REPORTED"
     ],
     "models": [],
     "tracing": []
@@ -13907,6 +13906,16 @@
     "tracing": [
       "discord_desktop_voice_view::refusals"
     ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/rtc_popout.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "DONE"
+    ],
+    "models": [],
+    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice-view/src/sound_files.rs": {
     "functions": 1,
@@ -14061,6 +14070,7 @@
     "routes": [],
     "experiments": [],
     "strings": [
+      "EDIT_STAGE_SUBTITLE",
       "STAGE_CHANNEL_START_TITLE"
     ],
     "models": [],
@@ -14148,12 +14158,10 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/event_loop.rs": {
-    "functions": 2,
+    "functions": 1,
     "routes": [],
     "experiments": [],
-    "strings": [
-      "CAMERA"
-    ],
+    "strings": [],
     "models": [],
     "tracing": [
       "discord_desktop_voice::voice::event_loop"
@@ -14207,6 +14215,16 @@
     "models": [],
     "tracing": [
       "discord_desktop_voice::voice::go_live_capture"
+    ]
+  },
+  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/gpu_fallback.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [],
+    "models": [],
+    "tracing": [
+      "discord_desktop_voice::voice::gpu_fallback"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/join_ops.rs": {
@@ -14413,7 +14431,6 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_voice::voice::gpu_fallback",
       "discord_desktop_voice::voice::video",
       "discord_desktop_voice::voice::video_surfaces"
     ]
