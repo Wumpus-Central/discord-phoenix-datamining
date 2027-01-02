@@ -520,9 +520,11 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/client/src/ops/av_error.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
-    "experiments": [],
+    "experiments": [
+      "2026-02-gift-cards"
+    ],
     "strings": [],
     "models": [],
     "tracing": [
@@ -1892,10 +1894,11 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/client/src/ops/soundboard.rs": {
-    "functions": 4,
+    "functions": 5,
     "routes": [
       "/channels/{}/custom-call-sounds",
-      "/guilds/{}/soundboard-sounds/{}"
+      "/guilds/{}/soundboard-sounds/{}",
+      "/soundboard-sounds/{}/guild/{}"
     ],
     "experiments": [],
     "strings": [],
@@ -2007,9 +2010,10 @@
     ]
   },
   "misc/incubator/libdiscord/crates/client/src/ops/threads.rs": {
-    "functions": 19,
+    "functions": 20,
     "routes": [
       "/channels/{}/messages",
+      "/channels/{}/thread-members/@me",
       "/channels/{}/thread-members/{}"
     ],
     "experiments": [],
@@ -3821,11 +3825,10 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/crates/http/src/routes/search.rs": {
-    "functions": 2,
+    "functions": 1,
     "routes": [
       "/channels/{}/messages/search",
-      "/guilds/{}/messages/search",
-      "/guilds/{}/messages/search/tabs"
+      "/guilds/{}/messages/search"
     ],
     "experiments": [],
     "strings": [],
@@ -8035,16 +8038,6 @@
       "discord_desktop_channel_list::notices"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-channel-members-view/src/member_looks.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "PREMIUM_GUILD_SUBSCRIPTION_TOOLTIP"
-    ],
-    "models": [],
-    "tracing": []
-  },
   "misc/incubator/libdiscord/desktop/discord-desktop-chat-cards/src/chat_hooks.rs": {
     "functions": 1,
     "routes": [],
@@ -8549,27 +8542,12 @@
       "discord_desktop_chat::voice_messages::player"
     ]
   },
-  "misc/incubator/libdiscord/desktop/discord-desktop-checkpoint/src/nav/checkpoint/customization.rs": {
+  "misc/incubator/libdiscord/desktop/discord-desktop-checkpoint-view/src/nav/checkpoint/customization.rs": {
     "functions": 1,
     "routes": [],
     "experiments": [],
     "strings": [
       "CHECKPOINT_TRAIT_NONE"
-    ],
-    "models": [],
-    "tracing": []
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-checkpoint/src/nav/checkpoint/screens.rs": {
-    "functions": 5,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "CHECKPOINT_GAMES_STATS_GLOBAL_MOST_POPULAR",
-      "CHECKPOINT_GAMES_STATS_PERCENTILE_DESCRIPTION",
-      "CHECKPOINT_GAME_TIME_STATS_DAYS_PERCENTILE_DESCRIPTION",
-      "CHECKPOINT_MESSAGES_STATS_SENT_PERCENTILE_DESCRIPTION",
-      "CHECKPOINT_TOP_SERVER_STATS_DAYS_PERCENTILE_DESCRIPTION",
-      "CHECKPOINT_VOICE_STATS_MINUTES_PERCENTILE_DESCRIPTION"
     ],
     "models": [],
     "tracing": []
@@ -8972,6 +8950,16 @@
       "discord_desktop_conjure::conjure::publish_modal"
     ]
   },
+  "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/select_overlay.rs": {
+    "functions": 1,
+    "routes": [],
+    "experiments": [],
+    "strings": [
+      "CLOSE"
+    ],
+    "models": [],
+    "tracing": []
+  },
   "misc/incubator/libdiscord/desktop/discord-desktop-conjure/src/conjure/settings.rs": {
     "functions": 2,
     "routes": [],
@@ -9148,13 +9136,16 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/conjure.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [],
+    "strings": [
+      "DESKTOP_DEVTOOLS_LOGS_FILTER_REGEX"
+    ],
     "models": [],
     "tracing": [
-      "discord_desktop_devtools::ui::devtools::conjure"
+      "discord_desktop_devtools::ui::devtools::conjure",
+      "discord_desktop_devtools::ui::devtools::sidebar"
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/dcf.rs": {
@@ -9166,16 +9157,6 @@
     "tracing": [
       "discord_desktop_devtools::ui::devtools::dcf"
     ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/logs.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [
-      "DESKTOP_DEVTOOLS_LOGS_FILTER_REGEX"
-    ],
-    "models": [],
-    "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/media.rs": {
     "functions": 1,
@@ -9352,10 +9333,12 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/panels/quest_preview.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [],
+    "strings": [
+      "NONE"
+    ],
     "models": [],
     "tracing": [
       "discord_desktop_devtools::ui::devtools::panels::quest_preview"
@@ -9501,7 +9484,7 @@
     "tracing": []
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-devtools/src/ui/devtools/sidebar.rs": {
-    "functions": 3,
+    "functions": 2,
     "routes": [],
     "experiments": [],
     "strings": [
@@ -10777,7 +10760,7 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-overlay/src/overlay/win.rs": {
-    "functions": 8,
+    "functions": 9,
     "routes": [],
     "experiments": [],
     "strings": [],
@@ -10793,7 +10776,6 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_overlay::overlay::win",
       "discord_desktop_overlay::overlay::win_planes"
     ]
   },
@@ -14172,10 +14154,12 @@
     ]
   },
   "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/event_loop.rs": {
-    "functions": 1,
+    "functions": 2,
     "routes": [],
     "experiments": [],
-    "strings": [],
+    "strings": [
+      "CAMERA"
+    ],
     "models": [],
     "tracing": [
       "discord_desktop_voice::voice::event_loop"
@@ -14310,16 +14294,7 @@
     "strings": [],
     "models": [],
     "tracing": [
-      "discord_desktop_voice::voice::pass_controller_hook"
-    ]
-  },
-  "misc/incubator/libdiscord/desktop/discord-desktop-voice/src/voice/pass_controller_hook_input.rs": {
-    "functions": 1,
-    "routes": [],
-    "experiments": [],
-    "strings": [],
-    "models": [],
-    "tracing": [
+      "discord_desktop_voice::voice::pass_controller_hook",
       "discord_desktop_voice::voice::pass_controller_hook_input"
     ]
   },
