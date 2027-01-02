@@ -4,8 +4,8 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 
 ## Latest Build
 
-**[canary 702086 (dcf71da)](builds/2027-01/102359.md)** (`2.0.102359`) — built 2027-01-02 00:25 UTC  
--1 routes, +1 strings, 36 files (11 logic)
+**[canary 702116 (882af42)](builds/2027-01/102360.md)** (`2.0.102360`) — built 2027-01-02 02:02 UTC  
+1 file (1 logic)
 
 ## Data Files
 
@@ -14,7 +14,7 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 | [info.json](info.json) | Build metadata and dataset counts |
 | [super-properties.json](super-properties.json) | Client identity / `X-Super-Properties` values |
 | [strings.json](strings.json) | 22975 i18n key-value strings |
-| [routes.json](routes.json) | 781 API and app routes |
+| [routes.json](routes.json) | 778 API and app routes |
 | [experiments.json](experiments.json) | 504 experiments with kind, variations, and metadata |
 | [models.json](models.json) | 1914 struct/model schemas |
 | [paths.json](paths.json) | 6419 source paths |
@@ -27,6 +27,7 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 
 | Build | Client version | Built | Summary |
 | --- | --- | --- | --- |
+| [canary 702116 (882af42)](builds/2027-01/102360.md) | `2.0.102360` | 2027-01-02 02:02 UTC | 1 file (1 logic) |
 | [canary 702086 (dcf71da)](builds/2027-01/102359.md) | `2.0.102359` | 2027-01-02 00:25 UTC | -1 routes, +1 strings, 36 files (11 logic) |
 | [canary 702086 (27a801b)](builds/2027-01/102358.md) | `2.0.102358` | 2027-01-01 23:02 UTC | +1 strings, 32 files (17 logic) |
 | [canary 702061 (3920a29)](builds/2027-01/102350.md) | `2.0.102350` | 2027-01-01 20:03 UTC | +28 strings, 24 files (13 logic) |
@@ -46,6 +47,5 @@ Automated datamining snapshots and per-build diffs for Discord's native Phoenix 
 | [canary 701937 (545a813)](builds/2026-12/102306.md) | `2.0.102306` | 2026-12-31 11:25 UTC | ~5 strings, 24 files (10 logic) |
 | [canary 701916 (fcf6426)](builds/2026-12/102305.md) | `2.0.102305` | 2026-12-31 09:24 UTC | +9 strings, 20 files (7 logic) |
 | [canary 701916 (df80337)](builds/2026-12/102300.md) | `2.0.102300` | 2026-12-31 07:23 UTC | -1 strings, 15 files (7 logic) |
-| [canary 701891 (104fb6b)](builds/2026-12/102299.md) | `2.0.102299` | 2026-12-31 05:24 UTC | +2 -3 strings, 108 files (43 logic) |
 
 Archives: [2027-01](builds/2027-01/README.md) · [2026-12](builds/2026-12/README.md)
